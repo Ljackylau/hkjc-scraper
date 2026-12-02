@@ -8832,7 +8832,7 @@
       "score": null,
       "selection": null,
       "result": null,
-      "locked": false,
+      "locked": true,
       "draw_top5": {
         "status": "ready",
         "start_date": "2026-09-01",
@@ -10182,14 +10182,15 @@
             "captured_at": "2026-12-02T19:18:37+08:00"
           }
         }
-      }
+      },
+      "locked_at": "2026-12-02T22:50:00+08:00"
     }
   ],
-  "updated_at": "2026-12-02T22:49:41+08:00",
+  "updated_at": "2026-12-02T22:50:00+08:00",
   "status": "live",
   "tips_checked_at": null,
   "tips_due_at": "2026-12-02T16:40:00+08:00",
-  "heartbeat": "2026-12-02T22:49:40.566923+08:00",
+  "heartbeat": "2026-12-02T22:50:00.567046+08:00",
   "errors": [],
   "collection_policy": {
     "index": false,
