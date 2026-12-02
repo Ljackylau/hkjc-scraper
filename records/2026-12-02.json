@@ -8721,10 +8721,7 @@
         },
         {
           "no": 5,
-          "name": "快路",
-          "jockey_id": "OJM",
-          "jockey": "奧爾民",
-          "draw": 2,
+          "name": "快路 (退出)",
           "horse_id": "HK_2022_H219"
         },
         {
@@ -8784,7 +8781,9 @@
           "horse_id": "HK_2024_K357"
         }
       ],
-      "scratched": [],
+      "scratched": [
+        5
+      ],
       "distance": 1800,
       "track": "TURF",
       "rail": "A",
@@ -8876,13 +8875,13 @@
             "rate": 0.3333333333333333
           },
           {
-            "no": 5,
-            "jockey": "奧爾民",
-            "jockey_id": "OJM",
-            "draw": 2,
-            "placed": 2,
-            "starts": 6,
-            "rate": 0.3333333333333333
+            "no": 9,
+            "jockey": "何澤堯",
+            "jockey_id": "HCY",
+            "draw": 9,
+            "placed": 3,
+            "starts": 11,
+            "rate": 0.2727272727272727
           }
         ],
         "method_version": "jockey_draw_only_v3",
@@ -8896,7 +8895,7 @@
         "date": "2026-12-02",
         "venue": "HV",
         "race": 9,
-        "captured_at": "2026-12-02T14:43:00.590Z",
+        "captured_at": "2026-12-02T14:44:20.588Z",
         "finalized": false,
         "primary_finalized": false,
         "cover_finalized": false,
@@ -8956,10 +8955,7 @@
             },
             {
               "no": 5,
-              "name": "快路",
-              "jockey_id": "OJM",
-              "jockey": "奧爾民",
-              "draw": 2,
+              "name": "快路 (退出)",
               "horse_id": "HK_2022_H219"
             },
             {
@@ -9019,7 +9015,9 @@
               "horse_id": "HK_2024_K357"
             }
           ],
-          "scratched": [],
+          "scratched": [
+            5
+          ],
           "tips": {
             "meiji": {
               "status": "ready",
@@ -9100,13 +9098,13 @@
                 "rate": 0.3333333333333333
               },
               {
-                "no": 5,
-                "jockey": "奧爾民",
-                "jockey_id": "OJM",
-                "draw": 2,
-                "placed": 2,
-                "starts": 6,
-                "rate": 0.3333333333333333
+                "no": 9,
+                "jockey": "何澤堯",
+                "jockey_id": "HCY",
+                "draw": 9,
+                "placed": 3,
+                "starts": 11,
+                "rate": 0.2727272727272727
               }
             ],
             "method_version": "jockey_draw_only_v3",
@@ -9119,7 +9117,7 @@
             "before_date": "2026-12-02",
             "venue": "HV",
             "race": 9,
-            "captured_at": "2026-12-02T22:41:41+08:00",
+            "captured_at": "2026-12-02T22:43:21+08:00",
             "forms": {
               "1": {
                 "status": "ready",
@@ -9662,7 +9660,7 @@
         "before_date": "2026-12-02",
         "venue": "HV",
         "race": 9,
-        "captured_at": "2026-12-02T22:41:41+08:00",
+        "captured_at": "2026-12-02T22:43:21+08:00",
         "forms": {
           "1": {
             "status": "ready",
@@ -10187,11 +10185,11 @@
       }
     }
   ],
-  "updated_at": "2026-12-02T22:43:00+08:00",
+  "updated_at": "2026-12-02T22:44:20+08:00",
   "status": "live",
   "tips_checked_at": null,
   "tips_due_at": "2026-12-02T16:40:00+08:00",
-  "heartbeat": "2026-12-02T22:43:00.564581+08:00",
+  "heartbeat": "2026-12-02T22:44:20.565076+08:00",
   "errors": [],
   "collection_policy": {
     "index": false,
