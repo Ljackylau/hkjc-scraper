@@ -11847,7 +11847,7 @@
       "score": null,
       "selection": null,
       "result": null,
-      "locked": false,
+      "locked": true,
       "draw_top5": {
         "status": "ready",
         "start_date": "2026-09-01",
@@ -13033,7 +13033,8 @@
             "captured_at": "2026-12-06T12:11:39+08:00"
           }
         }
-      }
+      },
+      "locked_at": "2026-12-06T17:10:16+08:00"
     },
     {
       "date": "2026-12-06",
@@ -13264,7 +13265,7 @@
         "date": "2026-12-06",
         "venue": "ST",
         "race": 10,
-        "captured_at": "2026-12-06T09:09:57.248Z",
+        "captured_at": "2026-12-06T09:10:16.795Z",
         "finalized": false,
         "primary_finalized": false,
         "cover_finalized": false,
@@ -14832,7 +14833,7 @@
         "date": "2026-12-06",
         "venue": "ST",
         "race": 11,
-        "captured_at": "2026-12-06T09:09:57.248Z",
+        "captured_at": "2026-12-06T09:10:16.795Z",
         "finalized": false,
         "primary_finalized": false,
         "cover_finalized": false,
@@ -15956,11 +15957,11 @@
       }
     }
   ],
-  "updated_at": "2026-12-06T17:09:57+08:00",
+  "updated_at": "2026-12-06T17:10:16+08:00",
   "status": "live",
   "tips_checked_at": null,
   "tips_due_at": "2026-12-06T10:45:00+08:00",
-  "heartbeat": "2026-12-06T17:09:56.764584+08:00",
+  "heartbeat": "2026-12-06T17:10:16.764755+08:00",
   "errors": [],
   "collection_policy": {
     "index": false,
