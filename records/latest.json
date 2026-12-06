@@ -7350,7 +7350,7 @@
       "score": null,
       "selection": null,
       "result": null,
-      "locked": false,
+      "locked": true,
       "draw_top5": {
         "status": "ready",
         "start_date": "2026-09-01",
@@ -8065,7 +8065,8 @@
       "banker_initial_error": "HTTP Error 404: Not Found",
       "sha_tin_four": {
         "status": "pending",
-        "numbers": []
+        "numbers": [],
+        "error": "HTTP Error 404: Not Found"
       },
       "front_support": {
         "method": "front-three-starts-v1",
@@ -8074,7 +8075,7 @@
         "before_date": "2026-12-06",
         "venue": "ST",
         "race": 6,
-        "captured_at": "2026-12-06T15:33:17+08:00",
+        "captured_at": "2026-12-06T15:34:57+08:00",
         "forms": {
           "1": {
             "status": "ready",
@@ -8471,7 +8472,8 @@
             "captured_at": "2026-12-06T12:09:59+08:00"
           }
         }
-      }
+      },
+      "locked_at": "2026-12-06T15:35:16+08:00"
     },
     {
       "date": "2026-12-06",
@@ -8702,7 +8704,7 @@
         "date": "2026-12-06",
         "venue": "ST",
         "race": 7,
-        "captured_at": "2026-12-06T07:34:38.010Z",
+        "captured_at": "2026-12-06T07:35:16.765Z",
         "finalized": false,
         "primary_finalized": false,
         "cover_finalized": false,
@@ -8941,7 +8943,7 @@
             "before_date": "2026-12-06",
             "venue": "ST",
             "race": 7,
-            "captured_at": "2026-12-06T15:33:17+08:00",
+            "captured_at": "2026-12-06T15:34:57+08:00",
             "forms": {
               "1": {
                 "status": "ready",
@@ -9547,7 +9549,7 @@
         "before_date": "2026-12-06",
         "venue": "ST",
         "race": 7,
-        "captured_at": "2026-12-06T15:33:17+08:00",
+        "captured_at": "2026-12-06T15:34:57+08:00",
         "forms": {
           "1": {
             "status": "ready",
@@ -10358,7 +10360,7 @@
         "date": "2026-12-06",
         "venue": "ST",
         "race": 8,
-        "captured_at": "2026-12-06T07:34:38.010Z",
+        "captured_at": "2026-12-06T07:35:16.765Z",
         "finalized": false,
         "primary_finalized": false,
         "cover_finalized": false,
@@ -10597,7 +10599,7 @@
             "before_date": "2026-12-06",
             "venue": "ST",
             "race": 8,
-            "captured_at": "2026-12-06T15:33:17+08:00",
+            "captured_at": "2026-12-06T15:34:57+08:00",
             "forms": {
               "1": {
                 "status": "ready",
@@ -11160,7 +11162,7 @@
         "before_date": "2026-12-06",
         "venue": "ST",
         "race": 8,
-        "captured_at": "2026-12-06T15:33:17+08:00",
+        "captured_at": "2026-12-06T15:34:57+08:00",
         "forms": {
           "1": {
             "status": "ready",
@@ -11904,7 +11906,7 @@
         "date": "2026-12-06",
         "venue": "ST",
         "race": 9,
-        "captured_at": "2026-12-06T07:34:38.010Z",
+        "captured_at": "2026-12-06T07:35:16.765Z",
         "finalized": false,
         "primary_finalized": false,
         "cover_finalized": false,
@@ -12119,7 +12121,7 @@
             "before_date": "2026-12-06",
             "venue": "ST",
             "race": 9,
-            "captured_at": "2026-12-06T15:33:17+08:00",
+            "captured_at": "2026-12-06T15:34:57+08:00",
             "forms": {
               "1": {
                 "status": "ready",
@@ -12587,7 +12589,7 @@
         "before_date": "2026-12-06",
         "venue": "ST",
         "race": 9,
-        "captured_at": "2026-12-06T15:33:17+08:00",
+        "captured_at": "2026-12-06T15:34:57+08:00",
         "forms": {
           "1": {
             "status": "ready",
@@ -13260,7 +13262,7 @@
         "date": "2026-12-06",
         "venue": "ST",
         "race": 10,
-        "captured_at": "2026-12-06T07:34:38.010Z",
+        "captured_at": "2026-12-06T07:35:16.765Z",
         "finalized": false,
         "primary_finalized": false,
         "cover_finalized": false,
@@ -13499,7 +13501,7 @@
             "before_date": "2026-12-06",
             "venue": "ST",
             "race": 10,
-            "captured_at": "2026-12-06T15:33:17+08:00",
+            "captured_at": "2026-12-06T15:34:57+08:00",
             "forms": {
               "1": {
                 "status": "ready",
@@ -14061,7 +14063,7 @@
         "before_date": "2026-12-06",
         "venue": "ST",
         "race": 10,
-        "captured_at": "2026-12-06T15:33:17+08:00",
+        "captured_at": "2026-12-06T15:34:57+08:00",
         "forms": {
           "1": {
             "status": "ready",
@@ -14828,7 +14830,7 @@
         "date": "2026-12-06",
         "venue": "ST",
         "race": 11,
-        "captured_at": "2026-12-06T07:34:38.010Z",
+        "captured_at": "2026-12-06T07:35:16.765Z",
         "finalized": false,
         "primary_finalized": false,
         "cover_finalized": false,
@@ -15067,7 +15069,7 @@
             "before_date": "2026-12-06",
             "venue": "ST",
             "race": 11,
-            "captured_at": "2026-12-06T15:33:17+08:00",
+            "captured_at": "2026-12-06T15:34:57+08:00",
             "forms": {
               "1": {
                 "status": "ready",
@@ -15521,7 +15523,7 @@
         "before_date": "2026-12-06",
         "venue": "ST",
         "race": 11,
-        "captured_at": "2026-12-06T15:33:17+08:00",
+        "captured_at": "2026-12-06T15:34:57+08:00",
         "forms": {
           "1": {
             "status": "ready",
@@ -15952,11 +15954,11 @@
       }
     }
   ],
-  "updated_at": "2026-12-06T15:34:38+08:00",
+  "updated_at": "2026-12-06T15:35:16+08:00",
   "status": "live",
   "tips_checked_at": null,
   "tips_due_at": "2026-12-06T10:45:00+08:00",
-  "heartbeat": "2026-12-06T15:34:36.729050+08:00",
+  "heartbeat": "2026-12-06T15:35:16.729405+08:00",
   "errors": [],
   "collection_policy": {
     "index": false,
