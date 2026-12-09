@@ -4346,72 +4346,96 @@
         {
           "no": 1,
           "name": "一定掂",
+          "jockey_id": "PZ",
+          "jockey": "潘頓",
           "draw": 2,
           "horse_id": "HK_2023_J225"
         },
         {
           "no": 2,
           "name": "將睿",
+          "jockey_id": "MR",
+          "jockey": "莫雅",
           "draw": 10,
           "horse_id": "HK_2024_K356"
         },
         {
           "no": 3,
           "name": "富國兄弟",
+          "jockey_id": "HCY",
+          "jockey": "何澤堯",
           "draw": 11,
           "horse_id": "HK_2023_J396"
         },
         {
           "no": 4,
           "name": "風將",
+          "jockey_id": "BUW",
+          "jockey": "布宜學",
           "draw": 4,
           "horse_id": "HK_2025_L184"
         },
         {
           "no": 5,
           "name": "做好自己",
+          "jockey_id": "CJE",
+          "jockey": "周俊樂",
           "draw": 6,
           "horse_id": "HK_2023_J444"
         },
         {
           "no": 6,
           "name": "泰力",
+          "jockey_id": "MCJ",
+          "jockey": "麥道朗",
           "draw": 3,
           "horse_id": "HK_2025_L171"
         },
         {
           "no": 7,
           "name": "大千雄心",
+          "jockey_id": "MDB",
+          "jockey": "麥文堅",
           "draw": 7,
           "horse_id": "HK_2024_K398"
         },
         {
           "no": 8,
           "name": "細水長流",
+          "jockey_id": "MOJ",
+          "jockey": "莫雷拉",
           "draw": 8,
           "horse_id": "HK_2024_K562"
         },
         {
           "no": 9,
           "name": "紫辰之星",
+          "jockey_id": "BAM",
+          "jockey": "巴米高",
           "draw": 12,
           "horse_id": "HK_2025_L149"
         },
         {
           "no": 10,
           "name": "榮利雙收",
+          "jockey_id": "LC",
+          "jockey": "李慕華",
           "draw": 1,
           "horse_id": "HK_2024_K382"
         },
         {
           "no": 11,
           "name": "納百川",
+          "jockey_id": "OSR",
+          "jockey": "奧璇璧",
           "draw": 5,
           "horse_id": "HK_2023_J276"
         },
         {
           "no": 12,
           "name": "都靈冠星",
+          "jockey_id": "KRM",
+          "jockey": "金美琪",
           "draw": 9,
           "horse_id": "HK_2025_L024"
         }
@@ -4467,10 +4491,47 @@
       "result": null,
       "locked": false,
       "draw_top5": {
-        "status": "pending",
+        "status": "ready",
         "start_date": "2026-09-01",
         "before_date": "2026-12-09",
-        "riders": [],
+        "riders": [
+          {
+            "no": 1,
+            "jockey": "潘頓",
+            "jockey_id": "PZ",
+            "draw": 2,
+            "placed": 13,
+            "starts": 18,
+            "rate": 0.7222222222222222
+          },
+          {
+            "no": 3,
+            "jockey": "何澤堯",
+            "jockey_id": "HCY",
+            "draw": 11,
+            "placed": 4,
+            "starts": 18,
+            "rate": 0.2222222222222222
+          },
+          {
+            "no": 5,
+            "jockey": "周俊樂",
+            "jockey_id": "CJE",
+            "draw": 6,
+            "placed": 3,
+            "starts": 17,
+            "rate": 0.17647058823529413
+          },
+          {
+            "no": 11,
+            "jockey": "奧璇璧",
+            "jockey_id": "OSR",
+            "draw": 5,
+            "placed": 0,
+            "starts": 3,
+            "rate": 0.0
+          }
+        ],
         "method_version": "jockey_draw_only_v3",
         "method": "top3/starts; exact jockey and draw; all venues, tracks, rails and distances; prior days only; rate desc, starts desc, saddle asc"
       },
@@ -4482,7 +4543,7 @@
         "date": "2026-12-09",
         "venue": "HV",
         "race": 7,
-        "captured_at": "2026-12-09T13:32:42.315Z",
+        "captured_at": "2026-12-09T13:34:02.827Z",
         "finalized": false,
         "primary_finalized": false,
         "cover_finalized": false,
@@ -4511,72 +4572,96 @@
             {
               "no": 1,
               "name": "一定掂",
+              "jockey_id": "PZ",
+              "jockey": "潘頓",
               "draw": 2,
               "horse_id": "HK_2023_J225"
             },
             {
               "no": 2,
               "name": "將睿",
+              "jockey_id": "MR",
+              "jockey": "莫雅",
               "draw": 10,
               "horse_id": "HK_2024_K356"
             },
             {
               "no": 3,
               "name": "富國兄弟",
+              "jockey_id": "HCY",
+              "jockey": "何澤堯",
               "draw": 11,
               "horse_id": "HK_2023_J396"
             },
             {
               "no": 4,
               "name": "風將",
+              "jockey_id": "BUW",
+              "jockey": "布宜學",
               "draw": 4,
               "horse_id": "HK_2025_L184"
             },
             {
               "no": 5,
               "name": "做好自己",
+              "jockey_id": "CJE",
+              "jockey": "周俊樂",
               "draw": 6,
               "horse_id": "HK_2023_J444"
             },
             {
               "no": 6,
               "name": "泰力",
+              "jockey_id": "MCJ",
+              "jockey": "麥道朗",
               "draw": 3,
               "horse_id": "HK_2025_L171"
             },
             {
               "no": 7,
               "name": "大千雄心",
+              "jockey_id": "MDB",
+              "jockey": "麥文堅",
               "draw": 7,
               "horse_id": "HK_2024_K398"
             },
             {
               "no": 8,
               "name": "細水長流",
+              "jockey_id": "MOJ",
+              "jockey": "莫雷拉",
               "draw": 8,
               "horse_id": "HK_2024_K562"
             },
             {
               "no": 9,
               "name": "紫辰之星",
+              "jockey_id": "BAM",
+              "jockey": "巴米高",
               "draw": 12,
               "horse_id": "HK_2025_L149"
             },
             {
               "no": 10,
               "name": "榮利雙收",
+              "jockey_id": "LC",
+              "jockey": "李慕華",
               "draw": 1,
               "horse_id": "HK_2024_K382"
             },
             {
               "no": 11,
               "name": "納百川",
+              "jockey_id": "OSR",
+              "jockey": "奧璇璧",
               "draw": 5,
               "horse_id": "HK_2023_J276"
             },
             {
               "no": 12,
               "name": "都靈冠星",
+              "jockey_id": "KRM",
+              "jockey": "金美琪",
               "draw": 9,
               "horse_id": "HK_2025_L024"
             }
@@ -4621,10 +4706,47 @@
             }
           },
           "draw_top5": {
-            "status": "pending",
+            "status": "ready",
             "start_date": "2026-09-01",
             "before_date": "2026-12-09",
-            "riders": [],
+            "riders": [
+              {
+                "no": 1,
+                "jockey": "潘頓",
+                "jockey_id": "PZ",
+                "draw": 2,
+                "placed": 13,
+                "starts": 18,
+                "rate": 0.7222222222222222
+              },
+              {
+                "no": 3,
+                "jockey": "何澤堯",
+                "jockey_id": "HCY",
+                "draw": 11,
+                "placed": 4,
+                "starts": 18,
+                "rate": 0.2222222222222222
+              },
+              {
+                "no": 5,
+                "jockey": "周俊樂",
+                "jockey_id": "CJE",
+                "draw": 6,
+                "placed": 3,
+                "starts": 17,
+                "rate": 0.17647058823529413
+              },
+              {
+                "no": 11,
+                "jockey": "奧璇璧",
+                "jockey_id": "OSR",
+                "draw": 5,
+                "placed": 0,
+                "starts": 3,
+                "rate": 0
+              }
+            ],
             "method_version": "jockey_draw_only_v3",
             "method": "top3/starts; exact jockey and draw; all venues, tracks, rails and distances; prior days only; rate desc, starts desc, saddle asc"
           },
@@ -4635,7 +4757,7 @@
             "before_date": "2026-12-09",
             "venue": "HV",
             "race": 7,
-            "captured_at": "2026-12-09T21:32:02+08:00",
+            "captured_at": "2026-12-09T21:33:43+08:00",
             "forms": {
               "1": {
                 "status": "ready",
@@ -5167,7 +5289,7 @@
         "before_date": "2026-12-09",
         "venue": "HV",
         "race": 7,
-        "captured_at": "2026-12-09T21:32:02+08:00",
+        "captured_at": "2026-12-09T21:33:43+08:00",
         "forms": {
           "1": {
             "status": "ready",
@@ -5825,7 +5947,7 @@
         "date": "2026-12-09",
         "venue": "HV",
         "race": 8,
-        "captured_at": "2026-12-09T13:32:42.315Z",
+        "captured_at": "2026-12-09T13:34:02.827Z",
         "finalized": false,
         "primary_finalized": false,
         "cover_finalized": false,
@@ -5978,7 +6100,7 @@
             "before_date": "2026-12-09",
             "venue": "HV",
             "race": 8,
-            "captured_at": "2026-12-09T21:32:02+08:00",
+            "captured_at": "2026-12-09T21:33:43+08:00",
             "forms": {
               "1": {
                 "status": "ready",
@@ -6470,7 +6592,7 @@
         "before_date": "2026-12-09",
         "venue": "HV",
         "race": 8,
-        "captured_at": "2026-12-09T21:32:02+08:00",
+        "captured_at": "2026-12-09T21:33:43+08:00",
         "forms": {
           "1": {
             "status": "ready",
@@ -7158,7 +7280,7 @@
         "date": "2026-12-09",
         "venue": "HV",
         "race": 9,
-        "captured_at": "2026-12-09T13:32:42.315Z",
+        "captured_at": "2026-12-09T13:34:02.827Z",
         "finalized": false,
         "primary_finalized": false,
         "cover_finalized": false,
@@ -7381,7 +7503,7 @@
             "before_date": "2026-12-09",
             "venue": "HV",
             "race": 9,
-            "captured_at": "2026-12-09T21:32:02+08:00",
+            "captured_at": "2026-12-09T21:33:43+08:00",
             "forms": {
               "1": {
                 "status": "ready",
@@ -7868,7 +7990,7 @@
         "before_date": "2026-12-09",
         "venue": "HV",
         "race": 9,
-        "captured_at": "2026-12-09T21:32:02+08:00",
+        "captured_at": "2026-12-09T21:33:43+08:00",
         "forms": {
           "1": {
             "status": "ready",
@@ -8337,11 +8459,11 @@
       }
     }
   ],
-  "updated_at": "2026-12-09T21:32:42+08:00",
+  "updated_at": "2026-12-09T21:34:02+08:00",
   "status": "live",
   "tips_checked_at": null,
   "tips_due_at": "2026-12-09T16:30:00+08:00",
-  "heartbeat": "2026-12-09T21:32:42.290090+08:00",
+  "heartbeat": "2026-12-09T21:34:02.290561+08:00",
   "errors": [],
   "collection_policy": {
     "index": false,
