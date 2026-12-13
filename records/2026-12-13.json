@@ -2498,8 +2498,28 @@
       "rail": "A+3",
       "tips": {
         "meiji": {
-          "status": "pending",
-          "horses": []
+          "status": "ready",
+          "source_date": "2026-12-13",
+          "source": "https://racing.on.cc/racing/fav/20261213/rjfavf0201x0.html",
+          "captured_at": "2026-12-13T15:30:40+08:00",
+          "horses": [
+            {
+              "no": 8,
+              "name": "小鳥天堂"
+            },
+            {
+              "no": 13,
+              "name": "星茴香"
+            },
+            {
+              "no": 1,
+              "name": "祝願"
+            },
+            {
+              "no": 2,
+              "name": "越野跑"
+            }
+          ]
         },
         "ball": {
           "status": "pending",
@@ -2582,7 +2602,7 @@
         "date": "2026-12-13",
         "venue": "ST",
         "race": 7,
-        "captured_at": "2026-12-13T07:29:38.484Z",
+        "captured_at": "2026-12-13T07:30:51.733Z",
         "finalized": false,
         "primary_finalized": false,
         "cover_finalized": false,
@@ -2596,7 +2616,7 @@
         },
         "cover": {
           "status": "pending",
-          "reason": "待同日明治四選"
+          "reason": "待同場膽拖初版"
         },
         "input": {
           "date": "2026-12-13",
@@ -2724,8 +2744,28 @@
           "scratched": [],
           "tips": {
             "meiji": {
-              "status": "pending",
-              "horses": []
+              "status": "ready",
+              "source_date": "2026-12-13",
+              "source": "https://racing.on.cc/racing/fav/20261213/rjfavf0201x0.html",
+              "captured_at": "2026-12-13T15:30:40+08:00",
+              "horses": [
+                {
+                  "no": 8,
+                  "name": "小鳥天堂"
+                },
+                {
+                  "no": 13,
+                  "name": "星茴香"
+                },
+                {
+                  "no": 1,
+                  "name": "祝願"
+                },
+                {
+                  "no": 2,
+                  "name": "越野跑"
+                }
+              ]
             },
             "ball": {
               "status": "pending",
@@ -2794,6 +2834,382 @@
             "method_version": "jockey_draw_only_v3",
             "method": "top3/starts; exact jockey and draw; all venues, tracks, rails and distances; prior days only; rate desc, starts desc, saddle asc"
           },
+          "front_support": {
+            "method": "front-three-starts-v1",
+            "status": "ready",
+            "date": "2026-12-13",
+            "before_date": "2026-12-13",
+            "venue": "ST",
+            "race": 7,
+            "captured_at": "2026-12-13T15:30:40+08:00",
+            "forms": {
+              "1": {
+                "status": "ready",
+                "last_date": "2026-11-22",
+                "last_finish": 1,
+                "style_n": 3,
+                "median": 7,
+                "recent": [
+                  {
+                    "date": "2026-11-22",
+                    "finish": 1,
+                    "positions": [
+                      5,
+                      5,
+                      6,
+                      1
+                    ]
+                  },
+                  {
+                    "date": "2026-10-19",
+                    "finish": 3,
+                    "positions": [
+                      7,
+                      7,
+                      8,
+                      3
+                    ]
+                  },
+                  {
+                    "date": "2026-04-26",
+                    "finish": 1,
+                    "positions": [
+                      12,
+                      12,
+                      9,
+                      1
+                    ]
+                  }
+                ],
+                "horse_id": "HK_2023_J256",
+                "source": "https://racing.hkjc.com/zh-hk/local/information/horse?HorseId=HK_2023_J256&Option=1",
+                "captured_at": "2026-12-13T15:30:40+08:00"
+              },
+              "2": {
+                "status": "ready",
+                "style_n": 0,
+                "median": null,
+                "last_date": null,
+                "last_finish": null,
+                "horse_id": "HK_2026_M906",
+                "source": "https://racing.hkjc.com/zh-hk/local/information/horse?HorseId=HK_2026_M906&Option=1",
+                "captured_at": "2026-12-13T15:30:41+08:00"
+              },
+              "3": {
+                "status": "ready",
+                "style_n": 0,
+                "median": null,
+                "last_date": null,
+                "last_finish": null,
+                "horse_id": "HK_2024_K933",
+                "source": "https://racing.hkjc.com/zh-hk/local/information/horse?HorseId=HK_2024_K933&Option=1",
+                "captured_at": "2026-12-13T15:30:40+08:00"
+              },
+              "4": {
+                "status": "ready",
+                "last_date": "2026-11-22",
+                "last_finish": 6,
+                "style_n": 3,
+                "median": 8,
+                "recent": [
+                  {
+                    "date": "2026-11-22",
+                    "finish": 6,
+                    "positions": [
+                      7,
+                      7,
+                      8,
+                      6
+                    ]
+                  },
+                  {
+                    "date": "2026-10-19",
+                    "finish": 6,
+                    "positions": [
+                      9,
+                      9,
+                      9,
+                      6
+                    ]
+                  },
+                  {
+                    "date": "2026-09-27",
+                    "finish": 8,
+                    "positions": [
+                      8,
+                      7,
+                      7,
+                      8
+                    ]
+                  }
+                ],
+                "horse_id": "HK_2022_H302",
+                "source": "https://racing.hkjc.com/zh-hk/local/information/horse?HorseId=HK_2022_H302&Option=1",
+                "captured_at": "2026-12-13T15:30:41+08:00"
+              },
+              "5": {
+                "status": "ready",
+                "last_date": "2026-11-22",
+                "last_finish": 3,
+                "style_n": 3,
+                "median": 9,
+                "recent": [
+                  {
+                    "date": "2026-11-22",
+                    "finish": 3,
+                    "positions": [
+                      3,
+                      3,
+                      3,
+                      3
+                    ]
+                  },
+                  {
+                    "date": "2026-09-27",
+                    "finish": 2,
+                    "positions": [
+                      9,
+                      9,
+                      9,
+                      2
+                    ]
+                  },
+                  {
+                    "date": "2026-06-21",
+                    "finish": 2,
+                    "positions": [
+                      10,
+                      10,
+                      9,
+                      2
+                    ]
+                  }
+                ],
+                "horse_id": "HK_2022_H399",
+                "source": "https://racing.hkjc.com/zh-hk/local/information/horse?HorseId=HK_2022_H399&Option=1",
+                "captured_at": "2026-12-13T15:30:41+08:00"
+              },
+              "6": {
+                "status": "ready",
+                "style_n": 0,
+                "median": null,
+                "last_date": null,
+                "last_finish": null,
+                "horse_id": "HK_2026_M907",
+                "source": "https://racing.hkjc.com/zh-hk/local/information/horse?HorseId=HK_2026_M907&Option=1",
+                "captured_at": "2026-12-13T15:30:41+08:00"
+              },
+              "7": {
+                "status": "ready",
+                "last_date": "2026-11-22",
+                "last_finish": 4,
+                "style_n": 3,
+                "median": 6,
+                "recent": [
+                  {
+                    "date": "2026-11-22",
+                    "finish": 4,
+                    "positions": [
+                      6,
+                      6,
+                      5,
+                      4
+                    ]
+                  },
+                  {
+                    "date": "2026-10-19",
+                    "finish": 1,
+                    "positions": [
+                      6,
+                      5,
+                      4,
+                      1
+                    ]
+                  },
+                  {
+                    "date": "2026-06-21",
+                    "finish": 2,
+                    "positions": [
+                      4,
+                      5,
+                      7,
+                      7,
+                      2
+                    ]
+                  }
+                ],
+                "horse_id": "HK_2024_K130",
+                "source": "https://racing.hkjc.com/zh-hk/local/information/horse?HorseId=HK_2024_K130&Option=1",
+                "captured_at": "2026-12-13T15:30:41+08:00"
+              },
+              "8": {
+                "status": "ready",
+                "last_date": "2026-11-22",
+                "last_finish": 2,
+                "style_n": 3,
+                "median": 4,
+                "recent": [
+                  {
+                    "date": "2026-11-22",
+                    "finish": 2,
+                    "positions": [
+                      4,
+                      4,
+                      4,
+                      2
+                    ]
+                  },
+                  {
+                    "date": "2026-09-27",
+                    "finish": 6,
+                    "positions": [
+                      4,
+                      4,
+                      4,
+                      6
+                    ]
+                  },
+                  {
+                    "date": "2026-06-21",
+                    "finish": 1,
+                    "positions": [
+                      6,
+                      6,
+                      6,
+                      1
+                    ]
+                  }
+                ],
+                "horse_id": "HK_2024_K246",
+                "source": "https://racing.hkjc.com/zh-hk/local/information/horse?HorseId=HK_2024_K246&Option=1",
+                "captured_at": "2026-12-13T15:30:42+08:00"
+              },
+              "9": {
+                "status": "ready",
+                "style_n": 0,
+                "median": null,
+                "last_date": null,
+                "last_finish": null,
+                "horse_id": "HK_2026_M908",
+                "source": "https://racing.hkjc.com/zh-hk/local/information/horse?HorseId=HK_2026_M908&Option=1",
+                "captured_at": "2026-12-13T15:30:41+08:00"
+              },
+              "10": {
+                "status": "ready",
+                "last_date": "2026-11-22",
+                "last_finish": 5,
+                "style_n": 3,
+                "median": 1,
+                "recent": [
+                  {
+                    "date": "2026-11-22",
+                    "finish": 5,
+                    "positions": [
+                      1,
+                      1,
+                      1,
+                      5
+                    ]
+                  },
+                  {
+                    "date": "2026-10-25",
+                    "finish": 5,
+                    "positions": [
+                      3,
+                      2,
+                      5
+                    ]
+                  },
+                  {
+                    "date": "2026-09-27",
+                    "finish": 4,
+                    "positions": [
+                      1,
+                      1,
+                      1,
+                      4
+                    ]
+                  }
+                ],
+                "horse_id": "HK_2022_H408",
+                "source": "https://racing.hkjc.com/zh-hk/local/information/horse?HorseId=HK_2022_H408&Option=1",
+                "captured_at": "2026-12-13T15:30:41+08:00"
+              },
+              "11": {
+                "status": "ready",
+                "last_date": "2026-11-22",
+                "last_finish": 8,
+                "style_n": 3,
+                "median": 10,
+                "recent": [
+                  {
+                    "date": "2026-11-22",
+                    "finish": 8,
+                    "positions": [
+                      9,
+                      9,
+                      9,
+                      8
+                    ]
+                  },
+                  {
+                    "date": "2026-11-08",
+                    "finish": 13,
+                    "positions": [
+                      10,
+                      9,
+                      10,
+                      13,
+                      13
+                    ]
+                  },
+                  {
+                    "date": "2026-10-19",
+                    "finish": 5,
+                    "positions": [
+                      11,
+                      10,
+                      10,
+                      5
+                    ]
+                  }
+                ],
+                "horse_id": "HK_2020_E058",
+                "source": "https://racing.hkjc.com/zh-hk/local/information/horse?HorseId=HK_2020_E058&Option=1",
+                "captured_at": "2026-12-13T15:30:42+08:00"
+              },
+              "12": {
+                "status": "ready",
+                "style_n": 0,
+                "median": null,
+                "last_date": null,
+                "last_finish": null,
+                "horse_id": "HK_2026_M909",
+                "source": "https://racing.hkjc.com/zh-hk/local/information/horse?HorseId=HK_2026_M909&Option=1",
+                "captured_at": "2026-12-13T15:30:42+08:00"
+              },
+              "13": {
+                "status": "ready",
+                "style_n": 0,
+                "median": null,
+                "last_date": null,
+                "last_finish": null,
+                "horse_id": "HK_2026_M910",
+                "source": "https://racing.hkjc.com/zh-hk/local/information/horse?HorseId=HK_2026_M910&Option=1",
+                "captured_at": "2026-12-13T15:30:42+08:00"
+              },
+              "14": {
+                "status": "ready",
+                "style_n": 0,
+                "median": null,
+                "last_date": null,
+                "last_finish": null,
+                "horse_id": "HK_2026_M911",
+                "source": "https://racing.hkjc.com/zh-hk/local/information/horse?HorseId=HK_2026_M911&Option=1",
+                "captured_at": "2026-12-13T15:30:42+08:00"
+              }
+            }
+          },
           "odds": {}
         },
         "cover_input": null,
@@ -2805,6 +3221,388 @@
         "secondary_finalized": false,
         "secondary_captured_at": null,
         "secondary_input": null
+      },
+      "banker_initial_error": "HTTP Error 404: Not Found",
+      "sha_tin_four": {
+        "status": "pending",
+        "numbers": [],
+        "error": "HTTP Error 404: Not Found"
+      },
+      "front_support": {
+        "method": "front-three-starts-v1",
+        "status": "ready",
+        "date": "2026-12-13",
+        "before_date": "2026-12-13",
+        "venue": "ST",
+        "race": 7,
+        "captured_at": "2026-12-13T15:30:40+08:00",
+        "forms": {
+          "1": {
+            "status": "ready",
+            "last_date": "2026-11-22",
+            "last_finish": 1,
+            "style_n": 3,
+            "median": 7,
+            "recent": [
+              {
+                "date": "2026-11-22",
+                "finish": 1,
+                "positions": [
+                  5,
+                  5,
+                  6,
+                  1
+                ]
+              },
+              {
+                "date": "2026-10-19",
+                "finish": 3,
+                "positions": [
+                  7,
+                  7,
+                  8,
+                  3
+                ]
+              },
+              {
+                "date": "2026-04-26",
+                "finish": 1,
+                "positions": [
+                  12,
+                  12,
+                  9,
+                  1
+                ]
+              }
+            ],
+            "horse_id": "HK_2023_J256",
+            "source": "https://racing.hkjc.com/zh-hk/local/information/horse?HorseId=HK_2023_J256&Option=1",
+            "captured_at": "2026-12-13T15:30:40+08:00"
+          },
+          "2": {
+            "status": "ready",
+            "style_n": 0,
+            "median": null,
+            "last_date": null,
+            "last_finish": null,
+            "horse_id": "HK_2026_M906",
+            "source": "https://racing.hkjc.com/zh-hk/local/information/horse?HorseId=HK_2026_M906&Option=1",
+            "captured_at": "2026-12-13T15:30:41+08:00"
+          },
+          "3": {
+            "status": "ready",
+            "style_n": 0,
+            "median": null,
+            "last_date": null,
+            "last_finish": null,
+            "horse_id": "HK_2024_K933",
+            "source": "https://racing.hkjc.com/zh-hk/local/information/horse?HorseId=HK_2024_K933&Option=1",
+            "captured_at": "2026-12-13T15:30:40+08:00"
+          },
+          "4": {
+            "status": "ready",
+            "last_date": "2026-11-22",
+            "last_finish": 6,
+            "style_n": 3,
+            "median": 8,
+            "recent": [
+              {
+                "date": "2026-11-22",
+                "finish": 6,
+                "positions": [
+                  7,
+                  7,
+                  8,
+                  6
+                ]
+              },
+              {
+                "date": "2026-10-19",
+                "finish": 6,
+                "positions": [
+                  9,
+                  9,
+                  9,
+                  6
+                ]
+              },
+              {
+                "date": "2026-09-27",
+                "finish": 8,
+                "positions": [
+                  8,
+                  7,
+                  7,
+                  8
+                ]
+              }
+            ],
+            "horse_id": "HK_2022_H302",
+            "source": "https://racing.hkjc.com/zh-hk/local/information/horse?HorseId=HK_2022_H302&Option=1",
+            "captured_at": "2026-12-13T15:30:41+08:00"
+          },
+          "5": {
+            "status": "ready",
+            "last_date": "2026-11-22",
+            "last_finish": 3,
+            "style_n": 3,
+            "median": 9,
+            "recent": [
+              {
+                "date": "2026-11-22",
+                "finish": 3,
+                "positions": [
+                  3,
+                  3,
+                  3,
+                  3
+                ]
+              },
+              {
+                "date": "2026-09-27",
+                "finish": 2,
+                "positions": [
+                  9,
+                  9,
+                  9,
+                  2
+                ]
+              },
+              {
+                "date": "2026-06-21",
+                "finish": 2,
+                "positions": [
+                  10,
+                  10,
+                  9,
+                  2
+                ]
+              }
+            ],
+            "horse_id": "HK_2022_H399",
+            "source": "https://racing.hkjc.com/zh-hk/local/information/horse?HorseId=HK_2022_H399&Option=1",
+            "captured_at": "2026-12-13T15:30:41+08:00"
+          },
+          "6": {
+            "status": "ready",
+            "style_n": 0,
+            "median": null,
+            "last_date": null,
+            "last_finish": null,
+            "horse_id": "HK_2026_M907",
+            "source": "https://racing.hkjc.com/zh-hk/local/information/horse?HorseId=HK_2026_M907&Option=1",
+            "captured_at": "2026-12-13T15:30:41+08:00"
+          },
+          "7": {
+            "status": "ready",
+            "last_date": "2026-11-22",
+            "last_finish": 4,
+            "style_n": 3,
+            "median": 6,
+            "recent": [
+              {
+                "date": "2026-11-22",
+                "finish": 4,
+                "positions": [
+                  6,
+                  6,
+                  5,
+                  4
+                ]
+              },
+              {
+                "date": "2026-10-19",
+                "finish": 1,
+                "positions": [
+                  6,
+                  5,
+                  4,
+                  1
+                ]
+              },
+              {
+                "date": "2026-06-21",
+                "finish": 2,
+                "positions": [
+                  4,
+                  5,
+                  7,
+                  7,
+                  2
+                ]
+              }
+            ],
+            "horse_id": "HK_2024_K130",
+            "source": "https://racing.hkjc.com/zh-hk/local/information/horse?HorseId=HK_2024_K130&Option=1",
+            "captured_at": "2026-12-13T15:30:41+08:00"
+          },
+          "8": {
+            "status": "ready",
+            "last_date": "2026-11-22",
+            "last_finish": 2,
+            "style_n": 3,
+            "median": 4,
+            "recent": [
+              {
+                "date": "2026-11-22",
+                "finish": 2,
+                "positions": [
+                  4,
+                  4,
+                  4,
+                  2
+                ]
+              },
+              {
+                "date": "2026-09-27",
+                "finish": 6,
+                "positions": [
+                  4,
+                  4,
+                  4,
+                  6
+                ]
+              },
+              {
+                "date": "2026-06-21",
+                "finish": 1,
+                "positions": [
+                  6,
+                  6,
+                  6,
+                  1
+                ]
+              }
+            ],
+            "horse_id": "HK_2024_K246",
+            "source": "https://racing.hkjc.com/zh-hk/local/information/horse?HorseId=HK_2024_K246&Option=1",
+            "captured_at": "2026-12-13T15:30:42+08:00"
+          },
+          "9": {
+            "status": "ready",
+            "style_n": 0,
+            "median": null,
+            "last_date": null,
+            "last_finish": null,
+            "horse_id": "HK_2026_M908",
+            "source": "https://racing.hkjc.com/zh-hk/local/information/horse?HorseId=HK_2026_M908&Option=1",
+            "captured_at": "2026-12-13T15:30:41+08:00"
+          },
+          "10": {
+            "status": "ready",
+            "last_date": "2026-11-22",
+            "last_finish": 5,
+            "style_n": 3,
+            "median": 1,
+            "recent": [
+              {
+                "date": "2026-11-22",
+                "finish": 5,
+                "positions": [
+                  1,
+                  1,
+                  1,
+                  5
+                ]
+              },
+              {
+                "date": "2026-10-25",
+                "finish": 5,
+                "positions": [
+                  3,
+                  2,
+                  5
+                ]
+              },
+              {
+                "date": "2026-09-27",
+                "finish": 4,
+                "positions": [
+                  1,
+                  1,
+                  1,
+                  4
+                ]
+              }
+            ],
+            "horse_id": "HK_2022_H408",
+            "source": "https://racing.hkjc.com/zh-hk/local/information/horse?HorseId=HK_2022_H408&Option=1",
+            "captured_at": "2026-12-13T15:30:41+08:00"
+          },
+          "11": {
+            "status": "ready",
+            "last_date": "2026-11-22",
+            "last_finish": 8,
+            "style_n": 3,
+            "median": 10,
+            "recent": [
+              {
+                "date": "2026-11-22",
+                "finish": 8,
+                "positions": [
+                  9,
+                  9,
+                  9,
+                  8
+                ]
+              },
+              {
+                "date": "2026-11-08",
+                "finish": 13,
+                "positions": [
+                  10,
+                  9,
+                  10,
+                  13,
+                  13
+                ]
+              },
+              {
+                "date": "2026-10-19",
+                "finish": 5,
+                "positions": [
+                  11,
+                  10,
+                  10,
+                  5
+                ]
+              }
+            ],
+            "horse_id": "HK_2020_E058",
+            "source": "https://racing.hkjc.com/zh-hk/local/information/horse?HorseId=HK_2020_E058&Option=1",
+            "captured_at": "2026-12-13T15:30:42+08:00"
+          },
+          "12": {
+            "status": "ready",
+            "style_n": 0,
+            "median": null,
+            "last_date": null,
+            "last_finish": null,
+            "horse_id": "HK_2026_M909",
+            "source": "https://racing.hkjc.com/zh-hk/local/information/horse?HorseId=HK_2026_M909&Option=1",
+            "captured_at": "2026-12-13T15:30:42+08:00"
+          },
+          "13": {
+            "status": "ready",
+            "style_n": 0,
+            "median": null,
+            "last_date": null,
+            "last_finish": null,
+            "horse_id": "HK_2026_M910",
+            "source": "https://racing.hkjc.com/zh-hk/local/information/horse?HorseId=HK_2026_M910&Option=1",
+            "captured_at": "2026-12-13T15:30:42+08:00"
+          },
+          "14": {
+            "status": "ready",
+            "style_n": 0,
+            "median": null,
+            "last_date": null,
+            "last_finish": null,
+            "horse_id": "HK_2026_M911",
+            "source": "https://racing.hkjc.com/zh-hk/local/information/horse?HorseId=HK_2026_M911&Option=1",
+            "captured_at": "2026-12-13T15:30:42+08:00"
+          }
+        }
       }
     },
     {
@@ -2924,8 +3722,28 @@
       "rail": "A+3",
       "tips": {
         "meiji": {
-          "status": "pending",
-          "horses": []
+          "status": "ready",
+          "source_date": "2026-12-13",
+          "source": "https://racing.on.cc/racing/fav/20261213/rjfavf0201x0.html",
+          "captured_at": "2026-12-13T15:30:40+08:00",
+          "horses": [
+            {
+              "no": 4,
+              "name": "國民樂派"
+            },
+            {
+              "no": 13,
+              "name": "劇唱一姐"
+            },
+            {
+              "no": 2,
+              "name": "星羅圖"
+            },
+            {
+              "no": 5,
+              "name": "神彈力"
+            }
+          ]
         },
         "ball": {
           "status": "pending",
@@ -3008,7 +3826,7 @@
         "date": "2026-12-13",
         "venue": "ST",
         "race": 8,
-        "captured_at": "2026-12-13T07:29:38.484Z",
+        "captured_at": "2026-12-13T07:30:51.733Z",
         "finalized": false,
         "primary_finalized": false,
         "cover_finalized": false,
@@ -3022,7 +3840,7 @@
         },
         "cover": {
           "status": "pending",
-          "reason": "待同日明治四選"
+          "reason": "待同場膽拖初版"
         },
         "input": {
           "date": "2026-12-13",
@@ -3142,8 +3960,28 @@
           "scratched": [],
           "tips": {
             "meiji": {
-              "status": "pending",
-              "horses": []
+              "status": "ready",
+              "source_date": "2026-12-13",
+              "source": "https://racing.on.cc/racing/fav/20261213/rjfavf0201x0.html",
+              "captured_at": "2026-12-13T15:30:40+08:00",
+              "horses": [
+                {
+                  "no": 4,
+                  "name": "國民樂派"
+                },
+                {
+                  "no": 13,
+                  "name": "劇唱一姐"
+                },
+                {
+                  "no": 2,
+                  "name": "星羅圖"
+                },
+                {
+                  "no": 5,
+                  "name": "神彈力"
+                }
+              ]
             },
             "ball": {
               "status": "pending",
@@ -3212,6 +4050,317 @@
             "method_version": "jockey_draw_only_v3",
             "method": "top3/starts; exact jockey and draw; all venues, tracks, rails and distances; prior days only; rate desc, starts desc, saddle asc"
           },
+          "front_support": {
+            "method": "front-three-starts-v1",
+            "status": "ready",
+            "date": "2026-12-13",
+            "before_date": "2026-12-13",
+            "venue": "ST",
+            "race": 8,
+            "captured_at": "2026-12-13T15:30:40+08:00",
+            "forms": {
+              "1": {
+                "status": "ready",
+                "style_n": 0,
+                "median": null,
+                "last_date": null,
+                "last_finish": null,
+                "horse_id": "HK_2026_M912",
+                "source": "https://racing.hkjc.com/zh-hk/local/information/horse?HorseId=HK_2026_M912&Option=1",
+                "captured_at": "2026-12-13T15:30:42+08:00"
+              },
+              "2": {
+                "status": "ready",
+                "style_n": 0,
+                "median": null,
+                "last_date": null,
+                "last_finish": null,
+                "horse_id": "HK_2026_M913",
+                "source": "https://racing.hkjc.com/zh-hk/local/information/horse?HorseId=HK_2026_M913&Option=1",
+                "captured_at": "2026-12-13T15:30:43+08:00"
+              },
+              "3": {
+                "status": "ready",
+                "last_date": "2026-11-22",
+                "last_finish": 5,
+                "style_n": 3,
+                "median": 4,
+                "recent": [
+                  {
+                    "date": "2026-11-22",
+                    "finish": 5,
+                    "positions": [
+                      3,
+                      3,
+                      3,
+                      5,
+                      5
+                    ]
+                  },
+                  {
+                    "date": "2026-10-19",
+                    "finish": 11,
+                    "positions": [
+                      4,
+                      4,
+                      5,
+                      11
+                    ]
+                  },
+                  {
+                    "date": "2026-04-26",
+                    "finish": 5,
+                    "positions": [
+                      5,
+                      5,
+                      4,
+                      5
+                    ]
+                  }
+                ],
+                "horse_id": "HK_2020_E436",
+                "source": "https://racing.hkjc.com/zh-hk/local/information/horse?HorseId=HK_2020_E436&Option=1",
+                "captured_at": "2026-12-13T15:30:44+08:00"
+              },
+              "4": {
+                "status": "ready",
+                "style_n": 0,
+                "median": null,
+                "last_date": null,
+                "last_finish": null,
+                "horse_id": "HK_2026_M914",
+                "source": "https://racing.hkjc.com/zh-hk/local/information/horse?HorseId=HK_2026_M914&Option=1",
+                "captured_at": "2026-12-13T15:30:43+08:00"
+              },
+              "5": {
+                "status": "ready",
+                "style_n": 0,
+                "median": null,
+                "last_date": null,
+                "last_finish": null,
+                "horse_id": "HK_2026_M915",
+                "source": "https://racing.hkjc.com/zh-hk/local/information/horse?HorseId=HK_2026_M915&Option=1",
+                "captured_at": "2026-12-13T15:30:43+08:00"
+              },
+              "6": {
+                "status": "ready",
+                "style_n": 0,
+                "median": null,
+                "last_date": null,
+                "last_finish": null,
+                "horse_id": "HK_2026_M916",
+                "source": "https://racing.hkjc.com/zh-hk/local/information/horse?HorseId=HK_2026_M916&Option=1",
+                "captured_at": "2026-12-13T15:30:44+08:00"
+              },
+              "7": {
+                "status": "ready",
+                "last_date": "2026-04-26",
+                "last_finish": 5,
+                "style_n": 1,
+                "median": 2,
+                "recent": [
+                  {
+                    "date": "2026-04-26",
+                    "finish": 5,
+                    "positions": [
+                      2,
+                      2,
+                      2,
+                      2,
+                      5
+                    ]
+                  }
+                ],
+                "horse_id": "HK_2025_L922",
+                "source": "https://racing.hkjc.com/zh-hk/local/information/horse?HorseId=HK_2025_L922&Option=1",
+                "captured_at": "2026-12-13T15:30:45+08:00"
+              },
+              "8": {
+                "status": "ready",
+                "last_date": "2026-04-26",
+                "last_finish": 3,
+                "style_n": 2,
+                "median": 6,
+                "recent": [
+                  {
+                    "date": "2026-04-26",
+                    "finish": 3,
+                    "positions": [
+                      10,
+                      9,
+                      10,
+                      3
+                    ]
+                  },
+                  {
+                    "date": "2025-12-14",
+                    "finish": 4,
+                    "positions": [
+                      2,
+                      5,
+                      4,
+                      4
+                    ]
+                  }
+                ],
+                "horse_id": "HK_2024_K902",
+                "source": "https://racing.hkjc.com/zh-hk/local/information/horse?HorseId=HK_2024_K902&Option=1",
+                "captured_at": "2026-12-13T15:30:46+08:00"
+              },
+              "9": {
+                "status": "ready",
+                "last_date": "2026-11-22",
+                "last_finish": 9,
+                "style_n": 3,
+                "median": 5,
+                "recent": [
+                  {
+                    "date": "2026-11-22",
+                    "finish": 9,
+                    "positions": [
+                      8,
+                      8,
+                      7,
+                      9
+                    ]
+                  },
+                  {
+                    "date": "2026-10-19",
+                    "finish": 9,
+                    "positions": [
+                      5,
+                      6,
+                      6,
+                      9
+                    ]
+                  },
+                  {
+                    "date": "2026-09-27",
+                    "finish": 3,
+                    "positions": [
+                      5,
+                      6,
+                      6,
+                      3
+                    ]
+                  }
+                ],
+                "horse_id": "HK_2024_K478",
+                "source": "https://racing.hkjc.com/zh-hk/local/information/horse?HorseId=HK_2024_K478&Option=1",
+                "captured_at": "2026-12-13T15:30:46+08:00"
+              },
+              "10": {
+                "status": "ready",
+                "last_date": "2026-11-22",
+                "last_finish": 2,
+                "style_n": 3,
+                "median": 6,
+                "recent": [
+                  {
+                    "date": "2026-11-22",
+                    "finish": 2,
+                    "positions": [
+                      6,
+                      5,
+                      5,
+                      4,
+                      2
+                    ]
+                  },
+                  {
+                    "date": "2026-11-08",
+                    "finish": 4,
+                    "positions": [
+                      9,
+                      11,
+                      11,
+                      10,
+                      4
+                    ]
+                  },
+                  {
+                    "date": "2026-10-14",
+                    "finish": 6,
+                    "positions": [
+                      4,
+                      4,
+                      5,
+                      8,
+                      6
+                    ]
+                  }
+                ],
+                "horse_id": "HK_2024_K057",
+                "source": "https://racing.hkjc.com/zh-hk/local/information/horse?HorseId=HK_2024_K057&Option=1",
+                "captured_at": "2026-12-13T15:30:49+08:00"
+              },
+              "11": {
+                "status": "ready",
+                "last_date": "2026-11-22",
+                "last_finish": 6,
+                "style_n": 3,
+                "median": 5,
+                "recent": [
+                  {
+                    "date": "2026-11-22",
+                    "finish": 6,
+                    "positions": [
+                      4,
+                      4,
+                      4,
+                      2,
+                      6
+                    ]
+                  },
+                  {
+                    "date": "2026-11-08",
+                    "finish": 3,
+                    "positions": [
+                      11,
+                      12,
+                      12,
+                      11,
+                      3
+                    ]
+                  },
+                  {
+                    "date": "2026-10-14",
+                    "finish": 1,
+                    "positions": [
+                      5,
+                      7,
+                      8,
+                      7,
+                      1
+                    ]
+                  }
+                ],
+                "horse_id": "HK_2023_J208",
+                "source": "https://racing.hkjc.com/zh-hk/local/information/horse?HorseId=HK_2023_J208&Option=1",
+                "captured_at": "2026-12-13T15:30:47+08:00"
+              },
+              "12": {
+                "status": "ready",
+                "style_n": 0,
+                "median": null,
+                "last_date": null,
+                "last_finish": null,
+                "horse_id": "HK_2026_M917",
+                "source": "https://racing.hkjc.com/zh-hk/local/information/horse?HorseId=HK_2026_M917&Option=1",
+                "captured_at": "2026-12-13T15:30:46+08:00"
+              },
+              "13": {
+                "status": "ready",
+                "style_n": 0,
+                "median": null,
+                "last_date": null,
+                "last_finish": null,
+                "horse_id": "HK_2026_M918",
+                "source": "https://racing.hkjc.com/zh-hk/local/information/horse?HorseId=HK_2026_M918&Option=1",
+                "captured_at": "2026-12-13T15:30:48+08:00"
+              }
+            }
+          },
           "odds": {}
         },
         "cover_input": null,
@@ -3223,6 +4372,323 @@
         "secondary_finalized": false,
         "secondary_captured_at": null,
         "secondary_input": null
+      },
+      "banker_initial_error": "HTTP Error 404: Not Found",
+      "sha_tin_four": {
+        "status": "pending",
+        "numbers": [],
+        "error": "HTTP Error 404: Not Found"
+      },
+      "front_support": {
+        "method": "front-three-starts-v1",
+        "status": "ready",
+        "date": "2026-12-13",
+        "before_date": "2026-12-13",
+        "venue": "ST",
+        "race": 8,
+        "captured_at": "2026-12-13T15:30:40+08:00",
+        "forms": {
+          "1": {
+            "status": "ready",
+            "style_n": 0,
+            "median": null,
+            "last_date": null,
+            "last_finish": null,
+            "horse_id": "HK_2026_M912",
+            "source": "https://racing.hkjc.com/zh-hk/local/information/horse?HorseId=HK_2026_M912&Option=1",
+            "captured_at": "2026-12-13T15:30:42+08:00"
+          },
+          "2": {
+            "status": "ready",
+            "style_n": 0,
+            "median": null,
+            "last_date": null,
+            "last_finish": null,
+            "horse_id": "HK_2026_M913",
+            "source": "https://racing.hkjc.com/zh-hk/local/information/horse?HorseId=HK_2026_M913&Option=1",
+            "captured_at": "2026-12-13T15:30:43+08:00"
+          },
+          "3": {
+            "status": "ready",
+            "last_date": "2026-11-22",
+            "last_finish": 5,
+            "style_n": 3,
+            "median": 4,
+            "recent": [
+              {
+                "date": "2026-11-22",
+                "finish": 5,
+                "positions": [
+                  3,
+                  3,
+                  3,
+                  5,
+                  5
+                ]
+              },
+              {
+                "date": "2026-10-19",
+                "finish": 11,
+                "positions": [
+                  4,
+                  4,
+                  5,
+                  11
+                ]
+              },
+              {
+                "date": "2026-04-26",
+                "finish": 5,
+                "positions": [
+                  5,
+                  5,
+                  4,
+                  5
+                ]
+              }
+            ],
+            "horse_id": "HK_2020_E436",
+            "source": "https://racing.hkjc.com/zh-hk/local/information/horse?HorseId=HK_2020_E436&Option=1",
+            "captured_at": "2026-12-13T15:30:44+08:00"
+          },
+          "4": {
+            "status": "ready",
+            "style_n": 0,
+            "median": null,
+            "last_date": null,
+            "last_finish": null,
+            "horse_id": "HK_2026_M914",
+            "source": "https://racing.hkjc.com/zh-hk/local/information/horse?HorseId=HK_2026_M914&Option=1",
+            "captured_at": "2026-12-13T15:30:43+08:00"
+          },
+          "5": {
+            "status": "ready",
+            "style_n": 0,
+            "median": null,
+            "last_date": null,
+            "last_finish": null,
+            "horse_id": "HK_2026_M915",
+            "source": "https://racing.hkjc.com/zh-hk/local/information/horse?HorseId=HK_2026_M915&Option=1",
+            "captured_at": "2026-12-13T15:30:43+08:00"
+          },
+          "6": {
+            "status": "ready",
+            "style_n": 0,
+            "median": null,
+            "last_date": null,
+            "last_finish": null,
+            "horse_id": "HK_2026_M916",
+            "source": "https://racing.hkjc.com/zh-hk/local/information/horse?HorseId=HK_2026_M916&Option=1",
+            "captured_at": "2026-12-13T15:30:44+08:00"
+          },
+          "7": {
+            "status": "ready",
+            "last_date": "2026-04-26",
+            "last_finish": 5,
+            "style_n": 1,
+            "median": 2,
+            "recent": [
+              {
+                "date": "2026-04-26",
+                "finish": 5,
+                "positions": [
+                  2,
+                  2,
+                  2,
+                  2,
+                  5
+                ]
+              }
+            ],
+            "horse_id": "HK_2025_L922",
+            "source": "https://racing.hkjc.com/zh-hk/local/information/horse?HorseId=HK_2025_L922&Option=1",
+            "captured_at": "2026-12-13T15:30:45+08:00"
+          },
+          "8": {
+            "status": "ready",
+            "last_date": "2026-04-26",
+            "last_finish": 3,
+            "style_n": 2,
+            "median": 6.0,
+            "recent": [
+              {
+                "date": "2026-04-26",
+                "finish": 3,
+                "positions": [
+                  10,
+                  9,
+                  10,
+                  3
+                ]
+              },
+              {
+                "date": "2025-12-14",
+                "finish": 4,
+                "positions": [
+                  2,
+                  5,
+                  4,
+                  4
+                ]
+              }
+            ],
+            "horse_id": "HK_2024_K902",
+            "source": "https://racing.hkjc.com/zh-hk/local/information/horse?HorseId=HK_2024_K902&Option=1",
+            "captured_at": "2026-12-13T15:30:46+08:00"
+          },
+          "9": {
+            "status": "ready",
+            "last_date": "2026-11-22",
+            "last_finish": 9,
+            "style_n": 3,
+            "median": 5,
+            "recent": [
+              {
+                "date": "2026-11-22",
+                "finish": 9,
+                "positions": [
+                  8,
+                  8,
+                  7,
+                  9
+                ]
+              },
+              {
+                "date": "2026-10-19",
+                "finish": 9,
+                "positions": [
+                  5,
+                  6,
+                  6,
+                  9
+                ]
+              },
+              {
+                "date": "2026-09-27",
+                "finish": 3,
+                "positions": [
+                  5,
+                  6,
+                  6,
+                  3
+                ]
+              }
+            ],
+            "horse_id": "HK_2024_K478",
+            "source": "https://racing.hkjc.com/zh-hk/local/information/horse?HorseId=HK_2024_K478&Option=1",
+            "captured_at": "2026-12-13T15:30:46+08:00"
+          },
+          "10": {
+            "status": "ready",
+            "last_date": "2026-11-22",
+            "last_finish": 2,
+            "style_n": 3,
+            "median": 6,
+            "recent": [
+              {
+                "date": "2026-11-22",
+                "finish": 2,
+                "positions": [
+                  6,
+                  5,
+                  5,
+                  4,
+                  2
+                ]
+              },
+              {
+                "date": "2026-11-08",
+                "finish": 4,
+                "positions": [
+                  9,
+                  11,
+                  11,
+                  10,
+                  4
+                ]
+              },
+              {
+                "date": "2026-10-14",
+                "finish": 6,
+                "positions": [
+                  4,
+                  4,
+                  5,
+                  8,
+                  6
+                ]
+              }
+            ],
+            "horse_id": "HK_2024_K057",
+            "source": "https://racing.hkjc.com/zh-hk/local/information/horse?HorseId=HK_2024_K057&Option=1",
+            "captured_at": "2026-12-13T15:30:49+08:00"
+          },
+          "11": {
+            "status": "ready",
+            "last_date": "2026-11-22",
+            "last_finish": 6,
+            "style_n": 3,
+            "median": 5,
+            "recent": [
+              {
+                "date": "2026-11-22",
+                "finish": 6,
+                "positions": [
+                  4,
+                  4,
+                  4,
+                  2,
+                  6
+                ]
+              },
+              {
+                "date": "2026-11-08",
+                "finish": 3,
+                "positions": [
+                  11,
+                  12,
+                  12,
+                  11,
+                  3
+                ]
+              },
+              {
+                "date": "2026-10-14",
+                "finish": 1,
+                "positions": [
+                  5,
+                  7,
+                  8,
+                  7,
+                  1
+                ]
+              }
+            ],
+            "horse_id": "HK_2023_J208",
+            "source": "https://racing.hkjc.com/zh-hk/local/information/horse?HorseId=HK_2023_J208&Option=1",
+            "captured_at": "2026-12-13T15:30:47+08:00"
+          },
+          "12": {
+            "status": "ready",
+            "style_n": 0,
+            "median": null,
+            "last_date": null,
+            "last_finish": null,
+            "horse_id": "HK_2026_M917",
+            "source": "https://racing.hkjc.com/zh-hk/local/information/horse?HorseId=HK_2026_M917&Option=1",
+            "captured_at": "2026-12-13T15:30:46+08:00"
+          },
+          "13": {
+            "status": "ready",
+            "style_n": 0,
+            "median": null,
+            "last_date": null,
+            "last_finish": null,
+            "horse_id": "HK_2026_M918",
+            "source": "https://racing.hkjc.com/zh-hk/local/information/horse?HorseId=HK_2026_M918&Option=1",
+            "captured_at": "2026-12-13T15:30:48+08:00"
+          }
+        }
       }
     },
     {
@@ -3350,8 +4816,30 @@
       "rail": "A+3",
       "tips": {
         "meiji": {
-          "status": "pending",
-          "horses": []
+          "status": "ready",
+          "source_date": "2026-12-13",
+          "source": "https://racing.on.cc/racing/fav/20261213/rjfavf0201x0.html",
+          "captured_at": "2026-12-13T15:30:40+08:00",
+          "horses": [
+            {
+              "no": 2,
+              "name": "綫路滿貫",
+              "source_name": "?路滿貫",
+              "name_repair": "single missing archive glyph; other characters match"
+            },
+            {
+              "no": 5,
+              "name": "閃耀天河"
+            },
+            {
+              "no": 1,
+              "name": "駿步騰飛"
+            },
+            {
+              "no": 6,
+              "name": "嘉應耀昇"
+            }
+          ]
         },
         "ball": {
           "status": "pending",
@@ -3434,7 +4922,7 @@
         "date": "2026-12-13",
         "venue": "ST",
         "race": 9,
-        "captured_at": "2026-12-13T07:29:38.484Z",
+        "captured_at": "2026-12-13T07:30:51.733Z",
         "finalized": false,
         "primary_finalized": false,
         "cover_finalized": false,
@@ -3448,7 +4936,7 @@
         },
         "cover": {
           "status": "pending",
-          "reason": "待同日明治四選"
+          "reason": "待同場膽拖初版"
         },
         "input": {
           "date": "2026-12-13",
@@ -3576,8 +5064,30 @@
           "scratched": [],
           "tips": {
             "meiji": {
-              "status": "pending",
-              "horses": []
+              "status": "ready",
+              "source_date": "2026-12-13",
+              "source": "https://racing.on.cc/racing/fav/20261213/rjfavf0201x0.html",
+              "captured_at": "2026-12-13T15:30:40+08:00",
+              "horses": [
+                {
+                  "no": 2,
+                  "name": "綫路滿貫",
+                  "source_name": "?路滿貫",
+                  "name_repair": "single missing archive glyph; other characters match"
+                },
+                {
+                  "no": 5,
+                  "name": "閃耀天河"
+                },
+                {
+                  "no": 1,
+                  "name": "駿步騰飛"
+                },
+                {
+                  "no": 6,
+                  "name": "嘉應耀昇"
+                }
+              ]
             },
             "ball": {
               "status": "pending",
@@ -3646,6 +5156,334 @@
             "method_version": "jockey_draw_only_v3",
             "method": "top3/starts; exact jockey and draw; all venues, tracks, rails and distances; prior days only; rate desc, starts desc, saddle asc"
           },
+          "front_support": {
+            "method": "front-three-starts-v1",
+            "status": "pending",
+            "date": "2026-12-13",
+            "before_date": "2026-12-13",
+            "venue": "ST",
+            "race": 9,
+            "captured_at": "2026-12-13T15:30:40+08:00",
+            "forms": {
+              "1": {
+                "status": "ready",
+                "last_date": "2026-11-11",
+                "last_finish": 4,
+                "style_n": 3,
+                "median": 9,
+                "recent": [
+                  {
+                    "date": "2026-11-11",
+                    "finish": 4,
+                    "positions": [
+                      6,
+                      5,
+                      4
+                    ]
+                  },
+                  {
+                    "date": "2026-10-11",
+                    "finish": 2,
+                    "positions": [
+                      9,
+                      6,
+                      2
+                    ]
+                  },
+                  {
+                    "date": "2026-03-08",
+                    "finish": 9,
+                    "positions": [
+                      12,
+                      11,
+                      9
+                    ]
+                  }
+                ],
+                "horse_id": "HK_2022_H395",
+                "source": "https://racing.hkjc.com/zh-hk/local/information/horse?HorseId=HK_2022_H395&Option=1",
+                "captured_at": "2026-12-13T15:30:47+08:00"
+              },
+              "2": {
+                "status": "ready",
+                "last_date": "2026-04-26",
+                "last_finish": 5,
+                "style_n": 3,
+                "median": 13,
+                "recent": [
+                  {
+                    "date": "2026-04-26",
+                    "finish": 5,
+                    "positions": [
+                      13,
+                      13,
+                      5
+                    ]
+                  },
+                  {
+                    "date": "2026-03-22",
+                    "finish": 9,
+                    "positions": [
+                      11,
+                      12,
+                      13,
+                      9
+                    ]
+                  },
+                  {
+                    "date": "2026-03-01",
+                    "finish": 12,
+                    "positions": [
+                      13,
+                      13,
+                      13,
+                      14,
+                      12
+                    ]
+                  }
+                ],
+                "horse_id": "HK_2024_K201",
+                "source": "https://racing.hkjc.com/zh-hk/local/information/horse?HorseId=HK_2024_K201&Option=1",
+                "captured_at": "2026-12-13T15:30:47+08:00"
+              },
+              "3": {
+                "status": "ready",
+                "last_date": "2026-11-22",
+                "last_finish": 4,
+                "style_n": 3,
+                "median": 3,
+                "recent": [
+                  {
+                    "date": "2026-11-22",
+                    "finish": 4,
+                    "positions": [
+                      1,
+                      1,
+                      4
+                    ]
+                  },
+                  {
+                    "date": "2026-10-25",
+                    "finish": 5,
+                    "positions": [
+                      3,
+                      3,
+                      5
+                    ]
+                  },
+                  {
+                    "date": "2026-10-11",
+                    "finish": 7,
+                    "positions": [
+                      6,
+                      8,
+                      7
+                    ]
+                  }
+                ],
+                "horse_id": "HK_2023_J363",
+                "source": "https://racing.hkjc.com/zh-hk/local/information/horse?HorseId=HK_2023_J363&Option=1",
+                "captured_at": "2026-12-13T15:30:51+08:00"
+              },
+              "4": {
+                "status": "ready",
+                "style_n": 0,
+                "median": null,
+                "last_date": null,
+                "last_finish": null,
+                "horse_id": "HK_2026_M135",
+                "source": "https://racing.hkjc.com/zh-hk/local/information/horse?HorseId=HK_2026_M135&Option=1",
+                "captured_at": "2026-12-13T15:30:50+08:00"
+              },
+              "5": {
+                "status": "ready",
+                "last_date": "2026-11-22",
+                "last_finish": 5,
+                "style_n": 3,
+                "median": 10,
+                "recent": [
+                  {
+                    "date": "2026-11-22",
+                    "finish": 5,
+                    "positions": [
+                      10,
+                      8,
+                      5
+                    ]
+                  },
+                  {
+                    "date": "2026-10-11",
+                    "finish": 5,
+                    "positions": [
+                      11,
+                      11,
+                      5
+                    ]
+                  },
+                  {
+                    "date": "2026-07-12",
+                    "finish": 12,
+                    "positions": [
+                      9,
+                      9,
+                      11,
+                      12
+                    ]
+                  }
+                ],
+                "horse_id": "HK_2024_K514",
+                "source": "https://racing.hkjc.com/zh-hk/local/information/horse?HorseId=HK_2024_K514&Option=1",
+                "captured_at": "2026-12-13T15:30:49+08:00"
+              },
+              "6": {
+                "status": "ready",
+                "last_date": "2026-10-25",
+                "last_finish": 1,
+                "style_n": 3,
+                "median": 3,
+                "recent": [
+                  {
+                    "date": "2026-10-25",
+                    "finish": 1,
+                    "positions": [
+                      2,
+                      2,
+                      1
+                    ]
+                  },
+                  {
+                    "date": "2026-10-01",
+                    "finish": 1,
+                    "positions": [
+                      3,
+                      2,
+                      1
+                    ]
+                  },
+                  {
+                    "date": "2026-05-31",
+                    "finish": 1,
+                    "positions": [
+                      11,
+                      5,
+                      1
+                    ]
+                  }
+                ],
+                "horse_id": "HK_2025_L137",
+                "source": "https://racing.hkjc.com/zh-hk/local/information/horse?HorseId=HK_2025_L137&Option=1",
+                "captured_at": "2026-12-13T15:30:50+08:00"
+              },
+              "7": {
+                "status": "ready",
+                "last_date": "2026-11-14",
+                "last_finish": 10,
+                "style_n": 2,
+                "median": 7.5,
+                "recent": [
+                  {
+                    "date": "2026-11-14",
+                    "finish": 10,
+                    "positions": [
+                      6,
+                      4,
+                      10
+                    ]
+                  },
+                  {
+                    "date": "2026-10-25",
+                    "finish": 3,
+                    "positions": [
+                      9,
+                      9,
+                      3
+                    ]
+                  }
+                ],
+                "horse_id": "HK_2025_L544",
+                "source": "https://racing.hkjc.com/zh-hk/local/information/horse?HorseId=HK_2025_L544&Option=1",
+                "captured_at": "2026-12-13T15:30:51+08:00"
+              },
+              "8": {
+                "status": "ready",
+                "last_date": "2026-11-29",
+                "last_finish": 8,
+                "style_n": 3,
+                "median": 8,
+                "recent": [
+                  {
+                    "date": "2026-11-29",
+                    "finish": 8,
+                    "positions": [
+                      7,
+                      7,
+                      8
+                    ]
+                  },
+                  {
+                    "date": "2026-10-28",
+                    "finish": 5,
+                    "positions": [
+                      8,
+                      9,
+                      5
+                    ]
+                  },
+                  {
+                    "date": "2026-10-14",
+                    "finish": 7,
+                    "positions": [
+                      10,
+                      10,
+                      7
+                    ]
+                  }
+                ],
+                "horse_id": "HK_2024_K340",
+                "source": "https://racing.hkjc.com/zh-hk/local/information/horse?HorseId=HK_2024_K340&Option=1",
+                "captured_at": "2026-12-13T15:30:50+08:00"
+              },
+              "9": {
+                "status": "ready",
+                "last_date": "2026-11-01",
+                "last_finish": 12,
+                "style_n": 3,
+                "median": 2,
+                "recent": [
+                  {
+                    "date": "2026-11-01",
+                    "finish": 12,
+                    "positions": [
+                      2,
+                      2,
+                      12
+                    ]
+                  },
+                  {
+                    "date": "2026-10-07",
+                    "finish": 8,
+                    "positions": [
+                      1,
+                      1,
+                      8
+                    ]
+                  },
+                  {
+                    "date": "2026-06-13",
+                    "finish": 12,
+                    "positions": [
+                      5,
+                      9,
+                      12
+                    ]
+                  }
+                ],
+                "horse_id": "HK_2022_H235",
+                "source": "https://racing.hkjc.com/zh-hk/local/information/horse?HorseId=HK_2022_H235&Option=1",
+                "captured_at": "2026-12-13T15:30:50+08:00"
+              }
+            }
+          },
           "odds": {}
         },
         "cover_input": null,
@@ -3657,6 +5495,340 @@
         "secondary_finalized": false,
         "secondary_captured_at": null,
         "secondary_input": null
+      },
+      "banker_initial_error": "HTTP Error 404: Not Found",
+      "sha_tin_four": {
+        "status": "pending",
+        "numbers": [],
+        "error": "HTTP Error 404: Not Found"
+      },
+      "front_support": {
+        "method": "front-three-starts-v1",
+        "status": "pending",
+        "date": "2026-12-13",
+        "before_date": "2026-12-13",
+        "venue": "ST",
+        "race": 9,
+        "captured_at": "2026-12-13T15:30:40+08:00",
+        "forms": {
+          "1": {
+            "status": "ready",
+            "last_date": "2026-11-11",
+            "last_finish": 4,
+            "style_n": 3,
+            "median": 9,
+            "recent": [
+              {
+                "date": "2026-11-11",
+                "finish": 4,
+                "positions": [
+                  6,
+                  5,
+                  4
+                ]
+              },
+              {
+                "date": "2026-10-11",
+                "finish": 2,
+                "positions": [
+                  9,
+                  6,
+                  2
+                ]
+              },
+              {
+                "date": "2026-03-08",
+                "finish": 9,
+                "positions": [
+                  12,
+                  11,
+                  9
+                ]
+              }
+            ],
+            "horse_id": "HK_2022_H395",
+            "source": "https://racing.hkjc.com/zh-hk/local/information/horse?HorseId=HK_2022_H395&Option=1",
+            "captured_at": "2026-12-13T15:30:47+08:00"
+          },
+          "2": {
+            "status": "ready",
+            "last_date": "2026-04-26",
+            "last_finish": 5,
+            "style_n": 3,
+            "median": 13,
+            "recent": [
+              {
+                "date": "2026-04-26",
+                "finish": 5,
+                "positions": [
+                  13,
+                  13,
+                  5
+                ]
+              },
+              {
+                "date": "2026-03-22",
+                "finish": 9,
+                "positions": [
+                  11,
+                  12,
+                  13,
+                  9
+                ]
+              },
+              {
+                "date": "2026-03-01",
+                "finish": 12,
+                "positions": [
+                  13,
+                  13,
+                  13,
+                  14,
+                  12
+                ]
+              }
+            ],
+            "horse_id": "HK_2024_K201",
+            "source": "https://racing.hkjc.com/zh-hk/local/information/horse?HorseId=HK_2024_K201&Option=1",
+            "captured_at": "2026-12-13T15:30:47+08:00"
+          },
+          "3": {
+            "status": "ready",
+            "last_date": "2026-11-22",
+            "last_finish": 4,
+            "style_n": 3,
+            "median": 3,
+            "recent": [
+              {
+                "date": "2026-11-22",
+                "finish": 4,
+                "positions": [
+                  1,
+                  1,
+                  4
+                ]
+              },
+              {
+                "date": "2026-10-25",
+                "finish": 5,
+                "positions": [
+                  3,
+                  3,
+                  5
+                ]
+              },
+              {
+                "date": "2026-10-11",
+                "finish": 7,
+                "positions": [
+                  6,
+                  8,
+                  7
+                ]
+              }
+            ],
+            "horse_id": "HK_2023_J363",
+            "source": "https://racing.hkjc.com/zh-hk/local/information/horse?HorseId=HK_2023_J363&Option=1",
+            "captured_at": "2026-12-13T15:30:51+08:00"
+          },
+          "4": {
+            "status": "ready",
+            "style_n": 0,
+            "median": null,
+            "last_date": null,
+            "last_finish": null,
+            "horse_id": "HK_2026_M135",
+            "source": "https://racing.hkjc.com/zh-hk/local/information/horse?HorseId=HK_2026_M135&Option=1",
+            "captured_at": "2026-12-13T15:30:50+08:00"
+          },
+          "5": {
+            "status": "ready",
+            "last_date": "2026-11-22",
+            "last_finish": 5,
+            "style_n": 3,
+            "median": 10,
+            "recent": [
+              {
+                "date": "2026-11-22",
+                "finish": 5,
+                "positions": [
+                  10,
+                  8,
+                  5
+                ]
+              },
+              {
+                "date": "2026-10-11",
+                "finish": 5,
+                "positions": [
+                  11,
+                  11,
+                  5
+                ]
+              },
+              {
+                "date": "2026-07-12",
+                "finish": 12,
+                "positions": [
+                  9,
+                  9,
+                  11,
+                  12
+                ]
+              }
+            ],
+            "horse_id": "HK_2024_K514",
+            "source": "https://racing.hkjc.com/zh-hk/local/information/horse?HorseId=HK_2024_K514&Option=1",
+            "captured_at": "2026-12-13T15:30:49+08:00"
+          },
+          "6": {
+            "status": "ready",
+            "last_date": "2026-10-25",
+            "last_finish": 1,
+            "style_n": 3,
+            "median": 3,
+            "recent": [
+              {
+                "date": "2026-10-25",
+                "finish": 1,
+                "positions": [
+                  2,
+                  2,
+                  1
+                ]
+              },
+              {
+                "date": "2026-10-01",
+                "finish": 1,
+                "positions": [
+                  3,
+                  2,
+                  1
+                ]
+              },
+              {
+                "date": "2026-05-31",
+                "finish": 1,
+                "positions": [
+                  11,
+                  5,
+                  1
+                ]
+              }
+            ],
+            "horse_id": "HK_2025_L137",
+            "source": "https://racing.hkjc.com/zh-hk/local/information/horse?HorseId=HK_2025_L137&Option=1",
+            "captured_at": "2026-12-13T15:30:50+08:00"
+          },
+          "7": {
+            "status": "ready",
+            "last_date": "2026-11-14",
+            "last_finish": 10,
+            "style_n": 2,
+            "median": 7.5,
+            "recent": [
+              {
+                "date": "2026-11-14",
+                "finish": 10,
+                "positions": [
+                  6,
+                  4,
+                  10
+                ]
+              },
+              {
+                "date": "2026-10-25",
+                "finish": 3,
+                "positions": [
+                  9,
+                  9,
+                  3
+                ]
+              }
+            ],
+            "horse_id": "HK_2025_L544",
+            "source": "https://racing.hkjc.com/zh-hk/local/information/horse?HorseId=HK_2025_L544&Option=1",
+            "captured_at": "2026-12-13T15:30:51+08:00"
+          },
+          "8": {
+            "status": "ready",
+            "last_date": "2026-11-29",
+            "last_finish": 8,
+            "style_n": 3,
+            "median": 8,
+            "recent": [
+              {
+                "date": "2026-11-29",
+                "finish": 8,
+                "positions": [
+                  7,
+                  7,
+                  8
+                ]
+              },
+              {
+                "date": "2026-10-28",
+                "finish": 5,
+                "positions": [
+                  8,
+                  9,
+                  5
+                ]
+              },
+              {
+                "date": "2026-10-14",
+                "finish": 7,
+                "positions": [
+                  10,
+                  10,
+                  7
+                ]
+              }
+            ],
+            "horse_id": "HK_2024_K340",
+            "source": "https://racing.hkjc.com/zh-hk/local/information/horse?HorseId=HK_2024_K340&Option=1",
+            "captured_at": "2026-12-13T15:30:50+08:00"
+          },
+          "9": {
+            "status": "ready",
+            "last_date": "2026-11-01",
+            "last_finish": 12,
+            "style_n": 3,
+            "median": 2,
+            "recent": [
+              {
+                "date": "2026-11-01",
+                "finish": 12,
+                "positions": [
+                  2,
+                  2,
+                  12
+                ]
+              },
+              {
+                "date": "2026-10-07",
+                "finish": 8,
+                "positions": [
+                  1,
+                  1,
+                  8
+                ]
+              },
+              {
+                "date": "2026-06-13",
+                "finish": 12,
+                "positions": [
+                  5,
+                  9,
+                  12
+                ]
+              }
+            ],
+            "horse_id": "HK_2022_H235",
+            "source": "https://racing.hkjc.com/zh-hk/local/information/horse?HorseId=HK_2022_H235&Option=1",
+            "captured_at": "2026-12-13T15:30:50+08:00"
+          }
+        }
       }
     },
     {
@@ -3784,8 +5956,30 @@
       "rail": "A+3",
       "tips": {
         "meiji": {
-          "status": "pending",
-          "horses": []
+          "status": "ready",
+          "source_date": "2026-12-13",
+          "source": "https://racing.on.cc/racing/fav/20261213/rjfavf0201x0.html",
+          "captured_at": "2026-12-13T15:30:40+08:00",
+          "horses": [
+            {
+              "no": 5,
+              "name": "喜慶寶"
+            },
+            {
+              "no": 4,
+              "name": "美麗星晨"
+            },
+            {
+              "no": 9,
+              "name": "友瑩仁"
+            },
+            {
+              "no": 11,
+              "name": "綫路英雄",
+              "source_name": "?路英雄",
+              "name_repair": "single missing archive glyph; other characters match"
+            }
+          ]
         },
         "ball": {
           "status": "pending",
@@ -3868,7 +6062,7 @@
         "date": "2026-12-13",
         "venue": "ST",
         "race": 10,
-        "captured_at": "2026-12-13T07:29:38.484Z",
+        "captured_at": "2026-12-13T07:30:51.733Z",
         "finalized": false,
         "primary_finalized": false,
         "cover_finalized": false,
@@ -3882,7 +6076,7 @@
         },
         "cover": {
           "status": "pending",
-          "reason": "待同日明治四選"
+          "reason": "待同場膽拖初版"
         },
         "input": {
           "date": "2026-12-13",
@@ -4010,8 +6204,30 @@
           "scratched": [],
           "tips": {
             "meiji": {
-              "status": "pending",
-              "horses": []
+              "status": "ready",
+              "source_date": "2026-12-13",
+              "source": "https://racing.on.cc/racing/fav/20261213/rjfavf0201x0.html",
+              "captured_at": "2026-12-13T15:30:40+08:00",
+              "horses": [
+                {
+                  "no": 5,
+                  "name": "喜慶寶"
+                },
+                {
+                  "no": 4,
+                  "name": "美麗星晨"
+                },
+                {
+                  "no": 9,
+                  "name": "友瑩仁"
+                },
+                {
+                  "no": 11,
+                  "name": "綫路英雄",
+                  "source_name": "?路英雄",
+                  "name_repair": "single missing archive glyph; other characters match"
+                }
+              ]
             },
             "ball": {
               "status": "pending",
@@ -4080,6 +6296,16 @@
             "method_version": "jockey_draw_only_v3",
             "method": "top3/starts; exact jockey and draw; all venues, tracks, rails and distances; prior days only; rate desc, starts desc, saddle asc"
           },
+          "front_support": {
+            "method": "front-three-starts-v1",
+            "status": "pending",
+            "date": "2026-12-13",
+            "before_date": "2026-12-13",
+            "venue": "ST",
+            "race": 10,
+            "captured_at": "2026-12-13T15:30:40+08:00",
+            "forms": {}
+          },
           "odds": {}
         },
         "cover_input": null,
@@ -4091,14 +6317,30 @@
         "secondary_finalized": false,
         "secondary_captured_at": null,
         "secondary_input": null
+      },
+      "banker_initial_error": "HTTP Error 404: Not Found",
+      "sha_tin_four": {
+        "status": "pending",
+        "numbers": [],
+        "error": "HTTP Error 404: Not Found"
+      },
+      "front_support": {
+        "method": "front-three-starts-v1",
+        "status": "pending",
+        "date": "2026-12-13",
+        "before_date": "2026-12-13",
+        "venue": "ST",
+        "race": 10,
+        "captured_at": "2026-12-13T15:30:40+08:00",
+        "forms": {}
       }
     }
   ],
-  "updated_at": "2026-12-13T15:29:38+08:00",
+  "updated_at": "2026-12-13T15:30:51+08:00",
   "status": "live",
   "tips_checked_at": null,
   "tips_due_at": "2026-12-13T10:25:00+08:00",
-  "heartbeat": "2026-12-13T15:29:38.322082+08:00",
+  "heartbeat": "2026-12-13T15:30:38.322493+08:00",
   "errors": [],
   "collection_policy": {
     "index": false,
