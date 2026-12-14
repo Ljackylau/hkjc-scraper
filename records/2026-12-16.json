@@ -1,0 +1,3649 @@
+{
+  "date": "2026-12-16",
+  "venue": "HV",
+  "source": "https://racing.hkjc.com/zh-hk/local/information/racecard",
+  "races": [
+    {
+      "date": "2026-12-16",
+      "venue": "HV",
+      "race": 1,
+      "off": "2026-12-16T18:40:00+08:00",
+      "horses": [
+        {
+          "no": 1,
+          "name": "機緣燦爛",
+          "jockey_id": "LDE",
+          "jockey": "梁家俊",
+          "draw": 2,
+          "horse_id": "HK_2025_L190"
+        },
+        {
+          "no": 2,
+          "name": "北極之錶",
+          "jockey_id": "AA",
+          "jockey": "艾兆禮",
+          "draw": 4,
+          "horse_id": "HK_2025_L211"
+        },
+        {
+          "no": 3,
+          "name": "齊歡最樂",
+          "jockey_id": "YHY",
+          "jockey": "袁幸堯",
+          "draw": 9,
+          "horse_id": "HK_2023_J182"
+        },
+        {
+          "no": 4,
+          "name": "連連好運",
+          "jockey_id": "RRG",
+          "jockey": "黎應揚",
+          "draw": 8,
+          "horse_id": "HK_2024_K500"
+        },
+        {
+          "no": 5,
+          "name": "競駿勇士",
+          "jockey_id": "TEK",
+          "jockey": "田泰安",
+          "draw": 12,
+          "horse_id": "HK_2024_K464"
+        },
+        {
+          "no": 6,
+          "name": "光明傳承",
+          "jockey_id": "KRW",
+          "jockey": "金誠剛",
+          "draw": 3,
+          "horse_id": "HK_2023_J215"
+        },
+        {
+          "no": 7,
+          "name": "型到爆",
+          "jockey_id": "DHA",
+          "jockey": "杜苑欣",
+          "draw": 5,
+          "horse_id": "HK_2021_H011"
+        },
+        {
+          "no": 8,
+          "name": "多利神駒",
+          "jockey_id": "OJM",
+          "jockey": "奧爾民",
+          "draw": 7,
+          "horse_id": "HK_2021_G292"
+        },
+        {
+          "no": 9,
+          "name": "海洋帝君",
+          "jockey_id": "WPN",
+          "jockey": "黃寶妮",
+          "draw": 1,
+          "horse_id": "HK_2024_K230"
+        },
+        {
+          "no": 10,
+          "name": "揚威四海",
+          "jockey_id": "PMF",
+          "jockey": "潘明輝",
+          "draw": 6,
+          "horse_id": "HK_2024_K120"
+        },
+        {
+          "no": 11,
+          "name": "架勢奇爸",
+          "jockey_id": "GM",
+          "jockey": "紀仁安",
+          "draw": 11,
+          "horse_id": "HK_2021_G312"
+        },
+        {
+          "no": 12,
+          "name": "幸運同行",
+          "jockey_id": "YML",
+          "jockey": "楊明綸",
+          "draw": 10,
+          "horse_id": "HK_2023_J331"
+        }
+      ],
+      "scratched": [],
+      "distance": 2200,
+      "track": "TURF",
+      "rail": "C",
+      "tips": {
+        "meiji": {
+          "status": "pending",
+          "horses": []
+        },
+        "ball": {
+          "status": "pending",
+          "horses": []
+        },
+        "ma": {
+          "status": "pending",
+          "horses": []
+        },
+        "computer": {
+          "status": "pending",
+          "horses": []
+        }
+      },
+      "index": {
+        "status": "pending",
+        "horses": []
+      },
+      "score": null,
+      "selection": null,
+      "result": null,
+      "locked": false,
+      "draw_top5": {
+        "status": "ready",
+        "start_date": "2026-09-01",
+        "before_date": "2026-12-16",
+        "riders": [
+          {
+            "no": 4,
+            "jockey": "黎應揚",
+            "jockey_id": "RRG",
+            "draw": 8,
+            "placed": 1,
+            "starts": 2,
+            "rate": 0.5
+          },
+          {
+            "no": 11,
+            "jockey": "紀仁安",
+            "jockey_id": "GM",
+            "draw": 11,
+            "placed": 1,
+            "starts": 3,
+            "rate": 0.3333333333333333
+          },
+          {
+            "no": 3,
+            "jockey": "袁幸堯",
+            "jockey_id": "YHY",
+            "draw": 9,
+            "placed": 5,
+            "starts": 16,
+            "rate": 0.3125
+          },
+          {
+            "no": 8,
+            "jockey": "奧爾民",
+            "jockey_id": "OJM",
+            "draw": 7,
+            "placed": 5,
+            "starts": 16,
+            "rate": 0.3125
+          },
+          {
+            "no": 2,
+            "jockey": "艾兆禮",
+            "jockey_id": "AA",
+            "draw": 4,
+            "placed": 4,
+            "starts": 18,
+            "rate": 0.2222222222222222
+          }
+        ],
+        "method_version": "jockey_draw_only_v3",
+        "method": "top3/starts; exact jockey and draw; all venues, tracks, rails and distances; prior days only; rate desc, starts desc, saddle asc"
+      },
+      "hv_plan_state": "pending",
+      "hv_plan_reason": "待確認三個專家來源",
+      "combined_snapshot": {
+        "version": "confidence-cover-v1-20261022",
+        "ledger": "paper",
+        "date": "2026-12-16",
+        "venue": "HV",
+        "race": 1,
+        "captured_at": "2026-12-14T10:50:38.229Z",
+        "finalized": false,
+        "primary_finalized": false,
+        "cover_finalized": false,
+        "primary_captured_at": null,
+        "cover_captured_at": null,
+        "primary": {
+          "status": "pending",
+          "picks": [],
+          "bets": [],
+          "reason": "待確認三個專家來源"
+        },
+        "cover": {
+          "status": "pending",
+          "reason": "待同日明治四選"
+        },
+        "input": {
+          "date": "2026-12-16",
+          "venue": "HV",
+          "race": 1,
+          "off": "2026-12-16T18:40:00+08:00",
+          "score": null,
+          "track": "TURF",
+          "distance": 2200,
+          "rail": "C",
+          "horses": [
+            {
+              "no": 1,
+              "name": "機緣燦爛",
+              "jockey_id": "LDE",
+              "jockey": "梁家俊",
+              "draw": 2,
+              "horse_id": "HK_2025_L190"
+            },
+            {
+              "no": 2,
+              "name": "北極之錶",
+              "jockey_id": "AA",
+              "jockey": "艾兆禮",
+              "draw": 4,
+              "horse_id": "HK_2025_L211"
+            },
+            {
+              "no": 3,
+              "name": "齊歡最樂",
+              "jockey_id": "YHY",
+              "jockey": "袁幸堯",
+              "draw": 9,
+              "horse_id": "HK_2023_J182"
+            },
+            {
+              "no": 4,
+              "name": "連連好運",
+              "jockey_id": "RRG",
+              "jockey": "黎應揚",
+              "draw": 8,
+              "horse_id": "HK_2024_K500"
+            },
+            {
+              "no": 5,
+              "name": "競駿勇士",
+              "jockey_id": "TEK",
+              "jockey": "田泰安",
+              "draw": 12,
+              "horse_id": "HK_2024_K464"
+            },
+            {
+              "no": 6,
+              "name": "光明傳承",
+              "jockey_id": "KRW",
+              "jockey": "金誠剛",
+              "draw": 3,
+              "horse_id": "HK_2023_J215"
+            },
+            {
+              "no": 7,
+              "name": "型到爆",
+              "jockey_id": "DHA",
+              "jockey": "杜苑欣",
+              "draw": 5,
+              "horse_id": "HK_2021_H011"
+            },
+            {
+              "no": 8,
+              "name": "多利神駒",
+              "jockey_id": "OJM",
+              "jockey": "奧爾民",
+              "draw": 7,
+              "horse_id": "HK_2021_G292"
+            },
+            {
+              "no": 9,
+              "name": "海洋帝君",
+              "jockey_id": "WPN",
+              "jockey": "黃寶妮",
+              "draw": 1,
+              "horse_id": "HK_2024_K230"
+            },
+            {
+              "no": 10,
+              "name": "揚威四海",
+              "jockey_id": "PMF",
+              "jockey": "潘明輝",
+              "draw": 6,
+              "horse_id": "HK_2024_K120"
+            },
+            {
+              "no": 11,
+              "name": "架勢奇爸",
+              "jockey_id": "GM",
+              "jockey": "紀仁安",
+              "draw": 11,
+              "horse_id": "HK_2021_G312"
+            },
+            {
+              "no": 12,
+              "name": "幸運同行",
+              "jockey_id": "YML",
+              "jockey": "楊明綸",
+              "draw": 10,
+              "horse_id": "HK_2023_J331"
+            }
+          ],
+          "scratched": [],
+          "tips": {
+            "meiji": {
+              "status": "pending",
+              "horses": []
+            },
+            "ball": {
+              "status": "pending",
+              "horses": []
+            },
+            "ma": {
+              "status": "pending",
+              "horses": []
+            },
+            "computer": {
+              "status": "pending",
+              "horses": []
+            }
+          },
+          "draw_top5": {
+            "status": "ready",
+            "start_date": "2026-09-01",
+            "before_date": "2026-12-16",
+            "riders": [
+              {
+                "no": 4,
+                "jockey": "黎應揚",
+                "jockey_id": "RRG",
+                "draw": 8,
+                "placed": 1,
+                "starts": 2,
+                "rate": 0.5
+              },
+              {
+                "no": 11,
+                "jockey": "紀仁安",
+                "jockey_id": "GM",
+                "draw": 11,
+                "placed": 1,
+                "starts": 3,
+                "rate": 0.3333333333333333
+              },
+              {
+                "no": 3,
+                "jockey": "袁幸堯",
+                "jockey_id": "YHY",
+                "draw": 9,
+                "placed": 5,
+                "starts": 16,
+                "rate": 0.3125
+              },
+              {
+                "no": 8,
+                "jockey": "奧爾民",
+                "jockey_id": "OJM",
+                "draw": 7,
+                "placed": 5,
+                "starts": 16,
+                "rate": 0.3125
+              },
+              {
+                "no": 2,
+                "jockey": "艾兆禮",
+                "jockey_id": "AA",
+                "draw": 4,
+                "placed": 4,
+                "starts": 18,
+                "rate": 0.2222222222222222
+              }
+            ],
+            "method_version": "jockey_draw_only_v3",
+            "method": "top3/starts; exact jockey and draw; all venues, tracks, rails and distances; prior days only; rate desc, starts desc, saddle asc"
+          },
+          "odds": {}
+        },
+        "cover_input": null,
+        "secondary_version": "h0-intersection2-gt7.5-v1-20261022",
+        "secondary": {
+          "status": "pending",
+          "reason": "待H條件核實"
+        },
+        "secondary_finalized": false,
+        "secondary_captured_at": null,
+        "secondary_input": null
+      }
+    },
+    {
+      "date": "2026-12-16",
+      "venue": "HV",
+      "race": 2,
+      "off": "2026-12-16T19:10:00+08:00",
+      "horses": [
+        {
+          "no": 1,
+          "name": "佳佳友",
+          "jockey_id": "WPN",
+          "jockey": "黃寶妮",
+          "draw": 8,
+          "horse_id": "HK_2025_L069"
+        },
+        {
+          "no": 2,
+          "name": "經典多寶",
+          "jockey_id": "YML",
+          "jockey": "楊明綸",
+          "draw": 9,
+          "horse_id": "HK_2025_L212"
+        },
+        {
+          "no": 3,
+          "name": "廚神",
+          "jockey_id": "OJM",
+          "jockey": "奧爾民",
+          "draw": 11,
+          "horse_id": "HK_2024_K264"
+        },
+        {
+          "no": 4,
+          "name": "辣得金",
+          "jockey_id": "YHY",
+          "jockey": "袁幸堯",
+          "draw": 2,
+          "horse_id": "HK_2023_J087"
+        },
+        {
+          "no": 5,
+          "name": "首駿",
+          "jockey_id": "AA",
+          "jockey": "艾兆禮",
+          "draw": 6,
+          "horse_id": "HK_2024_K189"
+        },
+        {
+          "no": 6,
+          "name": "喆喆友福",
+          "jockey_id": "RRG",
+          "jockey": "黎應揚",
+          "draw": 12,
+          "horse_id": "HK_2023_J345"
+        },
+        {
+          "no": 7,
+          "name": "增旺",
+          "jockey_id": "AVB",
+          "jockey": "艾道拿",
+          "draw": 4,
+          "horse_id": "HK_2024_K148"
+        },
+        {
+          "no": 8,
+          "name": "精算奕然",
+          "jockey_id": "GM",
+          "jockey": "紀仁安",
+          "draw": 1,
+          "horse_id": "HK_2024_K295"
+        },
+        {
+          "no": 9,
+          "name": "飈誌",
+          "jockey_id": "MDB",
+          "jockey": "麥文堅",
+          "draw": 3,
+          "horse_id": "HK_2023_J504"
+        },
+        {
+          "no": 10,
+          "name": "陸小鳳",
+          "jockey_id": "KRW",
+          "jockey": "金誠剛",
+          "draw": 7,
+          "horse_id": "HK_2024_K282"
+        },
+        {
+          "no": 11,
+          "name": "洛河",
+          "jockey_id": "DHA",
+          "jockey": "杜苑欣",
+          "draw": 5,
+          "horse_id": "HK_2023_J308"
+        },
+        {
+          "no": 12,
+          "name": "千杯",
+          "jockey_id": "TEK",
+          "jockey": "田泰安",
+          "draw": 10,
+          "horse_id": "HK_2023_J482"
+        }
+      ],
+      "scratched": [],
+      "distance": 1000,
+      "track": "TURF",
+      "rail": "C",
+      "tips": {
+        "meiji": {
+          "status": "pending",
+          "horses": []
+        },
+        "ball": {
+          "status": "pending",
+          "horses": []
+        },
+        "ma": {
+          "status": "pending",
+          "horses": []
+        },
+        "computer": {
+          "status": "pending",
+          "horses": []
+        }
+      },
+      "index": {
+        "status": "pending",
+        "horses": []
+      },
+      "score": null,
+      "selection": null,
+      "result": null,
+      "locked": false,
+      "draw_top5": {
+        "status": "ready",
+        "start_date": "2026-09-01",
+        "before_date": "2026-12-16",
+        "riders": [
+          {
+            "no": 9,
+            "jockey": "麥文堅",
+            "jockey_id": "MDB",
+            "draw": 3,
+            "placed": 2,
+            "starts": 2,
+            "rate": 1.0
+          },
+          {
+            "no": 3,
+            "jockey": "奧爾民",
+            "jockey_id": "OJM",
+            "draw": 11,
+            "placed": 6,
+            "starts": 15,
+            "rate": 0.4
+          },
+          {
+            "no": 7,
+            "jockey": "艾道拿",
+            "jockey_id": "AVB",
+            "draw": 4,
+            "placed": 3,
+            "starts": 10,
+            "rate": 0.3
+          },
+          {
+            "no": 10,
+            "jockey": "金誠剛",
+            "jockey_id": "KRW",
+            "draw": 7,
+            "placed": 2,
+            "starts": 7,
+            "rate": 0.2857142857142857
+          },
+          {
+            "no": 5,
+            "jockey": "艾兆禮",
+            "jockey_id": "AA",
+            "draw": 6,
+            "placed": 4,
+            "starts": 15,
+            "rate": 0.26666666666666666
+          }
+        ],
+        "method_version": "jockey_draw_only_v3",
+        "method": "top3/starts; exact jockey and draw; all venues, tracks, rails and distances; prior days only; rate desc, starts desc, saddle asc"
+      },
+      "hv_plan_state": "pending",
+      "hv_plan_reason": "待確認三個專家來源",
+      "combined_snapshot": {
+        "version": "confidence-cover-v1-20261022",
+        "ledger": "paper",
+        "date": "2026-12-16",
+        "venue": "HV",
+        "race": 2,
+        "captured_at": "2026-12-14T10:50:38.229Z",
+        "finalized": false,
+        "primary_finalized": false,
+        "cover_finalized": false,
+        "primary_captured_at": null,
+        "cover_captured_at": null,
+        "primary": {
+          "status": "pending",
+          "picks": [],
+          "bets": [],
+          "reason": "待確認三個專家來源"
+        },
+        "cover": {
+          "status": "pending",
+          "reason": "待同日明治四選"
+        },
+        "input": {
+          "date": "2026-12-16",
+          "venue": "HV",
+          "race": 2,
+          "off": "2026-12-16T19:10:00+08:00",
+          "score": null,
+          "track": "TURF",
+          "distance": 1000,
+          "rail": "C",
+          "horses": [
+            {
+              "no": 1,
+              "name": "佳佳友",
+              "jockey_id": "WPN",
+              "jockey": "黃寶妮",
+              "draw": 8,
+              "horse_id": "HK_2025_L069"
+            },
+            {
+              "no": 2,
+              "name": "經典多寶",
+              "jockey_id": "YML",
+              "jockey": "楊明綸",
+              "draw": 9,
+              "horse_id": "HK_2025_L212"
+            },
+            {
+              "no": 3,
+              "name": "廚神",
+              "jockey_id": "OJM",
+              "jockey": "奧爾民",
+              "draw": 11,
+              "horse_id": "HK_2024_K264"
+            },
+            {
+              "no": 4,
+              "name": "辣得金",
+              "jockey_id": "YHY",
+              "jockey": "袁幸堯",
+              "draw": 2,
+              "horse_id": "HK_2023_J087"
+            },
+            {
+              "no": 5,
+              "name": "首駿",
+              "jockey_id": "AA",
+              "jockey": "艾兆禮",
+              "draw": 6,
+              "horse_id": "HK_2024_K189"
+            },
+            {
+              "no": 6,
+              "name": "喆喆友福",
+              "jockey_id": "RRG",
+              "jockey": "黎應揚",
+              "draw": 12,
+              "horse_id": "HK_2023_J345"
+            },
+            {
+              "no": 7,
+              "name": "增旺",
+              "jockey_id": "AVB",
+              "jockey": "艾道拿",
+              "draw": 4,
+              "horse_id": "HK_2024_K148"
+            },
+            {
+              "no": 8,
+              "name": "精算奕然",
+              "jockey_id": "GM",
+              "jockey": "紀仁安",
+              "draw": 1,
+              "horse_id": "HK_2024_K295"
+            },
+            {
+              "no": 9,
+              "name": "飈誌",
+              "jockey_id": "MDB",
+              "jockey": "麥文堅",
+              "draw": 3,
+              "horse_id": "HK_2023_J504"
+            },
+            {
+              "no": 10,
+              "name": "陸小鳳",
+              "jockey_id": "KRW",
+              "jockey": "金誠剛",
+              "draw": 7,
+              "horse_id": "HK_2024_K282"
+            },
+            {
+              "no": 11,
+              "name": "洛河",
+              "jockey_id": "DHA",
+              "jockey": "杜苑欣",
+              "draw": 5,
+              "horse_id": "HK_2023_J308"
+            },
+            {
+              "no": 12,
+              "name": "千杯",
+              "jockey_id": "TEK",
+              "jockey": "田泰安",
+              "draw": 10,
+              "horse_id": "HK_2023_J482"
+            }
+          ],
+          "scratched": [],
+          "tips": {
+            "meiji": {
+              "status": "pending",
+              "horses": []
+            },
+            "ball": {
+              "status": "pending",
+              "horses": []
+            },
+            "ma": {
+              "status": "pending",
+              "horses": []
+            },
+            "computer": {
+              "status": "pending",
+              "horses": []
+            }
+          },
+          "draw_top5": {
+            "status": "ready",
+            "start_date": "2026-09-01",
+            "before_date": "2026-12-16",
+            "riders": [
+              {
+                "no": 9,
+                "jockey": "麥文堅",
+                "jockey_id": "MDB",
+                "draw": 3,
+                "placed": 2,
+                "starts": 2,
+                "rate": 1
+              },
+              {
+                "no": 3,
+                "jockey": "奧爾民",
+                "jockey_id": "OJM",
+                "draw": 11,
+                "placed": 6,
+                "starts": 15,
+                "rate": 0.4
+              },
+              {
+                "no": 7,
+                "jockey": "艾道拿",
+                "jockey_id": "AVB",
+                "draw": 4,
+                "placed": 3,
+                "starts": 10,
+                "rate": 0.3
+              },
+              {
+                "no": 10,
+                "jockey": "金誠剛",
+                "jockey_id": "KRW",
+                "draw": 7,
+                "placed": 2,
+                "starts": 7,
+                "rate": 0.2857142857142857
+              },
+              {
+                "no": 5,
+                "jockey": "艾兆禮",
+                "jockey_id": "AA",
+                "draw": 6,
+                "placed": 4,
+                "starts": 15,
+                "rate": 0.26666666666666666
+              }
+            ],
+            "method_version": "jockey_draw_only_v3",
+            "method": "top3/starts; exact jockey and draw; all venues, tracks, rails and distances; prior days only; rate desc, starts desc, saddle asc"
+          },
+          "odds": {}
+        },
+        "cover_input": null,
+        "secondary_version": "h0-intersection2-gt7.5-v1-20261022",
+        "secondary": {
+          "status": "pending",
+          "reason": "待H條件核實"
+        },
+        "secondary_finalized": false,
+        "secondary_captured_at": null,
+        "secondary_input": null
+      }
+    },
+    {
+      "date": "2026-12-16",
+      "venue": "HV",
+      "race": 3,
+      "off": "2026-12-16T19:40:00+08:00",
+      "horses": [
+        {
+          "no": 1,
+          "name": "可靠大師",
+          "jockey_id": "RRG",
+          "jockey": "黎應揚",
+          "draw": 6,
+          "horse_id": "HK_2024_K283"
+        },
+        {
+          "no": 2,
+          "name": "星火燎原",
+          "jockey_id": "MHT",
+          "jockey": "巫顯東",
+          "draw": 2,
+          "horse_id": "HK_2023_J150"
+        },
+        {
+          "no": 3,
+          "name": "亞機拉",
+          "jockey_id": "WPN",
+          "jockey": "黃寶妮",
+          "draw": 11,
+          "horse_id": "HK_2022_H113"
+        },
+        {
+          "no": 4,
+          "name": "靖哥哥",
+          "jockey_id": "YHY",
+          "jockey": "袁幸堯",
+          "draw": 9,
+          "horse_id": "HK_2024_K503"
+        },
+        {
+          "no": 5,
+          "name": "奮鬥車王",
+          "jockey_id": "KRW",
+          "jockey": "金誠剛",
+          "draw": 4,
+          "horse_id": "HK_2025_L535"
+        },
+        {
+          "no": 6,
+          "name": "各絲各法",
+          "jockey_id": "OSR",
+          "jockey": "奧璇璧",
+          "draw": 10,
+          "horse_id": "HK_2025_L164"
+        },
+        {
+          "no": 7,
+          "name": "幸福特約",
+          "jockey_id": "LDE",
+          "jockey": "梁家俊",
+          "draw": 1,
+          "horse_id": "HK_2024_K572"
+        },
+        {
+          "no": 8,
+          "name": "老鼠斑",
+          "jockey_id": "WEC",
+          "jockey": "黃智弘",
+          "draw": 3,
+          "horse_id": "HK_2025_L233"
+        },
+        {
+          "no": 9,
+          "name": "勇騎飛",
+          "jockey_id": "BHW",
+          "jockey": "班德禮",
+          "draw": 8,
+          "horse_id": "HK_2025_L146"
+        },
+        {
+          "no": 10,
+          "name": "好力",
+          "jockey_id": "PMF",
+          "jockey": "潘明輝",
+          "draw": 7,
+          "horse_id": "HK_2025_L228"
+        },
+        {
+          "no": 11,
+          "name": "紅悅舍",
+          "jockey_id": "YML",
+          "jockey": "楊明綸",
+          "draw": 12,
+          "horse_id": "HK_2025_L355"
+        },
+        {
+          "no": 12,
+          "name": "歷勝",
+          "jockey_id": "HCY",
+          "jockey": "何澤堯",
+          "draw": 5,
+          "horse_id": "HK_2025_L199"
+        }
+      ],
+      "scratched": [],
+      "distance": 1200,
+      "track": "TURF",
+      "rail": "C",
+      "tips": {
+        "meiji": {
+          "status": "pending",
+          "horses": []
+        },
+        "ball": {
+          "status": "pending",
+          "horses": []
+        },
+        "ma": {
+          "status": "pending",
+          "horses": []
+        },
+        "computer": {
+          "status": "pending",
+          "horses": []
+        }
+      },
+      "index": {
+        "status": "pending",
+        "horses": []
+      },
+      "score": null,
+      "selection": null,
+      "result": null,
+      "locked": false,
+      "draw_top5": {
+        "status": "ready",
+        "start_date": "2026-09-01",
+        "before_date": "2026-12-16",
+        "riders": [
+          {
+            "no": 12,
+            "jockey": "何澤堯",
+            "jockey_id": "HCY",
+            "draw": 5,
+            "placed": 7,
+            "starts": 19,
+            "rate": 0.3684210526315789
+          },
+          {
+            "no": 8,
+            "jockey": "黃智弘",
+            "jockey_id": "WEC",
+            "draw": 3,
+            "placed": 3,
+            "starts": 9,
+            "rate": 0.3333333333333333
+          },
+          {
+            "no": 4,
+            "jockey": "袁幸堯",
+            "jockey_id": "YHY",
+            "draw": 9,
+            "placed": 5,
+            "starts": 16,
+            "rate": 0.3125
+          },
+          {
+            "no": 11,
+            "jockey": "楊明綸",
+            "jockey_id": "YML",
+            "draw": 12,
+            "placed": 1,
+            "starts": 5,
+            "rate": 0.2
+          },
+          {
+            "no": 7,
+            "jockey": "梁家俊",
+            "jockey_id": "LDE",
+            "draw": 1,
+            "placed": 3,
+            "starts": 16,
+            "rate": 0.1875
+          }
+        ],
+        "method_version": "jockey_draw_only_v3",
+        "method": "top3/starts; exact jockey and draw; all venues, tracks, rails and distances; prior days only; rate desc, starts desc, saddle asc"
+      },
+      "hv_plan_state": "pending",
+      "hv_plan_reason": "待確認三個專家來源",
+      "combined_snapshot": {
+        "version": "confidence-cover-v1-20261022",
+        "ledger": "paper",
+        "date": "2026-12-16",
+        "venue": "HV",
+        "race": 3,
+        "captured_at": "2026-12-14T10:50:38.229Z",
+        "finalized": false,
+        "primary_finalized": false,
+        "cover_finalized": false,
+        "primary_captured_at": null,
+        "cover_captured_at": null,
+        "primary": {
+          "status": "pending",
+          "picks": [],
+          "bets": [],
+          "reason": "待確認三個專家來源"
+        },
+        "cover": {
+          "status": "pending",
+          "reason": "待同日明治四選"
+        },
+        "input": {
+          "date": "2026-12-16",
+          "venue": "HV",
+          "race": 3,
+          "off": "2026-12-16T19:40:00+08:00",
+          "score": null,
+          "track": "TURF",
+          "distance": 1200,
+          "rail": "C",
+          "horses": [
+            {
+              "no": 1,
+              "name": "可靠大師",
+              "jockey_id": "RRG",
+              "jockey": "黎應揚",
+              "draw": 6,
+              "horse_id": "HK_2024_K283"
+            },
+            {
+              "no": 2,
+              "name": "星火燎原",
+              "jockey_id": "MHT",
+              "jockey": "巫顯東",
+              "draw": 2,
+              "horse_id": "HK_2023_J150"
+            },
+            {
+              "no": 3,
+              "name": "亞機拉",
+              "jockey_id": "WPN",
+              "jockey": "黃寶妮",
+              "draw": 11,
+              "horse_id": "HK_2022_H113"
+            },
+            {
+              "no": 4,
+              "name": "靖哥哥",
+              "jockey_id": "YHY",
+              "jockey": "袁幸堯",
+              "draw": 9,
+              "horse_id": "HK_2024_K503"
+            },
+            {
+              "no": 5,
+              "name": "奮鬥車王",
+              "jockey_id": "KRW",
+              "jockey": "金誠剛",
+              "draw": 4,
+              "horse_id": "HK_2025_L535"
+            },
+            {
+              "no": 6,
+              "name": "各絲各法",
+              "jockey_id": "OSR",
+              "jockey": "奧璇璧",
+              "draw": 10,
+              "horse_id": "HK_2025_L164"
+            },
+            {
+              "no": 7,
+              "name": "幸福特約",
+              "jockey_id": "LDE",
+              "jockey": "梁家俊",
+              "draw": 1,
+              "horse_id": "HK_2024_K572"
+            },
+            {
+              "no": 8,
+              "name": "老鼠斑",
+              "jockey_id": "WEC",
+              "jockey": "黃智弘",
+              "draw": 3,
+              "horse_id": "HK_2025_L233"
+            },
+            {
+              "no": 9,
+              "name": "勇騎飛",
+              "jockey_id": "BHW",
+              "jockey": "班德禮",
+              "draw": 8,
+              "horse_id": "HK_2025_L146"
+            },
+            {
+              "no": 10,
+              "name": "好力",
+              "jockey_id": "PMF",
+              "jockey": "潘明輝",
+              "draw": 7,
+              "horse_id": "HK_2025_L228"
+            },
+            {
+              "no": 11,
+              "name": "紅悅舍",
+              "jockey_id": "YML",
+              "jockey": "楊明綸",
+              "draw": 12,
+              "horse_id": "HK_2025_L355"
+            },
+            {
+              "no": 12,
+              "name": "歷勝",
+              "jockey_id": "HCY",
+              "jockey": "何澤堯",
+              "draw": 5,
+              "horse_id": "HK_2025_L199"
+            }
+          ],
+          "scratched": [],
+          "tips": {
+            "meiji": {
+              "status": "pending",
+              "horses": []
+            },
+            "ball": {
+              "status": "pending",
+              "horses": []
+            },
+            "ma": {
+              "status": "pending",
+              "horses": []
+            },
+            "computer": {
+              "status": "pending",
+              "horses": []
+            }
+          },
+          "draw_top5": {
+            "status": "ready",
+            "start_date": "2026-09-01",
+            "before_date": "2026-12-16",
+            "riders": [
+              {
+                "no": 12,
+                "jockey": "何澤堯",
+                "jockey_id": "HCY",
+                "draw": 5,
+                "placed": 7,
+                "starts": 19,
+                "rate": 0.3684210526315789
+              },
+              {
+                "no": 8,
+                "jockey": "黃智弘",
+                "jockey_id": "WEC",
+                "draw": 3,
+                "placed": 3,
+                "starts": 9,
+                "rate": 0.3333333333333333
+              },
+              {
+                "no": 4,
+                "jockey": "袁幸堯",
+                "jockey_id": "YHY",
+                "draw": 9,
+                "placed": 5,
+                "starts": 16,
+                "rate": 0.3125
+              },
+              {
+                "no": 11,
+                "jockey": "楊明綸",
+                "jockey_id": "YML",
+                "draw": 12,
+                "placed": 1,
+                "starts": 5,
+                "rate": 0.2
+              },
+              {
+                "no": 7,
+                "jockey": "梁家俊",
+                "jockey_id": "LDE",
+                "draw": 1,
+                "placed": 3,
+                "starts": 16,
+                "rate": 0.1875
+              }
+            ],
+            "method_version": "jockey_draw_only_v3",
+            "method": "top3/starts; exact jockey and draw; all venues, tracks, rails and distances; prior days only; rate desc, starts desc, saddle asc"
+          },
+          "odds": {}
+        },
+        "cover_input": null,
+        "secondary_version": "h0-intersection2-gt7.5-v1-20261022",
+        "secondary": {
+          "status": "pending",
+          "reason": "待H條件核實"
+        },
+        "secondary_finalized": false,
+        "secondary_captured_at": null,
+        "secondary_input": null
+      }
+    },
+    {
+      "date": "2026-12-16",
+      "venue": "HV",
+      "race": 4,
+      "off": "2026-12-16T20:10:00+08:00",
+      "horses": [
+        {
+          "no": 1,
+          "name": "越駿聯歡",
+          "jockey_id": "RRG",
+          "jockey": "黎應揚",
+          "draw": 6,
+          "horse_id": "HK_2025_L202"
+        },
+        {
+          "no": 2,
+          "name": "本領多好",
+          "jockey_id": "HEL",
+          "jockey": "希威森",
+          "draw": 2,
+          "horse_id": "HK_2025_L315"
+        },
+        {
+          "no": 3,
+          "name": "竣誠駒",
+          "jockey_id": "YHY",
+          "jockey": "袁幸堯",
+          "draw": 12,
+          "horse_id": "HK_2022_H486"
+        },
+        {
+          "no": 4,
+          "name": "家樂寶駒",
+          "jockey_id": "MDB",
+          "jockey": "麥文堅",
+          "draw": 10,
+          "horse_id": "HK_2024_K300"
+        },
+        {
+          "no": 5,
+          "name": "捷駿",
+          "jockey_id": "DHA",
+          "jockey": "杜苑欣",
+          "draw": 11,
+          "horse_id": "HK_2025_L303"
+        },
+        {
+          "no": 6,
+          "name": "火流星",
+          "jockey_id": "PMF",
+          "jockey": "潘明輝",
+          "draw": 7,
+          "horse_id": "HK_2025_L426"
+        },
+        {
+          "no": 7,
+          "name": "八仟財陞",
+          "jockey_id": "OJM",
+          "jockey": "奧爾民",
+          "draw": 5,
+          "horse_id": "HK_2023_J442"
+        },
+        {
+          "no": 8,
+          "name": "風起雲湧",
+          "jockey_id": "GM",
+          "jockey": "紀仁安",
+          "draw": 9,
+          "horse_id": "HK_2023_J183"
+        },
+        {
+          "no": 9,
+          "name": "領航天子",
+          "jockey_id": "LDE",
+          "jockey": "梁家俊",
+          "draw": 3,
+          "horse_id": "HK_2023_J494"
+        },
+        {
+          "no": 10,
+          "name": "晉步贏",
+          "jockey_id": "HCY",
+          "jockey": "何澤堯",
+          "draw": 1,
+          "horse_id": "HK_2025_L269"
+        },
+        {
+          "no": 11,
+          "name": "先到先得",
+          "jockey_id": "AA",
+          "jockey": "艾兆禮",
+          "draw": 4,
+          "horse_id": "HK_2023_J098"
+        },
+        {
+          "no": 12,
+          "name": "瑞祺威楓",
+          "jockey_id": "TEK",
+          "jockey": "田泰安",
+          "draw": 8,
+          "horse_id": "HK_2024_K009"
+        }
+      ],
+      "scratched": [],
+      "distance": 1800,
+      "track": "TURF",
+      "rail": "C",
+      "tips": {
+        "meiji": {
+          "status": "pending",
+          "horses": []
+        },
+        "ball": {
+          "status": "pending",
+          "horses": []
+        },
+        "ma": {
+          "status": "pending",
+          "horses": []
+        },
+        "computer": {
+          "status": "pending",
+          "horses": []
+        }
+      },
+      "index": {
+        "status": "pending",
+        "horses": []
+      },
+      "score": null,
+      "selection": null,
+      "result": null,
+      "locked": false,
+      "draw_top5": {
+        "status": "ready",
+        "start_date": "2026-09-01",
+        "before_date": "2026-12-16",
+        "riders": [
+          {
+            "no": 4,
+            "jockey": "麥文堅",
+            "jockey_id": "MDB",
+            "draw": 10,
+            "placed": 2,
+            "starts": 4,
+            "rate": 0.5
+          },
+          {
+            "no": 5,
+            "jockey": "杜苑欣",
+            "jockey_id": "DHA",
+            "draw": 11,
+            "placed": 1,
+            "starts": 2,
+            "rate": 0.5
+          },
+          {
+            "no": 10,
+            "jockey": "何澤堯",
+            "jockey_id": "HCY",
+            "draw": 1,
+            "placed": 5,
+            "starts": 14,
+            "rate": 0.35714285714285715
+          },
+          {
+            "no": 2,
+            "jockey": "希威森",
+            "jockey_id": "HEL",
+            "draw": 2,
+            "placed": 2,
+            "starts": 6,
+            "rate": 0.3333333333333333
+          },
+          {
+            "no": 7,
+            "jockey": "奧爾民",
+            "jockey_id": "OJM",
+            "draw": 5,
+            "placed": 3,
+            "starts": 13,
+            "rate": 0.23076923076923078
+          }
+        ],
+        "method_version": "jockey_draw_only_v3",
+        "method": "top3/starts; exact jockey and draw; all venues, tracks, rails and distances; prior days only; rate desc, starts desc, saddle asc"
+      },
+      "hv_plan_state": "pending",
+      "hv_plan_reason": "待確認三個專家來源",
+      "combined_snapshot": {
+        "version": "confidence-cover-v1-20261022",
+        "ledger": "paper",
+        "date": "2026-12-16",
+        "venue": "HV",
+        "race": 4,
+        "captured_at": "2026-12-14T10:50:38.229Z",
+        "finalized": false,
+        "primary_finalized": false,
+        "cover_finalized": false,
+        "primary_captured_at": null,
+        "cover_captured_at": null,
+        "primary": {
+          "status": "pending",
+          "picks": [],
+          "bets": [],
+          "reason": "待確認三個專家來源"
+        },
+        "cover": {
+          "status": "pending",
+          "reason": "待同日明治四選"
+        },
+        "input": {
+          "date": "2026-12-16",
+          "venue": "HV",
+          "race": 4,
+          "off": "2026-12-16T20:10:00+08:00",
+          "score": null,
+          "track": "TURF",
+          "distance": 1800,
+          "rail": "C",
+          "horses": [
+            {
+              "no": 1,
+              "name": "越駿聯歡",
+              "jockey_id": "RRG",
+              "jockey": "黎應揚",
+              "draw": 6,
+              "horse_id": "HK_2025_L202"
+            },
+            {
+              "no": 2,
+              "name": "本領多好",
+              "jockey_id": "HEL",
+              "jockey": "希威森",
+              "draw": 2,
+              "horse_id": "HK_2025_L315"
+            },
+            {
+              "no": 3,
+              "name": "竣誠駒",
+              "jockey_id": "YHY",
+              "jockey": "袁幸堯",
+              "draw": 12,
+              "horse_id": "HK_2022_H486"
+            },
+            {
+              "no": 4,
+              "name": "家樂寶駒",
+              "jockey_id": "MDB",
+              "jockey": "麥文堅",
+              "draw": 10,
+              "horse_id": "HK_2024_K300"
+            },
+            {
+              "no": 5,
+              "name": "捷駿",
+              "jockey_id": "DHA",
+              "jockey": "杜苑欣",
+              "draw": 11,
+              "horse_id": "HK_2025_L303"
+            },
+            {
+              "no": 6,
+              "name": "火流星",
+              "jockey_id": "PMF",
+              "jockey": "潘明輝",
+              "draw": 7,
+              "horse_id": "HK_2025_L426"
+            },
+            {
+              "no": 7,
+              "name": "八仟財陞",
+              "jockey_id": "OJM",
+              "jockey": "奧爾民",
+              "draw": 5,
+              "horse_id": "HK_2023_J442"
+            },
+            {
+              "no": 8,
+              "name": "風起雲湧",
+              "jockey_id": "GM",
+              "jockey": "紀仁安",
+              "draw": 9,
+              "horse_id": "HK_2023_J183"
+            },
+            {
+              "no": 9,
+              "name": "領航天子",
+              "jockey_id": "LDE",
+              "jockey": "梁家俊",
+              "draw": 3,
+              "horse_id": "HK_2023_J494"
+            },
+            {
+              "no": 10,
+              "name": "晉步贏",
+              "jockey_id": "HCY",
+              "jockey": "何澤堯",
+              "draw": 1,
+              "horse_id": "HK_2025_L269"
+            },
+            {
+              "no": 11,
+              "name": "先到先得",
+              "jockey_id": "AA",
+              "jockey": "艾兆禮",
+              "draw": 4,
+              "horse_id": "HK_2023_J098"
+            },
+            {
+              "no": 12,
+              "name": "瑞祺威楓",
+              "jockey_id": "TEK",
+              "jockey": "田泰安",
+              "draw": 8,
+              "horse_id": "HK_2024_K009"
+            }
+          ],
+          "scratched": [],
+          "tips": {
+            "meiji": {
+              "status": "pending",
+              "horses": []
+            },
+            "ball": {
+              "status": "pending",
+              "horses": []
+            },
+            "ma": {
+              "status": "pending",
+              "horses": []
+            },
+            "computer": {
+              "status": "pending",
+              "horses": []
+            }
+          },
+          "draw_top5": {
+            "status": "ready",
+            "start_date": "2026-09-01",
+            "before_date": "2026-12-16",
+            "riders": [
+              {
+                "no": 4,
+                "jockey": "麥文堅",
+                "jockey_id": "MDB",
+                "draw": 10,
+                "placed": 2,
+                "starts": 4,
+                "rate": 0.5
+              },
+              {
+                "no": 5,
+                "jockey": "杜苑欣",
+                "jockey_id": "DHA",
+                "draw": 11,
+                "placed": 1,
+                "starts": 2,
+                "rate": 0.5
+              },
+              {
+                "no": 10,
+                "jockey": "何澤堯",
+                "jockey_id": "HCY",
+                "draw": 1,
+                "placed": 5,
+                "starts": 14,
+                "rate": 0.35714285714285715
+              },
+              {
+                "no": 2,
+                "jockey": "希威森",
+                "jockey_id": "HEL",
+                "draw": 2,
+                "placed": 2,
+                "starts": 6,
+                "rate": 0.3333333333333333
+              },
+              {
+                "no": 7,
+                "jockey": "奧爾民",
+                "jockey_id": "OJM",
+                "draw": 5,
+                "placed": 3,
+                "starts": 13,
+                "rate": 0.23076923076923078
+              }
+            ],
+            "method_version": "jockey_draw_only_v3",
+            "method": "top3/starts; exact jockey and draw; all venues, tracks, rails and distances; prior days only; rate desc, starts desc, saddle asc"
+          },
+          "odds": {}
+        },
+        "cover_input": null,
+        "secondary_version": "h0-intersection2-gt7.5-v1-20261022",
+        "secondary": {
+          "status": "pending",
+          "reason": "待H條件核實"
+        },
+        "secondary_finalized": false,
+        "secondary_captured_at": null,
+        "secondary_input": null
+      }
+    },
+    {
+      "date": "2026-12-16",
+      "venue": "HV",
+      "race": 5,
+      "off": "2026-12-16T20:40:00+08:00",
+      "horses": [
+        {
+          "no": 1,
+          "name": "日馳千里",
+          "jockey_id": "YHY",
+          "jockey": "袁幸堯",
+          "draw": 9,
+          "horse_id": "HK_2023_J143"
+        },
+        {
+          "no": 2,
+          "name": "黃金大亨",
+          "jockey_id": "DHA",
+          "jockey": "杜苑欣",
+          "draw": 4,
+          "horse_id": "HK_2025_L135"
+        },
+        {
+          "no": 3,
+          "name": "銳不可當",
+          "jockey_id": "WEC",
+          "jockey": "黃智弘",
+          "draw": 5,
+          "horse_id": "HK_2025_L205"
+        },
+        {
+          "no": 4,
+          "name": "最佳選擇",
+          "jockey_id": "AA",
+          "jockey": "艾兆禮",
+          "draw": 1,
+          "horse_id": "HK_2026_M050"
+        },
+        {
+          "no": 5,
+          "name": "雙星報喜",
+          "jockey_id": "RRG",
+          "jockey": "黎應揚",
+          "draw": 11,
+          "horse_id": "HK_2024_K126"
+        },
+        {
+          "no": 6,
+          "name": "勝於藍",
+          "jockey_id": "AVB",
+          "jockey": "艾道拿",
+          "draw": 3,
+          "horse_id": "HK_2024_K476"
+        },
+        {
+          "no": 7,
+          "name": "天天更好",
+          "jockey_id": "MDB",
+          "jockey": "麥文堅",
+          "draw": 6,
+          "horse_id": "HK_2024_K277"
+        },
+        {
+          "no": 8,
+          "name": "心雄雄",
+          "jockey_id": "YML",
+          "jockey": "楊明綸",
+          "draw": 7,
+          "horse_id": "HK_2023_J467"
+        },
+        {
+          "no": 9,
+          "name": "維港激流",
+          "jockey_id": "LDE",
+          "jockey": "梁家俊",
+          "draw": 8,
+          "horse_id": "HK_2023_J393"
+        },
+        {
+          "no": 10,
+          "name": "多利旺駒",
+          "jockey_id": "PMF",
+          "jockey": "潘明輝",
+          "draw": 2,
+          "horse_id": "HK_2024_K445"
+        },
+        {
+          "no": 11,
+          "name": "擅搏",
+          "jockey_id": "OJM",
+          "jockey": "奧爾民",
+          "draw": 10,
+          "horse_id": "HK_2025_L177"
+        },
+        {
+          "no": 12,
+          "name": "疾風財子",
+          "jockey_id": "OSR",
+          "jockey": "奧璇璧",
+          "draw": 12,
+          "horse_id": "HK_2025_L091"
+        }
+      ],
+      "scratched": [],
+      "distance": 1200,
+      "track": "TURF",
+      "rail": "C",
+      "tips": {
+        "meiji": {
+          "status": "pending",
+          "horses": []
+        },
+        "ball": {
+          "status": "pending",
+          "horses": []
+        },
+        "ma": {
+          "status": "pending",
+          "horses": []
+        },
+        "computer": {
+          "status": "pending",
+          "horses": []
+        }
+      },
+      "index": {
+        "status": "pending",
+        "horses": []
+      },
+      "score": null,
+      "selection": null,
+      "result": null,
+      "locked": false,
+      "draw_top5": {
+        "status": "ready",
+        "start_date": "2026-09-01",
+        "before_date": "2026-12-16",
+        "riders": [
+          {
+            "no": 12,
+            "jockey": "奧璇璧",
+            "jockey_id": "OSR",
+            "draw": 12,
+            "placed": 3,
+            "starts": 5,
+            "rate": 0.6
+          },
+          {
+            "no": 11,
+            "jockey": "奧爾民",
+            "jockey_id": "OJM",
+            "draw": 10,
+            "placed": 3,
+            "starts": 8,
+            "rate": 0.375
+          },
+          {
+            "no": 7,
+            "jockey": "麥文堅",
+            "jockey_id": "MDB",
+            "draw": 6,
+            "placed": 2,
+            "starts": 6,
+            "rate": 0.3333333333333333
+          },
+          {
+            "no": 1,
+            "jockey": "袁幸堯",
+            "jockey_id": "YHY",
+            "draw": 9,
+            "placed": 5,
+            "starts": 16,
+            "rate": 0.3125
+          },
+          {
+            "no": 9,
+            "jockey": "梁家俊",
+            "jockey_id": "LDE",
+            "draw": 8,
+            "placed": 3,
+            "starts": 12,
+            "rate": 0.25
+          }
+        ],
+        "method_version": "jockey_draw_only_v3",
+        "method": "top3/starts; exact jockey and draw; all venues, tracks, rails and distances; prior days only; rate desc, starts desc, saddle asc"
+      },
+      "hv_plan_state": "pending",
+      "hv_plan_reason": "待確認三個專家來源",
+      "combined_snapshot": {
+        "version": "confidence-cover-v1-20261022",
+        "ledger": "paper",
+        "date": "2026-12-16",
+        "venue": "HV",
+        "race": 5,
+        "captured_at": "2026-12-14T10:50:38.229Z",
+        "finalized": false,
+        "primary_finalized": false,
+        "cover_finalized": false,
+        "primary_captured_at": null,
+        "cover_captured_at": null,
+        "primary": {
+          "status": "pending",
+          "picks": [],
+          "bets": [],
+          "reason": "待確認三個專家來源"
+        },
+        "cover": {
+          "status": "pending",
+          "reason": "待同日明治四選"
+        },
+        "input": {
+          "date": "2026-12-16",
+          "venue": "HV",
+          "race": 5,
+          "off": "2026-12-16T20:40:00+08:00",
+          "score": null,
+          "track": "TURF",
+          "distance": 1200,
+          "rail": "C",
+          "horses": [
+            {
+              "no": 1,
+              "name": "日馳千里",
+              "jockey_id": "YHY",
+              "jockey": "袁幸堯",
+              "draw": 9,
+              "horse_id": "HK_2023_J143"
+            },
+            {
+              "no": 2,
+              "name": "黃金大亨",
+              "jockey_id": "DHA",
+              "jockey": "杜苑欣",
+              "draw": 4,
+              "horse_id": "HK_2025_L135"
+            },
+            {
+              "no": 3,
+              "name": "銳不可當",
+              "jockey_id": "WEC",
+              "jockey": "黃智弘",
+              "draw": 5,
+              "horse_id": "HK_2025_L205"
+            },
+            {
+              "no": 4,
+              "name": "最佳選擇",
+              "jockey_id": "AA",
+              "jockey": "艾兆禮",
+              "draw": 1,
+              "horse_id": "HK_2026_M050"
+            },
+            {
+              "no": 5,
+              "name": "雙星報喜",
+              "jockey_id": "RRG",
+              "jockey": "黎應揚",
+              "draw": 11,
+              "horse_id": "HK_2024_K126"
+            },
+            {
+              "no": 6,
+              "name": "勝於藍",
+              "jockey_id": "AVB",
+              "jockey": "艾道拿",
+              "draw": 3,
+              "horse_id": "HK_2024_K476"
+            },
+            {
+              "no": 7,
+              "name": "天天更好",
+              "jockey_id": "MDB",
+              "jockey": "麥文堅",
+              "draw": 6,
+              "horse_id": "HK_2024_K277"
+            },
+            {
+              "no": 8,
+              "name": "心雄雄",
+              "jockey_id": "YML",
+              "jockey": "楊明綸",
+              "draw": 7,
+              "horse_id": "HK_2023_J467"
+            },
+            {
+              "no": 9,
+              "name": "維港激流",
+              "jockey_id": "LDE",
+              "jockey": "梁家俊",
+              "draw": 8,
+              "horse_id": "HK_2023_J393"
+            },
+            {
+              "no": 10,
+              "name": "多利旺駒",
+              "jockey_id": "PMF",
+              "jockey": "潘明輝",
+              "draw": 2,
+              "horse_id": "HK_2024_K445"
+            },
+            {
+              "no": 11,
+              "name": "擅搏",
+              "jockey_id": "OJM",
+              "jockey": "奧爾民",
+              "draw": 10,
+              "horse_id": "HK_2025_L177"
+            },
+            {
+              "no": 12,
+              "name": "疾風財子",
+              "jockey_id": "OSR",
+              "jockey": "奧璇璧",
+              "draw": 12,
+              "horse_id": "HK_2025_L091"
+            }
+          ],
+          "scratched": [],
+          "tips": {
+            "meiji": {
+              "status": "pending",
+              "horses": []
+            },
+            "ball": {
+              "status": "pending",
+              "horses": []
+            },
+            "ma": {
+              "status": "pending",
+              "horses": []
+            },
+            "computer": {
+              "status": "pending",
+              "horses": []
+            }
+          },
+          "draw_top5": {
+            "status": "ready",
+            "start_date": "2026-09-01",
+            "before_date": "2026-12-16",
+            "riders": [
+              {
+                "no": 12,
+                "jockey": "奧璇璧",
+                "jockey_id": "OSR",
+                "draw": 12,
+                "placed": 3,
+                "starts": 5,
+                "rate": 0.6
+              },
+              {
+                "no": 11,
+                "jockey": "奧爾民",
+                "jockey_id": "OJM",
+                "draw": 10,
+                "placed": 3,
+                "starts": 8,
+                "rate": 0.375
+              },
+              {
+                "no": 7,
+                "jockey": "麥文堅",
+                "jockey_id": "MDB",
+                "draw": 6,
+                "placed": 2,
+                "starts": 6,
+                "rate": 0.3333333333333333
+              },
+              {
+                "no": 1,
+                "jockey": "袁幸堯",
+                "jockey_id": "YHY",
+                "draw": 9,
+                "placed": 5,
+                "starts": 16,
+                "rate": 0.3125
+              },
+              {
+                "no": 9,
+                "jockey": "梁家俊",
+                "jockey_id": "LDE",
+                "draw": 8,
+                "placed": 3,
+                "starts": 12,
+                "rate": 0.25
+              }
+            ],
+            "method_version": "jockey_draw_only_v3",
+            "method": "top3/starts; exact jockey and draw; all venues, tracks, rails and distances; prior days only; rate desc, starts desc, saddle asc"
+          },
+          "odds": {}
+        },
+        "cover_input": null,
+        "secondary_version": "h0-intersection2-gt7.5-v1-20261022",
+        "secondary": {
+          "status": "pending",
+          "reason": "待H條件核實"
+        },
+        "secondary_finalized": false,
+        "secondary_captured_at": null,
+        "secondary_input": null
+      }
+    },
+    {
+      "date": "2026-12-16",
+      "venue": "HV",
+      "race": 6,
+      "off": "2026-12-16T21:10:00+08:00",
+      "horses": [
+        {
+          "no": 1,
+          "name": "星願無限",
+          "jockey_id": "DHA",
+          "jockey": "杜苑欣",
+          "draw": 9,
+          "horse_id": "HK_2025_L267"
+        },
+        {
+          "no": 2,
+          "name": "翠兒威威",
+          "jockey_id": "YHY",
+          "jockey": "袁幸堯",
+          "draw": 6,
+          "horse_id": "HK_2024_K084"
+        },
+        {
+          "no": 3,
+          "name": "爆笑",
+          "jockey_id": "TEK",
+          "jockey": "田泰安",
+          "draw": 8,
+          "horse_id": "HK_2023_J079"
+        },
+        {
+          "no": 4,
+          "name": "佳登",
+          "jockey_id": "KRW",
+          "jockey": "金誠剛",
+          "draw": 11,
+          "horse_id": "HK_2024_K162"
+        },
+        {
+          "no": 5,
+          "name": "龍文瑞安",
+          "jockey_id": "MDB",
+          "jockey": "麥文堅",
+          "draw": 3,
+          "horse_id": "HK_2025_L029"
+        },
+        {
+          "no": 6,
+          "name": "大文豪",
+          "jockey_id": "RRG",
+          "jockey": "黎應揚",
+          "draw": 10,
+          "horse_id": "HK_2025_L134"
+        },
+        {
+          "no": 7,
+          "name": "金鋼狼",
+          "jockey_id": "PMF",
+          "jockey": "潘明輝",
+          "draw": 12,
+          "horse_id": "HK_2025_L486"
+        },
+        {
+          "no": 8,
+          "name": "紅海勁",
+          "jockey_id": "HCY",
+          "jockey": "何澤堯",
+          "draw": 2,
+          "horse_id": "HK_2022_H207"
+        },
+        {
+          "no": 9,
+          "name": "勁步速",
+          "jockey_id": "CML",
+          "jockey": "蔡明紹",
+          "draw": 5,
+          "horse_id": "HK_2024_K351"
+        },
+        {
+          "no": 10,
+          "name": "康昌之星",
+          "jockey_id": "AA",
+          "jockey": "艾兆禮",
+          "draw": 1,
+          "horse_id": "HK_2024_K003"
+        },
+        {
+          "no": 11,
+          "name": "君至酷",
+          "jockey_id": "YML",
+          "jockey": "楊明綸",
+          "draw": 4,
+          "horse_id": "HK_2025_L008"
+        },
+        {
+          "no": 12,
+          "name": "耀昌勝世",
+          "jockey_id": "CCY",
+          "jockey": "鍾易禮",
+          "draw": 7,
+          "horse_id": "HK_2023_J529"
+        }
+      ],
+      "scratched": [],
+      "distance": 1650,
+      "track": "TURF",
+      "rail": "C",
+      "tips": {
+        "meiji": {
+          "status": "pending",
+          "horses": []
+        },
+        "ball": {
+          "status": "pending",
+          "horses": []
+        },
+        "ma": {
+          "status": "pending",
+          "horses": []
+        },
+        "computer": {
+          "status": "pending",
+          "horses": []
+        }
+      },
+      "index": {
+        "status": "pending",
+        "horses": []
+      },
+      "score": null,
+      "selection": null,
+      "result": null,
+      "locked": false,
+      "draw_top5": {
+        "status": "ready",
+        "start_date": "2026-09-01",
+        "before_date": "2026-12-16",
+        "riders": [
+          {
+            "no": 5,
+            "jockey": "麥文堅",
+            "jockey_id": "MDB",
+            "draw": 3,
+            "placed": 2,
+            "starts": 2,
+            "rate": 1.0
+          },
+          {
+            "no": 8,
+            "jockey": "何澤堯",
+            "jockey_id": "HCY",
+            "draw": 2,
+            "placed": 8,
+            "starts": 19,
+            "rate": 0.42105263157894735
+          },
+          {
+            "no": 7,
+            "jockey": "潘明輝",
+            "jockey_id": "PMF",
+            "draw": 12,
+            "placed": 6,
+            "starts": 16,
+            "rate": 0.375
+          },
+          {
+            "no": 12,
+            "jockey": "鍾易禮",
+            "jockey_id": "CCY",
+            "draw": 7,
+            "placed": 3,
+            "starts": 9,
+            "rate": 0.3333333333333333
+          },
+          {
+            "no": 11,
+            "jockey": "楊明綸",
+            "jockey_id": "YML",
+            "draw": 4,
+            "placed": 5,
+            "starts": 16,
+            "rate": 0.3125
+          }
+        ],
+        "method_version": "jockey_draw_only_v3",
+        "method": "top3/starts; exact jockey and draw; all venues, tracks, rails and distances; prior days only; rate desc, starts desc, saddle asc"
+      },
+      "hv_plan_state": "pending",
+      "hv_plan_reason": "待確認三個專家來源",
+      "combined_snapshot": {
+        "version": "confidence-cover-v1-20261022",
+        "ledger": "paper",
+        "date": "2026-12-16",
+        "venue": "HV",
+        "race": 6,
+        "captured_at": "2026-12-14T10:50:38.229Z",
+        "finalized": false,
+        "primary_finalized": false,
+        "cover_finalized": false,
+        "primary_captured_at": null,
+        "cover_captured_at": null,
+        "primary": {
+          "status": "pending",
+          "picks": [],
+          "bets": [],
+          "reason": "待確認三個專家來源"
+        },
+        "cover": {
+          "status": "pending",
+          "reason": "待同日明治四選"
+        },
+        "input": {
+          "date": "2026-12-16",
+          "venue": "HV",
+          "race": 6,
+          "off": "2026-12-16T21:10:00+08:00",
+          "score": null,
+          "track": "TURF",
+          "distance": 1650,
+          "rail": "C",
+          "horses": [
+            {
+              "no": 1,
+              "name": "星願無限",
+              "jockey_id": "DHA",
+              "jockey": "杜苑欣",
+              "draw": 9,
+              "horse_id": "HK_2025_L267"
+            },
+            {
+              "no": 2,
+              "name": "翠兒威威",
+              "jockey_id": "YHY",
+              "jockey": "袁幸堯",
+              "draw": 6,
+              "horse_id": "HK_2024_K084"
+            },
+            {
+              "no": 3,
+              "name": "爆笑",
+              "jockey_id": "TEK",
+              "jockey": "田泰安",
+              "draw": 8,
+              "horse_id": "HK_2023_J079"
+            },
+            {
+              "no": 4,
+              "name": "佳登",
+              "jockey_id": "KRW",
+              "jockey": "金誠剛",
+              "draw": 11,
+              "horse_id": "HK_2024_K162"
+            },
+            {
+              "no": 5,
+              "name": "龍文瑞安",
+              "jockey_id": "MDB",
+              "jockey": "麥文堅",
+              "draw": 3,
+              "horse_id": "HK_2025_L029"
+            },
+            {
+              "no": 6,
+              "name": "大文豪",
+              "jockey_id": "RRG",
+              "jockey": "黎應揚",
+              "draw": 10,
+              "horse_id": "HK_2025_L134"
+            },
+            {
+              "no": 7,
+              "name": "金鋼狼",
+              "jockey_id": "PMF",
+              "jockey": "潘明輝",
+              "draw": 12,
+              "horse_id": "HK_2025_L486"
+            },
+            {
+              "no": 8,
+              "name": "紅海勁",
+              "jockey_id": "HCY",
+              "jockey": "何澤堯",
+              "draw": 2,
+              "horse_id": "HK_2022_H207"
+            },
+            {
+              "no": 9,
+              "name": "勁步速",
+              "jockey_id": "CML",
+              "jockey": "蔡明紹",
+              "draw": 5,
+              "horse_id": "HK_2024_K351"
+            },
+            {
+              "no": 10,
+              "name": "康昌之星",
+              "jockey_id": "AA",
+              "jockey": "艾兆禮",
+              "draw": 1,
+              "horse_id": "HK_2024_K003"
+            },
+            {
+              "no": 11,
+              "name": "君至酷",
+              "jockey_id": "YML",
+              "jockey": "楊明綸",
+              "draw": 4,
+              "horse_id": "HK_2025_L008"
+            },
+            {
+              "no": 12,
+              "name": "耀昌勝世",
+              "jockey_id": "CCY",
+              "jockey": "鍾易禮",
+              "draw": 7,
+              "horse_id": "HK_2023_J529"
+            }
+          ],
+          "scratched": [],
+          "tips": {
+            "meiji": {
+              "status": "pending",
+              "horses": []
+            },
+            "ball": {
+              "status": "pending",
+              "horses": []
+            },
+            "ma": {
+              "status": "pending",
+              "horses": []
+            },
+            "computer": {
+              "status": "pending",
+              "horses": []
+            }
+          },
+          "draw_top5": {
+            "status": "ready",
+            "start_date": "2026-09-01",
+            "before_date": "2026-12-16",
+            "riders": [
+              {
+                "no": 5,
+                "jockey": "麥文堅",
+                "jockey_id": "MDB",
+                "draw": 3,
+                "placed": 2,
+                "starts": 2,
+                "rate": 1
+              },
+              {
+                "no": 8,
+                "jockey": "何澤堯",
+                "jockey_id": "HCY",
+                "draw": 2,
+                "placed": 8,
+                "starts": 19,
+                "rate": 0.42105263157894735
+              },
+              {
+                "no": 7,
+                "jockey": "潘明輝",
+                "jockey_id": "PMF",
+                "draw": 12,
+                "placed": 6,
+                "starts": 16,
+                "rate": 0.375
+              },
+              {
+                "no": 12,
+                "jockey": "鍾易禮",
+                "jockey_id": "CCY",
+                "draw": 7,
+                "placed": 3,
+                "starts": 9,
+                "rate": 0.3333333333333333
+              },
+              {
+                "no": 11,
+                "jockey": "楊明綸",
+                "jockey_id": "YML",
+                "draw": 4,
+                "placed": 5,
+                "starts": 16,
+                "rate": 0.3125
+              }
+            ],
+            "method_version": "jockey_draw_only_v3",
+            "method": "top3/starts; exact jockey and draw; all venues, tracks, rails and distances; prior days only; rate desc, starts desc, saddle asc"
+          },
+          "odds": {}
+        },
+        "cover_input": null,
+        "secondary_version": "h0-intersection2-gt7.5-v1-20261022",
+        "secondary": {
+          "status": "pending",
+          "reason": "待H條件核實"
+        },
+        "secondary_finalized": false,
+        "secondary_captured_at": null,
+        "secondary_input": null
+      }
+    },
+    {
+      "date": "2026-12-16",
+      "venue": "HV",
+      "race": 7,
+      "off": "2026-12-16T21:45:00+08:00",
+      "horses": [
+        {
+          "no": 1,
+          "name": "閃電奇駿",
+          "jockey_id": "YHY",
+          "jockey": "袁幸堯",
+          "draw": 4,
+          "horse_id": "HK_2025_L362"
+        },
+        {
+          "no": 2,
+          "name": "合夥飛馳",
+          "jockey_id": "HCY",
+          "jockey": "何澤堯",
+          "draw": 7,
+          "horse_id": "HK_2024_K342"
+        },
+        {
+          "no": 3,
+          "name": "通情達理",
+          "jockey_id": "WPN",
+          "jockey": "黃寶妮",
+          "draw": 1,
+          "horse_id": "HK_2025_L183"
+        },
+        {
+          "no": 4,
+          "name": "多多好馬",
+          "jockey_id": "KRW",
+          "jockey": "金誠剛",
+          "draw": 11,
+          "horse_id": "HK_2024_K403"
+        },
+        {
+          "no": 5,
+          "name": "沐風凜凜",
+          "jockey_id": "LDE",
+          "jockey": "梁家俊",
+          "draw": 8,
+          "horse_id": "HK_2025_L449"
+        },
+        {
+          "no": 6,
+          "name": "盈智多寶",
+          "jockey_id": "HEL",
+          "jockey": "希威森",
+          "draw": 3,
+          "horse_id": "HK_2025_L391"
+        },
+        {
+          "no": 7,
+          "name": "天福",
+          "jockey_id": "GM",
+          "jockey": "紀仁安",
+          "draw": 9,
+          "horse_id": "HK_2024_K167"
+        },
+        {
+          "no": 8,
+          "name": "忠良烈漢",
+          "jockey_id": "MHT",
+          "jockey": "巫顯東",
+          "draw": 5,
+          "horse_id": "HK_2025_L360"
+        },
+        {
+          "no": 9,
+          "name": "寶成智好",
+          "jockey_id": "TEK",
+          "jockey": "田泰安",
+          "draw": 12,
+          "horse_id": "HK_2024_K301"
+        },
+        {
+          "no": 10,
+          "name": "銳目",
+          "jockey_id": "RRG",
+          "jockey": "黎應揚",
+          "draw": 6,
+          "horse_id": "HK_2025_L068"
+        },
+        {
+          "no": 11,
+          "name": "飛躍成就",
+          "jockey_id": "MDB",
+          "jockey": "麥文堅",
+          "draw": 2,
+          "horse_id": "HK_2024_K112"
+        },
+        {
+          "no": 12,
+          "name": "魅力知福",
+          "jockey_id": "AA",
+          "jockey": "艾兆禮",
+          "draw": 10,
+          "horse_id": "HK_2024_K038"
+        }
+      ],
+      "scratched": [],
+      "distance": 1200,
+      "track": "TURF",
+      "rail": "C",
+      "tips": {
+        "meiji": {
+          "status": "pending",
+          "horses": []
+        },
+        "ball": {
+          "status": "pending",
+          "horses": []
+        },
+        "ma": {
+          "status": "pending",
+          "horses": []
+        },
+        "computer": {
+          "status": "pending",
+          "horses": []
+        }
+      },
+      "index": {
+        "status": "pending",
+        "horses": []
+      },
+      "score": null,
+      "selection": null,
+      "result": null,
+      "locked": false,
+      "draw_top5": {
+        "status": "ready",
+        "start_date": "2026-09-01",
+        "before_date": "2026-12-16",
+        "riders": [
+          {
+            "no": 1,
+            "jockey": "袁幸堯",
+            "jockey_id": "YHY",
+            "draw": 4,
+            "placed": 3,
+            "starts": 7,
+            "rate": 0.42857142857142855
+          },
+          {
+            "no": 2,
+            "jockey": "何澤堯",
+            "jockey_id": "HCY",
+            "draw": 7,
+            "placed": 4,
+            "starts": 12,
+            "rate": 0.3333333333333333
+          },
+          {
+            "no": 12,
+            "jockey": "艾兆禮",
+            "jockey_id": "AA",
+            "draw": 10,
+            "placed": 4,
+            "starts": 15,
+            "rate": 0.26666666666666666
+          },
+          {
+            "no": 5,
+            "jockey": "梁家俊",
+            "jockey_id": "LDE",
+            "draw": 8,
+            "placed": 3,
+            "starts": 12,
+            "rate": 0.25
+          },
+          {
+            "no": 6,
+            "jockey": "希威森",
+            "jockey_id": "HEL",
+            "draw": 3,
+            "placed": 2,
+            "starts": 8,
+            "rate": 0.25
+          }
+        ],
+        "method_version": "jockey_draw_only_v3",
+        "method": "top3/starts; exact jockey and draw; all venues, tracks, rails and distances; prior days only; rate desc, starts desc, saddle asc"
+      },
+      "hv_plan_state": "pending",
+      "hv_plan_reason": "待確認三個專家來源",
+      "combined_snapshot": {
+        "version": "confidence-cover-v1-20261022",
+        "ledger": "paper",
+        "date": "2026-12-16",
+        "venue": "HV",
+        "race": 7,
+        "captured_at": "2026-12-14T10:50:38.229Z",
+        "finalized": false,
+        "primary_finalized": false,
+        "cover_finalized": false,
+        "primary_captured_at": null,
+        "cover_captured_at": null,
+        "primary": {
+          "status": "pending",
+          "picks": [],
+          "bets": [],
+          "reason": "待確認三個專家來源"
+        },
+        "cover": {
+          "status": "pending",
+          "reason": "待同日明治四選"
+        },
+        "input": {
+          "date": "2026-12-16",
+          "venue": "HV",
+          "race": 7,
+          "off": "2026-12-16T21:45:00+08:00",
+          "score": null,
+          "track": "TURF",
+          "distance": 1200,
+          "rail": "C",
+          "horses": [
+            {
+              "no": 1,
+              "name": "閃電奇駿",
+              "jockey_id": "YHY",
+              "jockey": "袁幸堯",
+              "draw": 4,
+              "horse_id": "HK_2025_L362"
+            },
+            {
+              "no": 2,
+              "name": "合夥飛馳",
+              "jockey_id": "HCY",
+              "jockey": "何澤堯",
+              "draw": 7,
+              "horse_id": "HK_2024_K342"
+            },
+            {
+              "no": 3,
+              "name": "通情達理",
+              "jockey_id": "WPN",
+              "jockey": "黃寶妮",
+              "draw": 1,
+              "horse_id": "HK_2025_L183"
+            },
+            {
+              "no": 4,
+              "name": "多多好馬",
+              "jockey_id": "KRW",
+              "jockey": "金誠剛",
+              "draw": 11,
+              "horse_id": "HK_2024_K403"
+            },
+            {
+              "no": 5,
+              "name": "沐風凜凜",
+              "jockey_id": "LDE",
+              "jockey": "梁家俊",
+              "draw": 8,
+              "horse_id": "HK_2025_L449"
+            },
+            {
+              "no": 6,
+              "name": "盈智多寶",
+              "jockey_id": "HEL",
+              "jockey": "希威森",
+              "draw": 3,
+              "horse_id": "HK_2025_L391"
+            },
+            {
+              "no": 7,
+              "name": "天福",
+              "jockey_id": "GM",
+              "jockey": "紀仁安",
+              "draw": 9,
+              "horse_id": "HK_2024_K167"
+            },
+            {
+              "no": 8,
+              "name": "忠良烈漢",
+              "jockey_id": "MHT",
+              "jockey": "巫顯東",
+              "draw": 5,
+              "horse_id": "HK_2025_L360"
+            },
+            {
+              "no": 9,
+              "name": "寶成智好",
+              "jockey_id": "TEK",
+              "jockey": "田泰安",
+              "draw": 12,
+              "horse_id": "HK_2024_K301"
+            },
+            {
+              "no": 10,
+              "name": "銳目",
+              "jockey_id": "RRG",
+              "jockey": "黎應揚",
+              "draw": 6,
+              "horse_id": "HK_2025_L068"
+            },
+            {
+              "no": 11,
+              "name": "飛躍成就",
+              "jockey_id": "MDB",
+              "jockey": "麥文堅",
+              "draw": 2,
+              "horse_id": "HK_2024_K112"
+            },
+            {
+              "no": 12,
+              "name": "魅力知福",
+              "jockey_id": "AA",
+              "jockey": "艾兆禮",
+              "draw": 10,
+              "horse_id": "HK_2024_K038"
+            }
+          ],
+          "scratched": [],
+          "tips": {
+            "meiji": {
+              "status": "pending",
+              "horses": []
+            },
+            "ball": {
+              "status": "pending",
+              "horses": []
+            },
+            "ma": {
+              "status": "pending",
+              "horses": []
+            },
+            "computer": {
+              "status": "pending",
+              "horses": []
+            }
+          },
+          "draw_top5": {
+            "status": "ready",
+            "start_date": "2026-09-01",
+            "before_date": "2026-12-16",
+            "riders": [
+              {
+                "no": 1,
+                "jockey": "袁幸堯",
+                "jockey_id": "YHY",
+                "draw": 4,
+                "placed": 3,
+                "starts": 7,
+                "rate": 0.42857142857142855
+              },
+              {
+                "no": 2,
+                "jockey": "何澤堯",
+                "jockey_id": "HCY",
+                "draw": 7,
+                "placed": 4,
+                "starts": 12,
+                "rate": 0.3333333333333333
+              },
+              {
+                "no": 12,
+                "jockey": "艾兆禮",
+                "jockey_id": "AA",
+                "draw": 10,
+                "placed": 4,
+                "starts": 15,
+                "rate": 0.26666666666666666
+              },
+              {
+                "no": 5,
+                "jockey": "梁家俊",
+                "jockey_id": "LDE",
+                "draw": 8,
+                "placed": 3,
+                "starts": 12,
+                "rate": 0.25
+              },
+              {
+                "no": 6,
+                "jockey": "希威森",
+                "jockey_id": "HEL",
+                "draw": 3,
+                "placed": 2,
+                "starts": 8,
+                "rate": 0.25
+              }
+            ],
+            "method_version": "jockey_draw_only_v3",
+            "method": "top3/starts; exact jockey and draw; all venues, tracks, rails and distances; prior days only; rate desc, starts desc, saddle asc"
+          },
+          "odds": {}
+        },
+        "cover_input": null,
+        "secondary_version": "h0-intersection2-gt7.5-v1-20261022",
+        "secondary": {
+          "status": "pending",
+          "reason": "待H條件核實"
+        },
+        "secondary_finalized": false,
+        "secondary_captured_at": null,
+        "secondary_input": null
+      }
+    },
+    {
+      "date": "2026-12-16",
+      "venue": "HV",
+      "race": 8,
+      "off": "2026-12-16T22:15:00+08:00",
+      "horses": [
+        {
+          "no": 1,
+          "name": "穿甲金鷹",
+          "jockey_id": "AA",
+          "jockey": "艾兆禮",
+          "draw": 11,
+          "horse_id": "HK_2024_K566"
+        },
+        {
+          "no": 2,
+          "name": "開心老闆",
+          "jockey_id": "FEL",
+          "jockey": "霍宏聲",
+          "draw": 9,
+          "horse_id": "HK_2024_K453"
+        },
+        {
+          "no": 3,
+          "name": "志滿同行",
+          "jockey_id": "MDB",
+          "jockey": "麥文堅",
+          "draw": 8,
+          "horse_id": "HK_2024_K056"
+        },
+        {
+          "no": 4,
+          "name": "膨才",
+          "jockey_id": "HCY",
+          "jockey": "何澤堯",
+          "draw": 12,
+          "horse_id": "HK_2024_K076"
+        },
+        {
+          "no": 5,
+          "name": "天時威威",
+          "jockey_id": "OJM",
+          "jockey": "奧爾民",
+          "draw": 2,
+          "horse_id": "HK_2026_M021"
+        },
+        {
+          "no": 6,
+          "name": "相映紅",
+          "jockey_id": "RRG",
+          "jockey": "黎應揚",
+          "draw": 4,
+          "horse_id": "HK_2023_J426"
+        },
+        {
+          "no": 7,
+          "name": "傲雪神駒",
+          "jockey_id": "WEC",
+          "jockey": "黃智弘",
+          "draw": 10,
+          "horse_id": "HK_2026_M124"
+        },
+        {
+          "no": 8,
+          "name": "智勇名駒",
+          "jockey_id": "GM",
+          "jockey": "紀仁安",
+          "draw": 7,
+          "horse_id": "HK_2023_J298"
+        },
+        {
+          "no": 9,
+          "name": "長勝猛將",
+          "jockey_id": "YHY",
+          "jockey": "袁幸堯",
+          "draw": 3,
+          "horse_id": "HK_2025_L242"
+        },
+        {
+          "no": 10,
+          "name": "健康波",
+          "jockey_id": "CML",
+          "jockey": "蔡明紹",
+          "draw": 6,
+          "horse_id": "HK_2025_L431"
+        },
+        {
+          "no": 11,
+          "name": "競駿飛翔",
+          "jockey_id": "OSR",
+          "jockey": "奧璇璧",
+          "draw": 1,
+          "horse_id": "HK_2023_J291"
+        },
+        {
+          "no": 12,
+          "name": "勝本善",
+          "jockey_id": "TEK",
+          "jockey": "田泰安",
+          "draw": 5,
+          "horse_id": "HK_2026_M034"
+        }
+      ],
+      "scratched": [],
+      "distance": 1650,
+      "track": "TURF",
+      "rail": "C",
+      "tips": {
+        "meiji": {
+          "status": "pending",
+          "horses": []
+        },
+        "ball": {
+          "status": "pending",
+          "horses": []
+        },
+        "ma": {
+          "status": "pending",
+          "horses": []
+        },
+        "computer": {
+          "status": "pending",
+          "horses": []
+        }
+      },
+      "index": {
+        "status": "pending",
+        "horses": []
+      },
+      "score": null,
+      "selection": null,
+      "result": null,
+      "locked": false,
+      "draw_top5": {
+        "status": "ready",
+        "start_date": "2026-09-01",
+        "before_date": "2026-12-16",
+        "riders": [
+          {
+            "no": 6,
+            "jockey": "黎應揚",
+            "jockey_id": "RRG",
+            "draw": 4,
+            "placed": 2,
+            "starts": 2,
+            "rate": 1.0
+          },
+          {
+            "no": 3,
+            "jockey": "麥文堅",
+            "jockey_id": "MDB",
+            "draw": 8,
+            "placed": 1,
+            "starts": 2,
+            "rate": 0.5
+          },
+          {
+            "no": 9,
+            "jockey": "袁幸堯",
+            "jockey_id": "YHY",
+            "draw": 3,
+            "placed": 7,
+            "starts": 15,
+            "rate": 0.4666666666666667
+          },
+          {
+            "no": 5,
+            "jockey": "奧爾民",
+            "jockey_id": "OJM",
+            "draw": 2,
+            "placed": 2,
+            "starts": 6,
+            "rate": 0.3333333333333333
+          },
+          {
+            "no": 7,
+            "jockey": "黃智弘",
+            "jockey_id": "WEC",
+            "draw": 10,
+            "placed": 2,
+            "starts": 7,
+            "rate": 0.2857142857142857
+          }
+        ],
+        "method_version": "jockey_draw_only_v3",
+        "method": "top3/starts; exact jockey and draw; all venues, tracks, rails and distances; prior days only; rate desc, starts desc, saddle asc"
+      },
+      "hv_plan_state": "pending",
+      "hv_plan_reason": "待確認三個專家來源",
+      "combined_snapshot": {
+        "version": "confidence-cover-v1-20261022",
+        "ledger": "paper",
+        "date": "2026-12-16",
+        "venue": "HV",
+        "race": 8,
+        "captured_at": "2026-12-14T10:50:38.229Z",
+        "finalized": false,
+        "primary_finalized": false,
+        "cover_finalized": false,
+        "primary_captured_at": null,
+        "cover_captured_at": null,
+        "primary": {
+          "status": "pending",
+          "picks": [],
+          "bets": [],
+          "reason": "待確認三個專家來源"
+        },
+        "cover": {
+          "status": "pending",
+          "reason": "待同日明治四選"
+        },
+        "input": {
+          "date": "2026-12-16",
+          "venue": "HV",
+          "race": 8,
+          "off": "2026-12-16T22:15:00+08:00",
+          "score": null,
+          "track": "TURF",
+          "distance": 1650,
+          "rail": "C",
+          "horses": [
+            {
+              "no": 1,
+              "name": "穿甲金鷹",
+              "jockey_id": "AA",
+              "jockey": "艾兆禮",
+              "draw": 11,
+              "horse_id": "HK_2024_K566"
+            },
+            {
+              "no": 2,
+              "name": "開心老闆",
+              "jockey_id": "FEL",
+              "jockey": "霍宏聲",
+              "draw": 9,
+              "horse_id": "HK_2024_K453"
+            },
+            {
+              "no": 3,
+              "name": "志滿同行",
+              "jockey_id": "MDB",
+              "jockey": "麥文堅",
+              "draw": 8,
+              "horse_id": "HK_2024_K056"
+            },
+            {
+              "no": 4,
+              "name": "膨才",
+              "jockey_id": "HCY",
+              "jockey": "何澤堯",
+              "draw": 12,
+              "horse_id": "HK_2024_K076"
+            },
+            {
+              "no": 5,
+              "name": "天時威威",
+              "jockey_id": "OJM",
+              "jockey": "奧爾民",
+              "draw": 2,
+              "horse_id": "HK_2026_M021"
+            },
+            {
+              "no": 6,
+              "name": "相映紅",
+              "jockey_id": "RRG",
+              "jockey": "黎應揚",
+              "draw": 4,
+              "horse_id": "HK_2023_J426"
+            },
+            {
+              "no": 7,
+              "name": "傲雪神駒",
+              "jockey_id": "WEC",
+              "jockey": "黃智弘",
+              "draw": 10,
+              "horse_id": "HK_2026_M124"
+            },
+            {
+              "no": 8,
+              "name": "智勇名駒",
+              "jockey_id": "GM",
+              "jockey": "紀仁安",
+              "draw": 7,
+              "horse_id": "HK_2023_J298"
+            },
+            {
+              "no": 9,
+              "name": "長勝猛將",
+              "jockey_id": "YHY",
+              "jockey": "袁幸堯",
+              "draw": 3,
+              "horse_id": "HK_2025_L242"
+            },
+            {
+              "no": 10,
+              "name": "健康波",
+              "jockey_id": "CML",
+              "jockey": "蔡明紹",
+              "draw": 6,
+              "horse_id": "HK_2025_L431"
+            },
+            {
+              "no": 11,
+              "name": "競駿飛翔",
+              "jockey_id": "OSR",
+              "jockey": "奧璇璧",
+              "draw": 1,
+              "horse_id": "HK_2023_J291"
+            },
+            {
+              "no": 12,
+              "name": "勝本善",
+              "jockey_id": "TEK",
+              "jockey": "田泰安",
+              "draw": 5,
+              "horse_id": "HK_2026_M034"
+            }
+          ],
+          "scratched": [],
+          "tips": {
+            "meiji": {
+              "status": "pending",
+              "horses": []
+            },
+            "ball": {
+              "status": "pending",
+              "horses": []
+            },
+            "ma": {
+              "status": "pending",
+              "horses": []
+            },
+            "computer": {
+              "status": "pending",
+              "horses": []
+            }
+          },
+          "draw_top5": {
+            "status": "ready",
+            "start_date": "2026-09-01",
+            "before_date": "2026-12-16",
+            "riders": [
+              {
+                "no": 6,
+                "jockey": "黎應揚",
+                "jockey_id": "RRG",
+                "draw": 4,
+                "placed": 2,
+                "starts": 2,
+                "rate": 1
+              },
+              {
+                "no": 3,
+                "jockey": "麥文堅",
+                "jockey_id": "MDB",
+                "draw": 8,
+                "placed": 1,
+                "starts": 2,
+                "rate": 0.5
+              },
+              {
+                "no": 9,
+                "jockey": "袁幸堯",
+                "jockey_id": "YHY",
+                "draw": 3,
+                "placed": 7,
+                "starts": 15,
+                "rate": 0.4666666666666667
+              },
+              {
+                "no": 5,
+                "jockey": "奧爾民",
+                "jockey_id": "OJM",
+                "draw": 2,
+                "placed": 2,
+                "starts": 6,
+                "rate": 0.3333333333333333
+              },
+              {
+                "no": 7,
+                "jockey": "黃智弘",
+                "jockey_id": "WEC",
+                "draw": 10,
+                "placed": 2,
+                "starts": 7,
+                "rate": 0.2857142857142857
+              }
+            ],
+            "method_version": "jockey_draw_only_v3",
+            "method": "top3/starts; exact jockey and draw; all venues, tracks, rails and distances; prior days only; rate desc, starts desc, saddle asc"
+          },
+          "odds": {}
+        },
+        "cover_input": null,
+        "secondary_version": "h0-intersection2-gt7.5-v1-20261022",
+        "secondary": {
+          "status": "pending",
+          "reason": "待H條件核實"
+        },
+        "secondary_finalized": false,
+        "secondary_captured_at": null,
+        "secondary_input": null
+      }
+    },
+    {
+      "date": "2026-12-16",
+      "venue": "HV",
+      "race": 9,
+      "off": "2026-12-16T22:50:00+08:00",
+      "horses": [
+        {
+          "no": 1,
+          "name": "紅逸舍",
+          "jockey_id": "CML",
+          "jockey": "蔡明紹",
+          "draw": 8,
+          "horse_id": "HK_2022_H241"
+        },
+        {
+          "no": 2,
+          "name": "福進",
+          "jockey_id": "WEC",
+          "jockey": "黃智弘",
+          "draw": 9,
+          "horse_id": "HK_2024_K529"
+        },
+        {
+          "no": 3,
+          "name": "駿馬之曲",
+          "jockey_id": "YHY",
+          "jockey": "袁幸堯",
+          "draw": 4,
+          "horse_id": "HK_2024_K436"
+        },
+        {
+          "no": 4,
+          "name": "領航君子",
+          "jockey_id": "PMF",
+          "jockey": "潘明輝",
+          "draw": 3,
+          "horse_id": "HK_2024_K310"
+        },
+        {
+          "no": 5,
+          "name": "江江彩彩",
+          "jockey_id": "AVB",
+          "jockey": "艾道拿",
+          "draw": 12,
+          "horse_id": "HK_2025_L516"
+        },
+        {
+          "no": 6,
+          "name": "滬上金尊",
+          "jockey_id": "TEK",
+          "jockey": "田泰安",
+          "draw": 11,
+          "horse_id": "HK_2026_M054"
+        },
+        {
+          "no": 7,
+          "name": "飛馬座",
+          "jockey_id": "GM",
+          "jockey": "紀仁安",
+          "draw": 2,
+          "horse_id": "HK_2025_L075"
+        },
+        {
+          "no": 8,
+          "name": "佐治傳奇",
+          "jockey_id": "CCY",
+          "jockey": "鍾易禮",
+          "draw": 5,
+          "horse_id": "HK_2025_L007"
+        },
+        {
+          "no": 9,
+          "name": "賢知友您",
+          "jockey_id": "AA",
+          "jockey": "艾兆禮",
+          "draw": 7,
+          "horse_id": "HK_2024_K545"
+        },
+        {
+          "no": 10,
+          "name": "活力禾道",
+          "jockey_id": "YML",
+          "jockey": "楊明綸",
+          "draw": 1,
+          "horse_id": "HK_2025_L470"
+        },
+        {
+          "no": 11,
+          "name": "赤海",
+          "jockey_id": "DHA",
+          "jockey": "杜苑欣",
+          "draw": 10,
+          "horse_id": "HK_2025_L195"
+        },
+        {
+          "no": 12,
+          "name": "叻叻豬",
+          "jockey_id": "MHT",
+          "jockey": "巫顯東",
+          "draw": 6,
+          "horse_id": "HK_2025_L542"
+        }
+      ],
+      "scratched": [],
+      "distance": 1000,
+      "track": "TURF",
+      "rail": "C",
+      "tips": {
+        "meiji": {
+          "status": "pending",
+          "horses": []
+        },
+        "ball": {
+          "status": "pending",
+          "horses": []
+        },
+        "ma": {
+          "status": "pending",
+          "horses": []
+        },
+        "computer": {
+          "status": "pending",
+          "horses": []
+        }
+      },
+      "index": {
+        "status": "pending",
+        "horses": []
+      },
+      "score": null,
+      "selection": null,
+      "result": null,
+      "locked": false,
+      "draw_top5": {
+        "status": "ready",
+        "start_date": "2026-09-01",
+        "before_date": "2026-12-16",
+        "riders": [
+          {
+            "no": 3,
+            "jockey": "袁幸堯",
+            "jockey_id": "YHY",
+            "draw": 4,
+            "placed": 3,
+            "starts": 7,
+            "rate": 0.42857142857142855
+          },
+          {
+            "no": 4,
+            "jockey": "潘明輝",
+            "jockey_id": "PMF",
+            "draw": 3,
+            "placed": 4,
+            "starts": 17,
+            "rate": 0.23529411764705882
+          },
+          {
+            "no": 2,
+            "jockey": "黃智弘",
+            "jockey_id": "WEC",
+            "draw": 9,
+            "placed": 2,
+            "starts": 10,
+            "rate": 0.2
+          },
+          {
+            "no": 6,
+            "jockey": "田泰安",
+            "jockey_id": "TEK",
+            "draw": 11,
+            "placed": 2,
+            "starts": 10,
+            "rate": 0.2
+          },
+          {
+            "no": 5,
+            "jockey": "艾道拿",
+            "jockey_id": "AVB",
+            "draw": 12,
+            "placed": 1,
+            "starts": 12,
+            "rate": 0.08333333333333333
+          }
+        ],
+        "method_version": "jockey_draw_only_v3",
+        "method": "top3/starts; exact jockey and draw; all venues, tracks, rails and distances; prior days only; rate desc, starts desc, saddle asc"
+      },
+      "hv_plan_state": "pending",
+      "hv_plan_reason": "待確認三個專家來源",
+      "combined_snapshot": {
+        "version": "confidence-cover-v1-20261022",
+        "ledger": "paper",
+        "date": "2026-12-16",
+        "venue": "HV",
+        "race": 9,
+        "captured_at": "2026-12-14T10:50:38.229Z",
+        "finalized": false,
+        "primary_finalized": false,
+        "cover_finalized": false,
+        "primary_captured_at": null,
+        "cover_captured_at": null,
+        "primary": {
+          "status": "pending",
+          "picks": [],
+          "bets": [],
+          "reason": "待確認三個專家來源"
+        },
+        "cover": {
+          "status": "pending",
+          "reason": "待同日明治四選"
+        },
+        "input": {
+          "date": "2026-12-16",
+          "venue": "HV",
+          "race": 9,
+          "off": "2026-12-16T22:50:00+08:00",
+          "score": null,
+          "track": "TURF",
+          "distance": 1000,
+          "rail": "C",
+          "horses": [
+            {
+              "no": 1,
+              "name": "紅逸舍",
+              "jockey_id": "CML",
+              "jockey": "蔡明紹",
+              "draw": 8,
+              "horse_id": "HK_2022_H241"
+            },
+            {
+              "no": 2,
+              "name": "福進",
+              "jockey_id": "WEC",
+              "jockey": "黃智弘",
+              "draw": 9,
+              "horse_id": "HK_2024_K529"
+            },
+            {
+              "no": 3,
+              "name": "駿馬之曲",
+              "jockey_id": "YHY",
+              "jockey": "袁幸堯",
+              "draw": 4,
+              "horse_id": "HK_2024_K436"
+            },
+            {
+              "no": 4,
+              "name": "領航君子",
+              "jockey_id": "PMF",
+              "jockey": "潘明輝",
+              "draw": 3,
+              "horse_id": "HK_2024_K310"
+            },
+            {
+              "no": 5,
+              "name": "江江彩彩",
+              "jockey_id": "AVB",
+              "jockey": "艾道拿",
+              "draw": 12,
+              "horse_id": "HK_2025_L516"
+            },
+            {
+              "no": 6,
+              "name": "滬上金尊",
+              "jockey_id": "TEK",
+              "jockey": "田泰安",
+              "draw": 11,
+              "horse_id": "HK_2026_M054"
+            },
+            {
+              "no": 7,
+              "name": "飛馬座",
+              "jockey_id": "GM",
+              "jockey": "紀仁安",
+              "draw": 2,
+              "horse_id": "HK_2025_L075"
+            },
+            {
+              "no": 8,
+              "name": "佐治傳奇",
+              "jockey_id": "CCY",
+              "jockey": "鍾易禮",
+              "draw": 5,
+              "horse_id": "HK_2025_L007"
+            },
+            {
+              "no": 9,
+              "name": "賢知友您",
+              "jockey_id": "AA",
+              "jockey": "艾兆禮",
+              "draw": 7,
+              "horse_id": "HK_2024_K545"
+            },
+            {
+              "no": 10,
+              "name": "活力禾道",
+              "jockey_id": "YML",
+              "jockey": "楊明綸",
+              "draw": 1,
+              "horse_id": "HK_2025_L470"
+            },
+            {
+              "no": 11,
+              "name": "赤海",
+              "jockey_id": "DHA",
+              "jockey": "杜苑欣",
+              "draw": 10,
+              "horse_id": "HK_2025_L195"
+            },
+            {
+              "no": 12,
+              "name": "叻叻豬",
+              "jockey_id": "MHT",
+              "jockey": "巫顯東",
+              "draw": 6,
+              "horse_id": "HK_2025_L542"
+            }
+          ],
+          "scratched": [],
+          "tips": {
+            "meiji": {
+              "status": "pending",
+              "horses": []
+            },
+            "ball": {
+              "status": "pending",
+              "horses": []
+            },
+            "ma": {
+              "status": "pending",
+              "horses": []
+            },
+            "computer": {
+              "status": "pending",
+              "horses": []
+            }
+          },
+          "draw_top5": {
+            "status": "ready",
+            "start_date": "2026-09-01",
+            "before_date": "2026-12-16",
+            "riders": [
+              {
+                "no": 3,
+                "jockey": "袁幸堯",
+                "jockey_id": "YHY",
+                "draw": 4,
+                "placed": 3,
+                "starts": 7,
+                "rate": 0.42857142857142855
+              },
+              {
+                "no": 4,
+                "jockey": "潘明輝",
+                "jockey_id": "PMF",
+                "draw": 3,
+                "placed": 4,
+                "starts": 17,
+                "rate": 0.23529411764705882
+              },
+              {
+                "no": 2,
+                "jockey": "黃智弘",
+                "jockey_id": "WEC",
+                "draw": 9,
+                "placed": 2,
+                "starts": 10,
+                "rate": 0.2
+              },
+              {
+                "no": 6,
+                "jockey": "田泰安",
+                "jockey_id": "TEK",
+                "draw": 11,
+                "placed": 2,
+                "starts": 10,
+                "rate": 0.2
+              },
+              {
+                "no": 5,
+                "jockey": "艾道拿",
+                "jockey_id": "AVB",
+                "draw": 12,
+                "placed": 1,
+                "starts": 12,
+                "rate": 0.08333333333333333
+              }
+            ],
+            "method_version": "jockey_draw_only_v3",
+            "method": "top3/starts; exact jockey and draw; all venues, tracks, rails and distances; prior days only; rate desc, starts desc, saddle asc"
+          },
+          "odds": {}
+        },
+        "cover_input": null,
+        "secondary_version": "h0-intersection2-gt7.5-v1-20261022",
+        "secondary": {
+          "status": "pending",
+          "reason": "待H條件核實"
+        },
+        "secondary_finalized": false,
+        "secondary_captured_at": null,
+        "secondary_input": null
+      }
+    }
+  ],
+  "updated_at": "2026-12-14T18:50:38+08:00",
+  "status": "upcoming",
+  "tips_checked_at": null,
+  "tips_due_at": "2026-12-16T16:40:00+08:00",
+  "heartbeat": null,
+  "errors": []
+}
