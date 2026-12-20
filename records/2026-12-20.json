@@ -8032,7 +8032,7 @@
       "score": null,
       "selection": null,
       "result": null,
-      "locked": false,
+      "locked": true,
       "draw_top5": {
         "status": "ready",
         "start_date": "2026-09-01",
@@ -8789,7 +8789,8 @@
       "banker_initial_error": "HTTP Error 404: Not Found",
       "sha_tin_four": {
         "status": "pending",
-        "numbers": []
+        "numbers": [],
+        "error": "HTTP Error 404: Not Found"
       },
       "front_support": {
         "method": "front-three-starts-v1",
@@ -8798,7 +8799,7 @@
         "before_date": "2026-12-20",
         "venue": "ST",
         "race": 10,
-        "captured_at": "2026-12-20T17:13:07+08:00",
+        "captured_at": "2026-12-20T17:14:47+08:00",
         "forms": {
           "1": {
             "status": "ready",
@@ -9255,7 +9256,8 @@
             "captured_at": "2026-12-20T15:05:13+08:00"
           }
         }
-      }
+      },
+      "locked_at": "2026-12-20T17:15:07+08:00"
     },
     {
       "date": "2026-12-20",
@@ -9486,7 +9488,7 @@
         "date": "2026-12-20",
         "venue": "ST",
         "race": 11,
-        "captured_at": "2026-12-20T09:14:29.647Z",
+        "captured_at": "2026-12-20T09:15:07.057Z",
         "finalized": false,
         "primary_finalized": false,
         "cover_finalized": false,
@@ -9725,7 +9727,7 @@
             "before_date": "2026-12-20",
             "venue": "ST",
             "race": 11,
-            "captured_at": "2026-12-20T17:13:07+08:00",
+            "captured_at": "2026-12-20T17:14:47+08:00",
             "forms": {
               "1": {
                 "status": "ready",
@@ -10289,7 +10291,7 @@
         "before_date": "2026-12-20",
         "venue": "ST",
         "race": 11,
-        "captured_at": "2026-12-20T17:13:07+08:00",
+        "captured_at": "2026-12-20T17:14:47+08:00",
         "forms": {
           "1": {
             "status": "ready",
@@ -10830,11 +10832,11 @@
       }
     }
   ],
-  "updated_at": "2026-12-20T17:14:29+08:00",
+  "updated_at": "2026-12-20T17:15:07+08:00",
   "status": "live",
   "tips_checked_at": null,
   "tips_due_at": "2026-12-20T10:30:00+08:00",
-  "heartbeat": "2026-12-20T17:14:27.035833+08:00",
+  "heartbeat": "2026-12-20T17:15:07.036021+08:00",
   "errors": [],
   "collection_policy": {
     "index": false,
