@@ -3741,7 +3741,7 @@
       "score": null,
       "selection": null,
       "result": null,
-      "locked": false,
+      "locked": true,
       "draw_top5": {
         "status": "ready",
         "start_date": "2026-09-01",
@@ -5205,7 +5205,8 @@
             "captured_at": "2026-12-20T15:03:28+08:00"
           }
         }
-      }
+      },
+      "locked_at": "2026-12-20T15:40:07+08:00"
     },
     {
       "date": "2026-12-20",
@@ -5438,7 +5439,7 @@
         "date": "2026-12-20",
         "venue": "ST",
         "race": 8,
-        "captured_at": "2026-12-20T07:39:47.542Z",
+        "captured_at": "2026-12-20T07:40:07.027Z",
         "finalized": false,
         "primary_finalized": false,
         "cover_finalized": false,
@@ -6796,7 +6797,7 @@
         "date": "2026-12-20",
         "venue": "ST",
         "race": 9,
-        "captured_at": "2026-12-20T07:39:47.542Z",
+        "captured_at": "2026-12-20T07:40:07.027Z",
         "finalized": false,
         "primary_finalized": false,
         "cover_finalized": false,
@@ -8090,7 +8091,7 @@
         "date": "2026-12-20",
         "venue": "ST",
         "race": 10,
-        "captured_at": "2026-12-20T07:39:47.542Z",
+        "captured_at": "2026-12-20T07:40:07.027Z",
         "finalized": false,
         "primary_finalized": false,
         "cover_finalized": false,
@@ -9486,7 +9487,7 @@
         "date": "2026-12-20",
         "venue": "ST",
         "race": 11,
-        "captured_at": "2026-12-20T07:39:47.542Z",
+        "captured_at": "2026-12-20T07:40:07.027Z",
         "finalized": false,
         "primary_finalized": false,
         "cover_finalized": false,
@@ -10830,11 +10831,11 @@
       }
     }
   ],
-  "updated_at": "2026-12-20T15:39:47+08:00",
+  "updated_at": "2026-12-20T15:40:07+08:00",
   "status": "live",
   "tips_checked_at": null,
   "tips_due_at": "2026-12-20T10:30:00+08:00",
-  "heartbeat": "2026-12-20T15:39:47.005384+08:00",
+  "heartbeat": "2026-12-20T15:40:07.005478+08:00",
   "errors": [],
   "collection_policy": {
     "index": false,
