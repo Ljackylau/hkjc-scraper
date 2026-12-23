@@ -2038,7 +2038,7 @@
       "score": null,
       "selection": null,
       "result": null,
-      "locked": false,
+      "locked": true,
       "draw_top5": {
         "status": "ready",
         "start_date": "2026-09-01",
@@ -3401,7 +3401,8 @@
             "captured_at": "2026-12-23T18:49:05+08:00"
           }
         }
-      }
+      },
+      "locked_at": "2026-12-23T19:40:14+08:00"
     },
     {
       "date": "2026-12-23",
@@ -3618,7 +3619,7 @@
         "date": "2026-12-23",
         "venue": "HV",
         "race": 4,
-        "captured_at": "2026-12-23T11:39:54.059Z",
+        "captured_at": "2026-12-23T11:40:14.060Z",
         "finalized": false,
         "primary_finalized": false,
         "cover_finalized": false,
@@ -4963,7 +4964,7 @@
         "date": "2026-12-23",
         "venue": "HV",
         "race": 5,
-        "captured_at": "2026-12-23T11:39:54.059Z",
+        "captured_at": "2026-12-23T11:40:14.060Z",
         "finalized": false,
         "primary_finalized": false,
         "cover_finalized": false,
@@ -6432,7 +6433,7 @@
         "date": "2026-12-23",
         "venue": "HV",
         "race": 6,
-        "captured_at": "2026-12-23T11:39:54.059Z",
+        "captured_at": "2026-12-23T11:40:14.060Z",
         "finalized": false,
         "primary_finalized": false,
         "cover_finalized": false,
@@ -7799,7 +7800,7 @@
         "date": "2026-12-23",
         "venue": "HV",
         "race": 7,
-        "captured_at": "2026-12-23T11:39:54.059Z",
+        "captured_at": "2026-12-23T11:40:14.060Z",
         "finalized": false,
         "primary_finalized": false,
         "cover_finalized": false,
@@ -9070,7 +9071,7 @@
         "date": "2026-12-23",
         "venue": "HV",
         "race": 8,
-        "captured_at": "2026-12-23T11:39:54.059Z",
+        "captured_at": "2026-12-23T11:40:14.060Z",
         "finalized": false,
         "primary_finalized": false,
         "cover_finalized": false,
@@ -10273,7 +10274,7 @@
         "date": "2026-12-23",
         "venue": "HV",
         "race": 9,
-        "captured_at": "2026-12-23T11:39:54.059Z",
+        "captured_at": "2026-12-23T11:40:14.060Z",
         "finalized": false,
         "primary_finalized": false,
         "cover_finalized": false,
@@ -11484,11 +11485,11 @@
       }
     }
   ],
-  "updated_at": "2026-12-23T19:39:54+08:00",
+  "updated_at": "2026-12-23T19:40:14+08:00",
   "status": "live",
   "tips_checked_at": null,
   "tips_due_at": "2026-12-23T16:40:00+08:00",
-  "heartbeat": "2026-12-23T19:39:54.033179+08:00",
+  "heartbeat": "2026-12-23T19:40:14.033329+08:00",
   "errors": [],
   "collection_policy": {
     "index": false,
