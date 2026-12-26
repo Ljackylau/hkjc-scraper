@@ -8000,7 +8000,7 @@
         "date": "2026-12-26",
         "venue": "ST",
         "race": 10,
-        "captured_at": "2026-12-26T09:08:08.886Z",
+        "captured_at": "2026-12-26T09:09:28.888Z",
         "finalized": true,
         "primary_finalized": false,
         "cover_finalized": false,
@@ -8265,7 +8265,7 @@
             "before_date": "2026-12-26",
             "venue": "ST",
             "race": 10,
-            "captured_at": "2026-12-26T17:07:29+08:00",
+            "captured_at": "2026-12-26T17:09:09+08:00",
             "forms": {
               "1": {
                 "status": "ready",
@@ -8602,7 +8602,7 @@
           "reason": "只限H=0"
         },
         "secondary_finalized": true,
-        "secondary_captured_at": "2026-12-26T09:08:08.886Z",
+        "secondary_captured_at": "2026-12-26T09:09:28.888Z",
         "secondary_input": {
           "date": "2026-12-26",
           "venue": "ST",
@@ -8683,7 +8683,8 @@
       "banker_initial_error": "HTTP Error 404: Not Found",
       "sha_tin_four": {
         "status": "pending",
-        "numbers": []
+        "numbers": [],
+        "error": "HTTP Error 404: Not Found"
       },
       "front_support": {
         "method": "front-three-starts-v1",
@@ -8692,7 +8693,7 @@
         "before_date": "2026-12-26",
         "venue": "ST",
         "race": 10,
-        "captured_at": "2026-12-26T17:07:29+08:00",
+        "captured_at": "2026-12-26T17:09:09+08:00",
         "forms": {
           "1": {
             "status": "ready",
@@ -9261,7 +9262,7 @@
         "date": "2026-12-26",
         "venue": "ST",
         "race": 11,
-        "captured_at": "2026-12-26T09:08:08.886Z",
+        "captured_at": "2026-12-26T09:09:28.888Z",
         "finalized": false,
         "primary_finalized": false,
         "cover_finalized": false,
@@ -9509,7 +9510,7 @@
             "before_date": "2026-12-26",
             "venue": "ST",
             "race": 11,
-            "captured_at": "2026-12-26T17:07:29+08:00",
+            "captured_at": "2026-12-26T17:09:09+08:00",
             "forms": {
               "1": {
                 "status": "ready",
@@ -9987,7 +9988,7 @@
         "before_date": "2026-12-26",
         "venue": "ST",
         "race": 11,
-        "captured_at": "2026-12-26T17:07:29+08:00",
+        "captured_at": "2026-12-26T17:09:09+08:00",
         "forms": {
           "1": {
             "status": "ready",
@@ -10444,11 +10445,11 @@
       "st_plan_reason": "待膽拖網同場初版推介"
     }
   ],
-  "updated_at": "2026-12-26T17:08:08+08:00",
+  "updated_at": "2026-12-26T17:09:28+08:00",
   "status": "live",
   "tips_checked_at": "2026-12-26T10:30:00+08:00",
   "tips_due_at": "2026-12-26T10:30:00+08:00",
-  "heartbeat": "2026-12-26T17:08:08.863346+08:00",
+  "heartbeat": "2026-12-26T17:09:28.863880+08:00",
   "errors": [],
   "collection_policy": {
     "index": false,
