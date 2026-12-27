@@ -205,15 +205,6 @@
             "rate": 0.3333333333333333
           },
           {
-            "no": 3,
-            "jockey": "袁幸堯",
-            "jockey_id": "YHY",
-            "draw": 7,
-            "placed": 5,
-            "starts": 15,
-            "rate": 0.3333333333333333
-          },
-          {
             "no": 1,
             "jockey": "麥文堅",
             "jockey_id": "MDB",
@@ -230,11 +221,21 @@
             "placed": 6,
             "starts": 22,
             "rate": 0.2727272727272727
+          },
+          {
+            "no": 5,
+            "jockey": "梁家俊",
+            "jockey_id": "LDE",
+            "draw": 5,
+            "placed": 3,
+            "starts": 12,
+            "rate": 0.25
           }
         ],
         "method_version": "jockey_draw_only_v3",
         "method": "top3/starts; exact jockey and draw; all venues, tracks, rails and distances; prior days only; rate desc, starts desc, saddle asc",
-        "coverage_note": "部分歷史場次待補"
+        "coverage_note": "部分歷史場次待補",
+        "record_type": "historical_reconstruction"
       },
       "combined_snapshot": {
         "version": "confidence-cover-v1-20261022",
@@ -1647,7 +1648,10 @@
           }
         }
       },
-      "locked_at": "2026-12-26T16:48:28+08:00"
+      "locked_at": "2026-12-26T16:48:28+08:00",
+      "draw_stats_scratched": [
+        3
+      ]
     },
     {
       "date": "2026-12-26",
