@@ -4375,7 +4375,7 @@
       "score": null,
       "selection": null,
       "result": null,
-      "locked": false,
+      "locked": true,
       "draw_top5": {
         "status": "ready",
         "start_date": "2026-09-01",
@@ -5636,7 +5636,8 @@
             "captured_at": "2026-12-29T18:08:29+08:00"
           }
         }
-      }
+      },
+      "locked_at": "2026-12-29T20:15:04+08:00"
     },
     {
       "date": "2026-12-29",
@@ -5853,7 +5854,7 @@
         "date": "2026-12-29",
         "venue": "HV",
         "race": 5,
-        "captured_at": "2026-12-29T12:14:43.548Z",
+        "captured_at": "2026-12-29T12:15:04.134Z",
         "finalized": false,
         "primary_finalized": false,
         "cover_finalized": false,
@@ -6076,7 +6077,7 @@
             "before_date": "2026-12-29",
             "venue": "HV",
             "race": 5,
-            "captured_at": "2026-12-29T20:13:23+08:00",
+            "captured_at": "2026-12-29T20:15:04+08:00",
             "forms": {
               "1": {
                 "status": "ready",
@@ -6550,7 +6551,7 @@
         "before_date": "2026-12-29",
         "venue": "HV",
         "race": 5,
-        "captured_at": "2026-12-29T20:13:23+08:00",
+        "captured_at": "2026-12-29T20:15:04+08:00",
         "forms": {
           "1": {
             "status": "ready",
@@ -7220,7 +7221,7 @@
         "date": "2026-12-29",
         "venue": "HV",
         "race": 6,
-        "captured_at": "2026-12-29T12:14:43.548Z",
+        "captured_at": "2026-12-29T12:15:04.134Z",
         "finalized": false,
         "primary_finalized": false,
         "cover_finalized": false,
@@ -7443,7 +7444,7 @@
             "before_date": "2026-12-29",
             "venue": "HV",
             "race": 6,
-            "captured_at": "2026-12-29T20:13:23+08:00",
+            "captured_at": "2026-12-29T20:15:04+08:00",
             "forms": {
               "1": {
                 "status": "ready",
@@ -7910,7 +7911,7 @@
         "before_date": "2026-12-29",
         "venue": "HV",
         "race": 6,
-        "captured_at": "2026-12-29T20:13:23+08:00",
+        "captured_at": "2026-12-29T20:15:04+08:00",
         "forms": {
           "1": {
             "status": "ready",
@@ -8573,7 +8574,7 @@
         "date": "2026-12-29",
         "venue": "HV",
         "race": 7,
-        "captured_at": "2026-12-29T12:14:43.548Z",
+        "captured_at": "2026-12-29T12:15:04.134Z",
         "finalized": false,
         "primary_finalized": false,
         "cover_finalized": false,
@@ -8796,7 +8797,7 @@
             "before_date": "2026-12-29",
             "venue": "HV",
             "race": 7,
-            "captured_at": "2026-12-29T20:13:23+08:00",
+            "captured_at": "2026-12-29T20:15:04+08:00",
             "forms": {
               "1": {
                 "status": "ready",
@@ -9289,7 +9290,7 @@
         "before_date": "2026-12-29",
         "venue": "HV",
         "race": 7,
-        "captured_at": "2026-12-29T20:13:23+08:00",
+        "captured_at": "2026-12-29T20:15:04+08:00",
         "forms": {
           "1": {
             "status": "ready",
@@ -9978,7 +9979,7 @@
         "date": "2026-12-29",
         "venue": "HV",
         "race": 8,
-        "captured_at": "2026-12-29T12:14:43.548Z",
+        "captured_at": "2026-12-29T12:15:04.134Z",
         "finalized": false,
         "primary_finalized": false,
         "cover_finalized": false,
@@ -10201,7 +10202,7 @@
             "before_date": "2026-12-29",
             "venue": "HV",
             "race": 8,
-            "captured_at": "2026-12-29T20:13:23+08:00",
+            "captured_at": "2026-12-29T20:15:04+08:00",
             "forms": {
               "1": {
                 "status": "ready",
@@ -10652,7 +10653,7 @@
         "before_date": "2026-12-29",
         "venue": "HV",
         "race": 8,
-        "captured_at": "2026-12-29T20:13:23+08:00",
+        "captured_at": "2026-12-29T20:15:04+08:00",
         "forms": {
           "1": {
             "status": "ready",
@@ -11299,7 +11300,7 @@
         "date": "2026-12-29",
         "venue": "HV",
         "race": 9,
-        "captured_at": "2026-12-29T12:14:43.548Z",
+        "captured_at": "2026-12-29T12:15:04.134Z",
         "finalized": false,
         "primary_finalized": false,
         "cover_finalized": false,
@@ -11522,7 +11523,7 @@
             "before_date": "2026-12-29",
             "venue": "HV",
             "race": 9,
-            "captured_at": "2026-12-29T20:13:23+08:00",
+            "captured_at": "2026-12-29T20:15:04+08:00",
             "forms": {
               "1": {
                 "status": "ready",
@@ -11970,7 +11971,7 @@
         "before_date": "2026-12-29",
         "venue": "HV",
         "race": 9,
-        "captured_at": "2026-12-29T20:13:23+08:00",
+        "captured_at": "2026-12-29T20:15:04+08:00",
         "forms": {
           "1": {
             "status": "ready",
@@ -12400,11 +12401,11 @@
       }
     }
   ],
-  "updated_at": "2026-12-29T20:14:43+08:00",
+  "updated_at": "2026-12-29T20:15:04+08:00",
   "status": "live",
   "tips_checked_at": null,
   "tips_due_at": "2026-12-29T16:40:00+08:00",
-  "heartbeat": "2026-12-29T20:14:43.181519+08:00",
+  "heartbeat": "2026-12-29T20:15:03.181640+08:00",
   "errors": [],
   "collection_policy": {
     "index": false,
