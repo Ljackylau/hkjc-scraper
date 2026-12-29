@@ -4227,7 +4227,7 @@
       "date": "2026-12-29",
       "venue": "HV",
       "race": 4,
-      "off": "2026-12-29T20:10:00+08:00",
+      "off": "2026-12-29T20:15:00+08:00",
       "horses": [
         {
           "no": 1,
@@ -4271,11 +4271,11 @@
         },
         {
           "no": 6,
-          "name": "凝妙星",
-          "jockey_id": "TEK",
-          "jockey": "田泰安",
+          "name": "知道穩勝",
+          "jockey_id": "PZ",
+          "jockey": "潘頓",
           "draw": 3,
-          "horse_id": "HK_2024_K444"
+          "horse_id": "HK_2024_K406"
         },
         {
           "no": 7,
@@ -4362,6 +4362,15 @@
         "before_date": "2026-12-29",
         "riders": [
           {
+            "no": 6,
+            "jockey": "潘頓",
+            "jockey_id": "PZ",
+            "draw": 3,
+            "placed": 10,
+            "starts": 17,
+            "rate": 0.5882352941176471
+          },
+          {
             "no": 9,
             "jockey": "何澤堯",
             "jockey_id": "HCY",
@@ -4396,15 +4405,6 @@
             "placed": 2,
             "starts": 6,
             "rate": 0.3333333333333333
-          },
-          {
-            "no": 10,
-            "jockey": "袁幸堯",
-            "jockey_id": "YHY",
-            "draw": 8,
-            "placed": 2,
-            "starts": 8,
-            "rate": 0.25
           }
         ],
         "method_version": "jockey_draw_only_v3",
@@ -4418,7 +4418,7 @@
         "date": "2026-12-29",
         "venue": "HV",
         "race": 4,
-        "captured_at": "2026-12-29T12:03:43.208Z",
+        "captured_at": "2026-12-29T12:04:04.190Z",
         "finalized": false,
         "primary_finalized": false,
         "cover_finalized": false,
@@ -4438,7 +4438,7 @@
           "date": "2026-12-29",
           "venue": "HV",
           "race": 4,
-          "off": "2026-12-29T20:10:00+08:00",
+          "off": "2026-12-29T20:15:00+08:00",
           "score": null,
           "track": "TURF",
           "distance": 1650,
@@ -4486,11 +4486,11 @@
             },
             {
               "no": 6,
-              "name": "凝妙星",
-              "jockey_id": "TEK",
-              "jockey": "田泰安",
+              "name": "知道穩勝",
+              "jockey_id": "PZ",
+              "jockey": "潘頓",
               "draw": 3,
-              "horse_id": "HK_2024_K444"
+              "horse_id": "HK_2024_K406"
             },
             {
               "no": 7,
@@ -4566,6 +4566,15 @@
             "before_date": "2026-12-29",
             "riders": [
               {
+                "no": 6,
+                "jockey": "潘頓",
+                "jockey_id": "PZ",
+                "draw": 3,
+                "placed": 10,
+                "starts": 17,
+                "rate": 0.5882352941176471
+              },
+              {
                 "no": 9,
                 "jockey": "何澤堯",
                 "jockey_id": "HCY",
@@ -4600,15 +4609,6 @@
                 "placed": 2,
                 "starts": 6,
                 "rate": 0.3333333333333333
-              },
-              {
-                "no": 10,
-                "jockey": "袁幸堯",
-                "jockey_id": "YHY",
-                "draw": 8,
-                "placed": 2,
-                "starts": 8,
-                "rate": 0.25
               }
             ],
             "method_version": "jockey_draw_only_v3",
@@ -5795,7 +5795,7 @@
         "date": "2026-12-29",
         "venue": "HV",
         "race": 5,
-        "captured_at": "2026-12-29T12:03:43.208Z",
+        "captured_at": "2026-12-29T12:04:04.190Z",
         "finalized": false,
         "primary_finalized": false,
         "cover_finalized": false,
@@ -7122,7 +7122,7 @@
         "date": "2026-12-29",
         "venue": "HV",
         "race": 6,
-        "captured_at": "2026-12-29T12:03:43.208Z",
+        "captured_at": "2026-12-29T12:04:04.190Z",
         "finalized": false,
         "primary_finalized": false,
         "cover_finalized": false,
@@ -8435,7 +8435,7 @@
         "date": "2026-12-29",
         "venue": "HV",
         "race": 7,
-        "captured_at": "2026-12-29T12:03:43.208Z",
+        "captured_at": "2026-12-29T12:04:04.190Z",
         "finalized": false,
         "primary_finalized": false,
         "cover_finalized": false,
@@ -9800,7 +9800,7 @@
         "date": "2026-12-29",
         "venue": "HV",
         "race": 8,
-        "captured_at": "2026-12-29T12:03:43.208Z",
+        "captured_at": "2026-12-29T12:04:04.190Z",
         "finalized": false,
         "primary_finalized": false,
         "cover_finalized": false,
@@ -11081,7 +11081,7 @@
         "date": "2026-12-29",
         "venue": "HV",
         "race": 9,
-        "captured_at": "2026-12-29T12:03:43.208Z",
+        "captured_at": "2026-12-29T12:04:04.190Z",
         "finalized": false,
         "primary_finalized": false,
         "cover_finalized": false,
@@ -12162,11 +12162,11 @@
       }
     }
   ],
-  "updated_at": "2026-12-29T20:03:43+08:00",
+  "updated_at": "2026-12-29T20:04:04+08:00",
   "status": "live",
   "tips_checked_at": null,
   "tips_due_at": "2026-12-29T16:40:00+08:00",
-  "heartbeat": "2026-12-29T20:03:43.177152+08:00",
+  "heartbeat": "2026-12-29T20:04:03.177279+08:00",
   "errors": [],
   "collection_policy": {
     "index": false,
